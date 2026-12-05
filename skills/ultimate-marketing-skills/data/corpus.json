@@ -1,0 +1,1836 @@
+{
+  "about": "Real, credited marketing examples Claude looks at before it writes; each entry stores a link and the one move worth taking, never the work itself, and is removed on request from its owner.",
+  "checked": "2026-12-04",
+  "entries": [
+    {
+      "id": "duolingo-superbowl-tiktok",
+      "name": "Duolingo Super Bowl owl TikTok",
+      "maker": "Duolingo",
+      "url": "https://www.tiktok.com/@duolingo/video/7469606377392999723",
+      "platform": "TikTok",
+      "format": "video",
+      "year": 2025,
+      "types": [
+        "mobile-app"
+      ],
+      "move": "Rides the biggest cultural moment of the week within a day or two, with the mascot as the joke and no product pitch at all",
+      "evidence": "checked 2026-12-04; page live, posted 2025-02-10, 15.3M plays, 1.8M likes (TikTok page data). Caption tags #superbowl. (from title and caption; watch before relying on it)",
+      "tags": [
+        "mascot",
+        "tentpole",
+        "trend"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "duolingo-webkinz-greenscreen",
+      "name": "Duolingo owl Webkinz green-screen",
+      "maker": "Duolingo",
+      "url": "https://www.tiktok.com/@duolingo/video/7249027651841772846",
+      "platform": "TikTok",
+      "format": "video",
+      "year": 2023,
+      "types": [
+        "mobile-app"
+      ],
+      "move": "Puts the mascot on a green screen over a nostalgic reference the audience grew up with; the in-joke does the hook",
+      "evidence": "checked 2026-12-04; posted 2023-06-26, 1.0M plays, 109.6K likes (TikTok page data). Caption: '#greenscreen #webkinz'. Move inferred from caption. (from title and caption; watch before relying on it)",
+      "tags": [
+        "mascot",
+        "nostalgia",
+        "greenscreen"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "duolingo-help-an-owl",
+      "name": "Duolingo 'help an owl out' challenge",
+      "maker": "Duolingo",
+      "url": "https://www.tiktok.com/@duolingo/video/7558535043686092045",
+      "platform": "TikTok",
+      "format": "video",
+      "year": 2025,
+      "types": [
+        "mobile-app"
+      ],
+      "move": "Makes the post a challenge the viewer has to answer in the comments, so the comment section becomes the content",
+      "evidence": "checked 2026-12-04; posted 2025-10-07, 1.8M plays, 85K likes (TikTok page data). Caption tags #interactive #challenge and credits the artist. (from title and caption; watch before relying on it)",
+      "tags": [
+        "interactive",
+        "comments",
+        "mascot"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "duolingo-dancing-owl-fan-art",
+      "name": "Duolingo dancing owl (fan animation)",
+      "maker": "Duolingo",
+      "url": "https://www.tiktok.com/@duolingo/video/7704019694994345230",
+      "platform": "TikTok",
+      "format": "video",
+      "year": 2026,
+      "types": [
+        "mobile-app",
+        "creator"
+      ],
+      "move": "Posts a fan-made animation of the mascot and credits the artist in the caption; the community makes the content",
+      "evidence": "checked 2026-12-04; posted 2026-11-03, 9.9M plays, 2.5M likes (TikTok page data). Caption credits an artist handle. (from title and caption; watch before relying on it)",
+      "tags": [
+        "fan-art",
+        "credit",
+        "mascot"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "calai-scan-every-ingredient",
+      "name": "Cal AI scan tip",
+      "maker": "Cal AI (Zach Yadegari, Henry Langmack)",
+      "url": "https://www.tiktok.com/@calai.app/video/7482853151062854958",
+      "platform": "TikTok",
+      "format": "video",
+      "year": 2025,
+      "types": [
+        "mobile-app"
+      ],
+      "move": "Frames the product demo as a usage tip ('make sure it can see every ingredient'), so the scan happens on screen while teaching",
+      "evidence": "checked 2026-12-04; posted 2025-03-17, 248.7K plays (TikTok page data). Company growth claims ($2M/mo to $30M/yr, ~250 paid creators) are secondary and conflicting: netinfluencer.com, blog.funnelfox.com (search summaries). (from title and caption; watch before relying on it)",
+      "tags": [
+        "demo",
+        "tip",
+        "ugc"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "calai-too-easy-short",
+      "name": "Cal AI 'makes it too easy' Short",
+      "maker": "Cal AI",
+      "url": "https://www.youtube.com/watch?v=pn463Ja7cqs",
+      "platform": "YouTube Shorts",
+      "format": "ad",
+      "year": 2025,
+      "types": [
+        "mobile-app"
+      ],
+      "move": "A 9-second loop: point the phone at food and the numbers appear; the whole value fits before the viewer can scroll",
+      "evidence": "checked 2026-12-04; Cal AI channel, uploaded 2025-01-23, 9 s, 183,171 views (YouTube page). (from title and caption; watch before relying on it)",
+      "tags": [
+        "9-second",
+        "loop",
+        "demo"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "mortalrite-not-easy",
+      "name": "Mortal Rite 'making a game is not easy'",
+      "maker": "Round Toast Studios",
+      "url": "https://www.tiktok.com/@playmortalrite/video/7134370193500851502",
+      "platform": "TikTok",
+      "format": "video",
+      "year": 2022,
+      "types": [
+        "game"
+      ],
+      "move": "A dev-humor sketch about making the game, with real game footage as the punchline; developer face plus subtitles",
+      "evidence": "checked 2026-12-04; posted 2022-08-21, 4.4M plays, 462.7K likes (TikTok page data). Team self-reported 120M TikTok views, 640K followers, 60K+ wishlists pre-Early Access (GameDiscoverCo, Aug 2022). (from title and caption; watch before relying on it)",
+      "tags": [
+        "devlog",
+        "humor",
+        "wishlists"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "mortalrite-sequel-to-top-video",
+      "name": "Mortal Rite 'update to our most popular video'",
+      "maker": "Round Toast Studios",
+      "url": "https://www.tiktok.com/@playmortalrite/video/7502138259238325550",
+      "platform": "TikTok",
+      "format": "video",
+      "year": 2025,
+      "types": [
+        "game"
+      ],
+      "move": "Announces a new mode as a sequel to the account's most popular video, so returning viewers get the continuation",
+      "evidence": "checked 2026-12-04; posted 2025-05-08, 1.3M plays, 75.4K likes (TikTok page data). Caption opens 'Update to our most popular video!'. (from title and caption; watch before relying on it)",
+      "tags": [
+        "sequel",
+        "update",
+        "wishlists"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "choochoo-custom-train-color",
+      "name": "Choo-Choo Charles custom train color",
+      "maker": "Gavin Eisenbeisz (Two Star Games)",
+      "url": "https://www.tiktok.com/@twostargames/video/7099638100858768686",
+      "platform": "TikTok",
+      "format": "video",
+      "year": 2022,
+      "types": [
+        "game"
+      ],
+      "move": "One small feature per clip, then a plain 'Wishlist it on Steam' ask; solo dev, no trailer edit",
+      "evidence": "checked 2026-12-04; posted 2022-05-20, 2.7M plays, 173.1K likes (TikTok page data). Separately, howtomarketagame.com (Oct 2021) reports a TikTok day earned ~11,000 wishlists (91,738 total), attribution uncertain. (from title and caption; watch before relying on it)",
+      "tags": [
+        "one-feature",
+        "wishlist-cta",
+        "solo-dev"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "choochoo-wishlist-clip",
+      "name": "Choo-Choo Charles 'Wishlist on Steam'",
+      "maker": "Gavin Eisenbeisz (Two Star Games)",
+      "url": "https://www.tiktok.com/@twostargames/video/7069145940829015338",
+      "platform": "TikTok",
+      "format": "video",
+      "year": 2022,
+      "types": [
+        "game"
+      ],
+      "move": "Leads with the absurd premise (a spider train) in the first second; the caption is only the wishlist ask",
+      "evidence": "checked 2026-12-04; posted 2022-02-26, 1.7M plays, 181.4K likes (TikTok page data). Premise per the dev's other caption 'fight a spider train'. (from title and caption; watch before relying on it)",
+      "tags": [
+        "premise",
+        "hook",
+        "wishlist-cta"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "indiegamejoe-false-echo",
+      "name": "Indie Game Joe: False Echo pitch",
+      "maker": "Indie Game Joe (curator)",
+      "url": "https://www.tiktok.com/@indiegamejoe/video/7641748433367207190",
+      "platform": "TikTok",
+      "format": "video",
+      "year": 2026,
+      "types": [
+        "game",
+        "creator"
+      ],
+      "move": "Curator formula: 'This indie dev is making a [known game]-inspired [genre]', three bullet mechanics, then 'wishlist it now'",
+      "evidence": "checked 2026-12-04; posted 2026-05-19, 227.9K plays, 24.5K likes (TikTok page data). Caption shows the full formula. (from title and caption; watch before relying on it)",
+      "tags": [
+        "comparison",
+        "bullets",
+        "curator"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "indiegamejoe-aveltuner",
+      "name": "Indie Game Joe: Aveltuner pitch",
+      "maker": "Indie Game Joe (curator)",
+      "url": "https://www.tiktok.com/@indiegamejoe/video/7706306264678059286",
+      "platform": "TikTok",
+      "format": "video",
+      "year": 2026,
+      "types": [
+        "game",
+        "creator"
+      ],
+      "move": "Opens with a 'What if you had to actually...' question that names the fantasy, then three mechanics as proof",
+      "evidence": "checked 2026-12-04; posted 2026-11-09, 349.7K plays, 27.9K likes (TikTok page data). (from title and caption; watch before relying on it)",
+      "tags": [
+        "what-if",
+        "hook",
+        "curator"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "inboundshovel-gamedev-secrets-rewards",
+      "name": "Game Dev Secrets: How to handle Rewards?",
+      "maker": "Inbound Shovel (InboundShovel Games)",
+      "url": "https://www.youtube.com/watch?v=tgczIVACFXI",
+      "platform": "YouTube Shorts",
+      "format": "video",
+      "year": 2025,
+      "types": [
+        "game",
+        "creator"
+      ],
+      "move": "Teaches one game-design lesson in about a minute, using the dev's own game (Isadora's Edge) as every example",
+      "evidence": "checked 2026-12-04; uploaded 2025-12-06, 64 s, 1,500,488 views (YouTube page). Wishlist outcome not found in a primary source. (from title and caption; watch before relying on it)",
+      "tags": [
+        "teach",
+        "series",
+        "devlog"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "jonas-tyroller-devlog-0",
+      "name": "Our Next Big Indie Game: What to Make? (Devlog 0)",
+      "maker": "Jonas Tyroller",
+      "url": "https://www.youtube.com/watch?v=u4mYGYhyS-A",
+      "platform": "YouTube",
+      "format": "video",
+      "year": 2022,
+      "types": [
+        "game",
+        "creator"
+      ],
+      "move": "Devlog zero lets the audience watch the team choose what to build, so viewers are invested before a Steam page exists",
+      "evidence": "checked 2026-12-04; uploaded 2022-10-28, 8 min, 144,458 views (YouTube page). The game became Thronefall (23,516 Steam recommendations). (from title and caption; watch before relying on it)",
+      "tags": [
+        "devlog",
+        "origin",
+        "build-in-public"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "jonas-tyroller-making-of-thronefall",
+      "name": "Making of Thronefall: Final Devlog",
+      "maker": "Jonas Tyroller",
+      "url": "https://www.youtube.com/watch?v=bnbBd-zoHPQ",
+      "platform": "YouTube",
+      "format": "video",
+      "year": 2024,
+      "types": [
+        "game",
+        "creator"
+      ],
+      "move": "Closes the devlog series at 1.0 with the full making-of, turning launch week into a story for existing viewers",
+      "evidence": "checked 2026-12-04; uploaded 2024-10-11 (Thronefall 1.0 released 2024-10-11 per Steam), 21 min, 117,029 views. (from title and caption; watch before relying on it)",
+      "tags": [
+        "devlog",
+        "launch",
+        "retrospective"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "thinmatrix-equilinox-two-years",
+      "name": "Equilinox - Two Years of Game Dev: Part 1",
+      "maker": "ThinMatrix (Karl)",
+      "url": "https://www.youtube.com/watch?v=HK1ajrItIh0",
+      "platform": "YouTube",
+      "format": "video",
+      "year": 2017,
+      "types": [
+        "game",
+        "creator"
+      ],
+      "move": "A long-arc retrospective that packs two years of weekly devlogs into one story for newcomers",
+      "evidence": "checked 2026-12-04; uploaded 2017-12-17, 12.7 min, 317,119 views (YouTube page). Equilinox is on Steam (app 853550). (from title and caption; watch before relying on it)",
+      "tags": [
+        "devlog",
+        "retrospective",
+        "series"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "landfall-explaining-peak",
+      "name": "Explaining PEAK!",
+      "maker": "Landfall and Aggro Crab",
+      "url": "https://www.youtube.com/watch?v=6BCdx7I1gz8",
+      "platform": "YouTube Shorts",
+      "format": "video",
+      "year": 2025,
+      "types": [
+        "game"
+      ],
+      "move": "The devs explain the game themselves in under 50 seconds, three days before launch",
+      "evidence": "checked 2026-12-04; uploaded 2025-06-13, 48 s, 104,392 views. PEAK released 2025-06-16 with 320,604 Steam recommendations (Steam appdetails API). (from title and caption; watch before relying on it)",
+      "tags": [
+        "dev-face",
+        "explainer",
+        "launch"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "lethal-company-trailer",
+      "name": "Lethal Company - Trailer",
+      "maker": "Zeekerss",
+      "url": "https://www.youtube.com/watch?v=m5RB0Ej1mFg",
+      "platform": "YouTube",
+      "format": "video",
+      "year": 2023,
+      "types": [
+        "game"
+      ],
+      "move": "A 52-second solo-dev trailer that sells the co-op tension and the job premise (scavenge scrap for the Company), not features",
+      "evidence": "checked 2026-12-04; uploaded 2023-08-01, 52 s, 1,280,905 views. Steam: 412,565 recommendations, released 2023-10-23. (from title and caption; watch before relying on it)",
+      "tags": [
+        "trailer",
+        "premise",
+        "solo-dev"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "balatro-launch-trailer",
+      "name": "Balatro - Launch Trailer",
+      "maker": "LocalThunk / Playstack",
+      "url": "https://www.youtube.com/watch?v=2n9pkiuSZLU",
+      "platform": "YouTube",
+      "format": "video",
+      "year": 2024,
+      "types": [
+        "game"
+      ],
+      "move": "A familiar base (poker) with one twist named in a single line: 'the poker roguelike', then numbers stacking up on screen",
+      "evidence": "checked 2026-12-04; uploaded 2024-02-20, 68 s, 170,806 views. Steam: 163,890 recommendations; App Store 4.96 from 109,444 ratings. (from title and caption; watch before relying on it)",
+      "tags": [
+        "one-liner",
+        "genre-mashup",
+        "trailer"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "vampire-survivors-launch-trailer",
+      "name": "Launch Trailer - Vampire Survivors",
+      "maker": "poncle",
+      "url": "https://www.youtube.com/watch?v=aS7JqyHdQQA",
+      "platform": "YouTube",
+      "format": "video",
+      "year": 2022,
+      "types": [
+        "game"
+      ],
+      "move": "Shows the escalation: the screen fills from a few enemies to thousands, which is the whole appeal of the game",
+      "evidence": "checked 2026-12-04; uploaded 2022-10-20, 63 s, 250,453 views. Steam: 254,593 recommendations. (from title and caption; watch before relying on it)",
+      "tags": [
+        "escalation",
+        "trailer",
+        "gameplay"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "stardew-valley-trailer",
+      "name": "Stardew Valley Trailer",
+      "maker": "ConcernedApe (Eric Barone)",
+      "url": "https://www.youtube.com/watch?v=ot7uXNQskhs",
+      "platform": "YouTube",
+      "format": "video",
+      "year": 2016,
+      "types": [
+        "game"
+      ],
+      "move": "A gameplay-montage trailer that walks through a season of the life you will live, set to the game's own music",
+      "evidence": "checked 2026-12-04; uploaded 2016-01-29, 189 s, 4,928,241 views. Steam: 909,445 recommendations. (from title and caption; watch before relying on it)",
+      "tags": [
+        "montage",
+        "fantasy",
+        "trailer"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "arc-1-0-everything-or-nothing",
+      "name": "Arc 1.0 | Everything or nothing",
+      "maker": "The Browser Company",
+      "url": "https://www.youtube.com/watch?v=n5Vwrj1gEWs",
+      "platform": "YouTube",
+      "format": "video",
+      "year": 2023,
+      "types": [
+        "saas",
+        "website"
+      ],
+      "move": "A 34-second manifesto cut for a 1.0 release: one line of belief, no feature list",
+      "evidence": "checked 2026-12-04; uploaded 2023-07-25, 34 s, 35,968 views. Third-party video titles claim Arc is shutting down; not verified. (from title and caption; watch before relying on it)",
+      "tags": [
+        "manifesto",
+        "launch",
+        "short"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "arc-search-why",
+      "name": "Why is Arc Search a better mobile browser?",
+      "maker": "The Browser Company",
+      "url": "https://www.youtube.com/watch?v=FHA5YZEAYOc",
+      "platform": "YouTube",
+      "format": "video",
+      "year": 2024,
+      "types": [
+        "mobile-app"
+      ],
+      "move": "Answers the objection in the title ('why is it better?') and shows one task done side by side in 60 seconds",
+      "evidence": "checked 2026-12-04; uploaded 2024-08-15, 60 s, 215,118 views. Side-by-side detail inferred from title, not frame-checked. (from title and caption; watch before relying on it)",
+      "tags": [
+        "objection",
+        "comparison",
+        "60-second"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "dia-never-explain-yourself",
+      "name": "Dia Browser | Never Explain Yourself Again",
+      "maker": "The Browser Company",
+      "url": "https://www.youtube.com/watch?v=YVOw0TAO9ok",
+      "platform": "YouTube",
+      "format": "video",
+      "year": 2025,
+      "types": [
+        "saas"
+      ],
+      "move": "Names the user's pain as the promise ('never explain yourself again') instead of naming the AI feature",
+      "evidence": "checked 2026-12-04; uploaded 2025-06-11, 78 s, 291,325 views. (from title and caption; watch before relying on it)",
+      "tags": [
+        "pain-promise",
+        "ai",
+        "launch"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "notion-ai-launch",
+      "name": "Introducing the new Notion AI",
+      "maker": "Notion",
+      "url": "https://www.youtube.com/watch?v=S92KX8-Hmlc",
+      "platform": "YouTube",
+      "format": "video",
+      "year": 2024,
+      "types": [
+        "saas"
+      ],
+      "move": "A 57-second launch film that shows the AI working inside the real product UI, not in a mock",
+      "evidence": "checked 2026-12-04; uploaded 2024-09-25, 57 s, 8,191,379 views (likely includes paid promotion; not verified). (from title and caption; watch before relying on it)",
+      "tags": [
+        "launch",
+        "ui-demo",
+        "ai"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "linear-intro",
+      "name": "Intro to Linear",
+      "maker": "Linear",
+      "url": "https://www.youtube.com/watch?v=9Q5BoiIFBiY",
+      "platform": "YouTube",
+      "format": "video",
+      "year": 2025,
+      "types": [
+        "saas",
+        "devtool"
+      ],
+      "move": "A calm, product-only walkthrough with no talking head; the speed of the UI is the pitch",
+      "evidence": "checked 2026-12-04; uploaded 2025-06-09, 241 s, 229,708 views. Style description partly inferred. (from title and caption; watch before relying on it)",
+      "tags": [
+        "walkthrough",
+        "ui",
+        "calm"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "raycast-coming-2026",
+      "name": "New Raycast. Coming 2026",
+      "maker": "Raycast",
+      "url": "https://www.youtube.com/watch?v=Mi173xGb0ZA",
+      "platform": "YouTube",
+      "format": "video",
+      "year": 2025,
+      "types": [
+        "saas",
+        "devtool"
+      ],
+      "move": "A 39-second teaser that announces a date window, not features, to start the waitlist early",
+      "evidence": "checked 2026-12-04; uploaded 2025-12-18, 39 s, 119,312 views. (from title and caption; watch before relying on it)",
+      "tags": [
+        "teaser",
+        "waitlist",
+        "date"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "vercel-v0-intro",
+      "name": "Introducing v0: Generative UI",
+      "maker": "Vercel",
+      "url": "https://www.youtube.com/watch?v=By9wCB9IZp0",
+      "platform": "YouTube",
+      "format": "video",
+      "year": 2023,
+      "types": [
+        "devtool",
+        "saas"
+      ],
+      "move": "Prompt in, working UI out, in 48 seconds; the result appears on screen before any explanation",
+      "evidence": "checked 2026-12-04; uploaded 2023-10-11, 48 s, 64,239 views. (from title and caption; watch before relying on it)",
+      "tags": [
+        "result-first",
+        "demo",
+        "devtool"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "granola-recipes",
+      "name": "Say hello to Recipes",
+      "maker": "Granola",
+      "url": "https://www.youtube.com/watch?v=ekSyfD7uoiU",
+      "platform": "YouTube",
+      "format": "video",
+      "year": 2025,
+      "types": [
+        "saas"
+      ],
+      "move": "Launches one feature with a friendly 'say hello to' frame and a single 43-second use case",
+      "evidence": "checked 2026-12-04; uploaded 2025-09-30, 43 s, 1,929,253 views (likely includes paid promotion; not verified). (from title and caption; watch before relying on it)",
+      "tags": [
+        "feature-launch",
+        "short",
+        "saas"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "loom-what-is-loom",
+      "name": "What is Loom? Video messaging for work",
+      "maker": "Loom",
+      "url": "https://www.youtube.com/watch?v=bgOu-fN0QT4",
+      "platform": "YouTube",
+      "format": "video",
+      "year": 2023,
+      "types": [
+        "saas"
+      ],
+      "move": "Answers the category question in the title in about 2 minutes, for people who have never heard of the product",
+      "evidence": "checked 2026-12-04; uploaded 2023-06-28, 125 s, 108,492 views. (from title and caption; watch before relying on it)",
+      "tags": [
+        "explainer",
+        "category",
+        "saas"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "dropbox-mvp-demo",
+      "name": "Original Dropbox demo video (MVP)",
+      "maker": "Drew Houston, Dropbox",
+      "url": "https://www.youtube.com/watch?v=3lVtP0HRvyA",
+      "platform": "YouTube",
+      "format": "video",
+      "year": 2007,
+      "types": [
+        "saas"
+      ],
+      "move": "A plain screen recording of the product working, narrated by the founder, before the product was public",
+      "evidence": "checked 2026-12-04; third-party re-upload (channel Adam Halasz, 2024-02-26), 258 s, 7,056 views. Original HN launch: 104 points (news.ycombinator.com/item?id=8863). (from title and caption; watch before relying on it)",
+      "tags": [
+        "founder",
+        "screen-record",
+        "mvp"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "scrubdaddy-reply-video",
+      "name": "Scrub Daddy reply-to-comment video",
+      "maker": "Scrub Daddy",
+      "url": "https://www.tiktok.com/@scrubdaddy/video/7538539956029902111",
+      "platform": "TikTok",
+      "format": "video",
+      "year": 2025,
+      "types": [
+        "ecommerce"
+      ],
+      "move": "A reply-to-comment video: a viewer's request becomes the hook, and the brand answers it on camera",
+      "evidence": "checked 2026-12-04; posted 2025-08-14, 33.2M plays, 3.1M likes (TikTok page data). Caption replies to a user comment. (from title and caption; watch before relying on it)",
+      "tags": [
+        "comment-reply",
+        "community",
+        "cleantok"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "brooki-day-in-the-life",
+      "name": "Day in the life of a bakery owner",
+      "maker": "Brooki Bakehouse (Brooke Bellamy)",
+      "url": "https://www.tiktok.com/@brookibakehouse/video/7193622478374096129",
+      "platform": "TikTok",
+      "format": "video",
+      "year": 2023,
+      "types": [
+        "local-business",
+        "ecommerce"
+      ],
+      "move": "Owner-led day-in-the-life of a sell-out shift; the queue and empty trays are the social proof",
+      "evidence": "checked 2026-12-04; posted 2023-01-28, 21.5M plays, 3.3M likes (TikTok page data). Later post shows a production kitchen for worldwide shipping (1.9M plays). (from title and caption; watch before relying on it)",
+      "tags": [
+        "day-in-life",
+        "owner",
+        "sell-out"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "dollar-shave-club-launch",
+      "name": "Our Blades Are F***ing Great",
+      "maker": "Dollar Shave Club (Michael Dubin)",
+      "url": "https://www.youtube.com/watch?v=ZUG9qYTJMsI",
+      "platform": "YouTube",
+      "format": "ad",
+      "year": 2012,
+      "types": [
+        "ecommerce"
+      ],
+      "move": "The founder delivers the price-and-value pitch himself, deadpan, in one walking take through the warehouse",
+      "evidence": "checked 2026-12-04; uploaded 2012-03-06, 93 s, 29,097,018 views. Order and sales claims widely repeated but not verified here. (from title and caption; watch before relying on it)",
+      "tags": [
+        "founder",
+        "deadpan",
+        "price"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "purple-raw-egg-test",
+      "name": "Raw egg test (Goldilocks)",
+      "maker": "Purple",
+      "url": "https://www.youtube.com/watch?v=4BvwpjaGZCQ",
+      "platform": "YouTube",
+      "format": "ad",
+      "year": 2016,
+      "types": [
+        "ecommerce"
+      ],
+      "move": "A physical proof test (raw eggs under a pane of glass) turns an invisible benefit into something you can see",
+      "evidence": "checked 2026-12-04; uploaded 2016-04-26, 239 s, 206,191,479 views (paid views likely; not verified). (from title and caption; watch before relying on it)",
+      "tags": [
+        "proof-demo",
+        "test",
+        "humor"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "squatty-potty-unicorn",
+      "name": "This Unicorn Changed the Way I Poop",
+      "maker": "Squatty Potty",
+      "url": "https://www.youtube.com/watch?v=YbYWhdLO43Q",
+      "platform": "YouTube",
+      "format": "ad",
+      "year": 2015,
+      "types": [
+        "ecommerce"
+      ],
+      "move": "Takes an embarrassing product and explains how it works through an absurd fairy-tale character, so people can share it",
+      "evidence": "checked 2026-12-04; uploaded 2015-10-06, 173 s, 42,855,940 views. Sales-lift claims not verified here. (from title and caption; watch before relying on it)",
+      "tags": [
+        "absurd",
+        "explain",
+        "shareable"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "blendtec-will-it-blend-iphone",
+      "name": "Will It Blend? - iPhone",
+      "maker": "Blendtec (Tom Dickson)",
+      "url": "https://www.youtube.com/watch?v=qg1ckCkm8YI",
+      "platform": "YouTube",
+      "format": "video",
+      "year": 2007,
+      "types": [
+        "ecommerce"
+      ],
+      "move": "A repeatable series question ('Will it blend?') applied to the hottest product of the week; the demo is the stunt",
+      "evidence": "checked 2026-12-04; uploaded 2007-07-10, 97 s, 13,155,632 views. (from title and caption; watch before relying on it)",
+      "tags": [
+        "series",
+        "stunt",
+        "newsjack"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "slack-so-yeah-we-tried-slack",
+      "name": "So Yeah, We Tried Slack",
+      "maker": "Slack",
+      "url": "https://www.youtube.com/watch?v=B6zVzWU95Sw",
+      "platform": "YouTube",
+      "format": "ad",
+      "year": 2014,
+      "types": [
+        "saas"
+      ],
+      "move": "A customer-team mockumentary: real-feeling coworkers describe before and after in their own words",
+      "evidence": "checked 2026-12-04; uploaded 2014-08-12, 140 s, 1,479,445 views. (from title and caption; watch before relying on it)",
+      "tags": [
+        "testimonial",
+        "mockumentary",
+        "b2b"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "liquid-death-hey-kids",
+      "name": "Hey Kids, Murder Your Thirst",
+      "maker": "Liquid Death",
+      "url": "https://www.youtube.com/watch?v=jYkKBXqqunE",
+      "platform": "YouTube",
+      "format": "ad",
+      "year": 2019,
+      "types": [
+        "ecommerce"
+      ],
+      "move": "Gives a commodity (canned water) an extreme, consistent brand voice so the ad is about attitude, not the product",
+      "evidence": "checked 2026-12-04; uploaded 2019-05-07, 52 s, 1,250,245 views. Business outcomes not verified here. (from title and caption; watch before relying on it)",
+      "tags": [
+        "brand-voice",
+        "parody",
+        "commodity"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "ana-opara-first-wip",
+      "name": "Tiny Glade first WIP tweet",
+      "maker": "Anastasia Opara (Pounce Light)",
+      "url": "https://twitter.com/anastasiaopara/status/1454793167530778628",
+      "platform": "X",
+      "format": "post",
+      "year": 2021,
+      "types": [
+        "game"
+      ],
+      "move": "Posts a weekend experiment clip with the honest 'early WIP' label and tech hashtags, before the game has a name",
+      "evidence": "checked 2026-12-04; X oEmbed returned the post (2021-10-31): 'Early WIP of my weekend project - a simple #procedural wall-thingy'. Documented as the start of Tiny Glade by howtomarketagame.com.",
+      "tags": [
+        "wip",
+        "pre-announce",
+        "clip"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "ana-opara-wip-arches",
+      "name": "Tiny Glade WIP: arches and paths",
+      "maker": "Anastasia Opara (Pounce Light)",
+      "url": "https://twitter.com/anastasiaopara/status/1469651149422800896",
+      "platform": "X",
+      "format": "post",
+      "year": 2021,
+      "types": [
+        "game"
+      ],
+      "move": "A second WIP clip that shows visible progress since the last one, using #screenshotsaturday to ride a weekly ritual",
+      "evidence": "checked 2026-12-04; X oEmbed returned the post (2021-12-11) with #screenshotsaturday.",
+      "tags": [
+        "wip",
+        "screenshotsaturday",
+        "progress"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "ana-opara-wishlist-thread",
+      "name": "Tiny Glade 257,387 wishlists thread",
+      "maker": "Anastasia Opara (Pounce Light)",
+      "url": "https://twitter.com/anastasiaopara/status/1634569679384502272",
+      "platform": "X",
+      "format": "post",
+      "year": 2023,
+      "types": [
+        "game"
+      ],
+      "move": "Shares exact numbers and the fear behind them ('a game no one would know about'), then explains what worked",
+      "evidence": "checked 2026-12-04; X oEmbed: '#87 top wishlisted game on Steam, having gathered 257,387 wl 3 months since the reveal' (self-reported, 2023-03-11).",
+      "tags": [
+        "numbers",
+        "build-in-public",
+        "thread"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "levelsio-fly-1m-arr",
+      "name": "fly.pieter.com $1M ARR in 17 days",
+      "maker": "Pieter Levels (levelsio)",
+      "url": "https://x.com/levelsio/status/1899596115210891751",
+      "platform": "X",
+      "format": "post",
+      "year": 2025,
+      "types": [
+        "game",
+        "creator"
+      ],
+      "move": "A revenue milestone post with the exact MRR, a scarcity line ('only 3 ads left') and a usage stat, all in one tweet",
+      "evidence": "checked 2026-12-04; X oEmbed (2025-03-11): '$0 to $1 million ARR in just 17 days', '$87,000 MRR', '320,000 people have now flown' (self-reported).",
+      "tags": [
+        "build-in-public",
+        "revenue",
+        "scarcity"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "levelsio-420k-month",
+      "name": "$420K/month revenue record",
+      "maker": "Pieter Levels (levelsio)",
+      "url": "https://x.com/levelsio/status/1837707857372106992",
+      "platform": "X",
+      "format": "post",
+      "year": 2024,
+      "types": [
+        "saas",
+        "creator"
+      ],
+      "move": "A portfolio revenue breakdown, one line per product with its monthly figure, so every product gets a link",
+      "evidence": "checked 2026-12-04; X oEmbed (2024-09-22): 'I hit a new $420,000/mo revenue record... At ~80% profit' with per-product lines (self-reported).",
+      "tags": [
+        "revenue",
+        "breakdown",
+        "links"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "dickiebush-ship30-frameworks",
+      "name": "Ship 30 5 business frameworks thread",
+      "maker": "Dickie Bush (Ship 30 for 30)",
+      "url": "https://x.com/dickiebush/status/1777676743043625014",
+      "platform": "X",
+      "format": "post",
+      "year": 2024,
+      "types": [
+        "creator"
+      ],
+      "move": "Opens with origin plus proof ('60 writers... over 10,000 people... 7 figures'), then promises a numbered list",
+      "evidence": "checked 2026-12-04; X oEmbed (2024-04-09) text as quoted (self-reported).",
+      "tags": [
+        "thread",
+        "proof-hook",
+        "listicle"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "dickiebush-ogilvy-breakdown",
+      "name": "Ogilvy 'How to write' memo breakdown",
+      "maker": "Dickie Bush",
+      "url": "https://x.com/dickiebush/status/1399879281652678664",
+      "platform": "X",
+      "format": "post",
+      "year": 2021,
+      "types": [
+        "creator"
+      ],
+      "move": "Borrows authority: breaks down a famous primary source (Ogilvy's 10-bullet memo) one bullet per tweet",
+      "evidence": "checked 2026-12-04; X oEmbed (2021-06-02): 'in just 10 bullets he put together a masterclass in effective writing. Here's a breakdown'.",
+      "tags": [
+        "breakdown",
+        "authority",
+        "thread"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "dickiebush-course-stack",
+      "name": "Ship 30 tech-stack thread",
+      "maker": "Dickie Bush",
+      "url": "https://x.com/dickiebush/status/1443727830349754368",
+      "platform": "X",
+      "format": "post",
+      "year": 2021,
+      "types": [
+        "creator",
+        "saas"
+      ],
+      "move": "Launch-week thread that shares the behind-the-scenes tool stack, so the launch is useful to non-buyers",
+      "evidence": "checked 2026-12-04; X oEmbed (2021-10-01): 'Ship 30 for 30 will help over 600 writers... Here's the stack'.",
+      "tags": [
+        "behind-scenes",
+        "stack",
+        "launch"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "marclou-trustmrr",
+      "name": "TrustMRR launch post",
+      "maker": "Marc Lou",
+      "url": "https://x.com/marclou/status/1983985733095325873",
+      "platform": "X",
+      "format": "post",
+      "year": 2025,
+      "types": [
+        "saas"
+      ],
+      "move": "Launches by naming a shared annoyance ('Bye bye fake MRR screenshots'), then gives a 3-step how-it-works",
+      "evidence": "checked 2026-12-04; X oEmbed (2025-10-30) text: '1. Upload a read-only Stripe API key 2. Get a free page... 3. ...dofollow backlink'.",
+      "tags": [
+        "enemy",
+        "3-steps",
+        "launch"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "tailscale-new-internet",
+      "name": "The New Internet",
+      "maker": "Tailscale (Avery Pennarun)",
+      "url": "https://tailscale.com/blog/new-internet",
+      "platform": "website",
+      "format": "post",
+      "year": 2024,
+      "types": [
+        "devtool",
+        "saas"
+      ],
+      "move": "A founder vision essay that argues for a new way of doing things and names the company only late",
+      "evidence": "checked 2026-12-04; page live. HN discussion: 517 points, 305 comments (news.ycombinator.com/item?id=41080991, 2024-07-26).",
+      "tags": [
+        "essay",
+        "vision",
+        "hn"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "rge-duolingo-daily-reminder",
+      "name": "Duolingo daily reminder email",
+      "maker": "Duolingo",
+      "url": "https://reallygoodemails.com/emails/daily-reminder-email-design-from-duolingo",
+      "platform": "email",
+      "format": "email",
+      "year": 2014,
+      "types": [
+        "mobile-app"
+      ],
+      "move": "A one-job reminder with a progress bar to the next level, so the reader sees how close they are",
+      "evidence": "checked 2026-12-04; RGE page live (dated 2014-05-08). Progress-bar detail from RGE commentary (search summary). (from title and caption; watch before relying on it)",
+      "tags": [
+        "reminder",
+        "progress",
+        "habit"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "rge-duolingo-welcome",
+      "name": "Welcome to Duolingo! Our top tip",
+      "maker": "Duolingo",
+      "url": "https://reallygoodemails.com/emails/welcome-to-duolingo-our-top-tip-to-get-you-started",
+      "platform": "email",
+      "format": "email",
+      "year": 2022,
+      "types": [
+        "mobile-app"
+      ],
+      "move": "The welcome email gives one top tip instead of a feature tour",
+      "evidence": "checked 2026-12-04; RGE page live (dated 2022-05-29); subject 'Welcome to Duolingo! Our top tip to get you started'. (from title and caption; watch before relying on it)",
+      "tags": [
+        "welcome",
+        "one-tip",
+        "onboarding"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "rge-duolingo-chess",
+      "name": "Chess is here. Your move.",
+      "maker": "Duolingo",
+      "url": "https://reallygoodemails.com/emails/chess-is-here-your-move",
+      "platform": "email",
+      "format": "email",
+      "year": 2025,
+      "types": [
+        "mobile-app"
+      ],
+      "move": "A launch subject line that puns on the new feature and doubles as the CTA ('Your move.')",
+      "evidence": "checked 2026-12-04; RGE page live (dated 2025-07-16); sent with Amazon SES per RGE. (from title and caption; watch before relying on it)",
+      "tags": [
+        "subject-line",
+        "pun",
+        "launch"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "rge-linear-welcome",
+      "name": "Welcome to Linear",
+      "maker": "Linear",
+      "url": "https://reallygoodemails.com/emails/welcome-to-linear",
+      "platform": "email",
+      "format": "email",
+      "year": 2023,
+      "types": [
+        "saas",
+        "devtool"
+      ],
+      "move": "A minimal welcome that points new users to the weekly changelog, so a habit of product updates starts on day one",
+      "evidence": "checked 2026-12-04; RGE page live (dated 2023-01-10), sent with Mailgun. Changelog pointer from a search summary of the email. (from title and caption; watch before relying on it)",
+      "tags": [
+        "welcome",
+        "changelog",
+        "minimal"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "rge-cursor-connect-repos",
+      "name": "Connect your repos to Cursor",
+      "maker": "Cursor (Anysphere)",
+      "url": "https://reallygoodemails.com/emails/cursor-connect-repos-onboarding",
+      "platform": "email",
+      "format": "email",
+      "year": 2026,
+      "types": [
+        "devtool"
+      ],
+      "move": "The onboarding email asks for the single activation step ('connect your repos') as the subject itself",
+      "evidence": "checked 2026-12-04; RGE page live (dated 2026-10-27), sent with Customer.io. (from title and caption; watch before relying on it)",
+      "tags": [
+        "activation",
+        "onboarding",
+        "one-step"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "rge-vercel-first-deploy",
+      "name": "Ship your first Vercel deployment in minutes",
+      "maker": "Vercel",
+      "url": "https://reallygoodemails.com/emails/vercel-hobby-account-activation",
+      "platform": "email",
+      "format": "email",
+      "year": 2026,
+      "types": [
+        "devtool"
+      ],
+      "move": "The activation subject promises the first win and how long it takes ('in minutes')",
+      "evidence": "checked 2026-12-04; RGE page live (dated 2026-11-05), sent with Customer.io. (from title and caption; watch before relying on it)",
+      "tags": [
+        "activation",
+        "time-promise",
+        "onboarding"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "rge-todoist-30-seconds",
+      "name": "Take control of your day in 30 seconds",
+      "maker": "Todoist (Doist)",
+      "url": "https://reallygoodemails.com/emails/todoist-first-task-onboarding",
+      "platform": "email",
+      "format": "email",
+      "year": 2026,
+      "types": [
+        "saas",
+        "mobile-app"
+      ],
+      "move": "A first-name subject plus a tiny time cost ('in 30 seconds') to get the first task created",
+      "evidence": "checked 2026-12-04; RGE page live (dated 2026-11-09), sent with Iterable. (from title and caption; watch before relying on it)",
+      "tags": [
+        "personalized",
+        "time-cost",
+        "first-task"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "rge-ollama-model-launch",
+      "name": "Mistral Large 4 is now open source on Ollama",
+      "maker": "Ollama",
+      "url": "https://reallygoodemails.com/emails/ollama-mistral-large-open-source",
+      "platform": "email",
+      "format": "email",
+      "year": 2026,
+      "types": [
+        "open-source",
+        "devtool"
+      ],
+      "move": "Newsjacks a partner's release; the subject states the news and the user benefit (lower pricing) together",
+      "evidence": "checked 2026-12-04; RGE page live (dated 2026-10-30). (from title and caption; watch before relying on it)",
+      "tags": [
+        "newsjack",
+        "open-source",
+        "launch"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "rge-framer-monthly",
+      "name": "Framer Monthly",
+      "maker": "Framer",
+      "url": "https://reallygoodemails.com/emails/framer-monthly-product-update",
+      "platform": "email",
+      "format": "email",
+      "year": 2026,
+      "types": [
+        "saas",
+        "website"
+      ],
+      "move": "A predictable, named monthly digest instead of one-off feature blasts, so the cadence becomes the brand",
+      "evidence": "checked 2026-12-04; RGE page live (dated 2026-10-20). Body not machine-readable (image). (from title and caption; watch before relying on it)",
+      "tags": [
+        "digest",
+        "cadence",
+        "product-update"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "rge-alltrails-leaf-peeping",
+      "name": "New! Find trails for leaf peeping",
+      "maker": "AllTrails",
+      "url": "https://reallygoodemails.com/emails/alltrails-fall-foliage-leaf-peeping",
+      "platform": "email",
+      "format": "email",
+      "year": 2026,
+      "types": [
+        "mobile-app"
+      ],
+      "move": "Ties a feature to the season the reader is in right now (fall foliage)",
+      "evidence": "checked 2026-12-04; RGE page live (dated 2026-10-12). (from title and caption; watch before relying on it)",
+      "tags": [
+        "seasonal",
+        "feature",
+        "timely"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "lenny-duolingo-growth",
+      "name": "How Duolingo reignited user growth",
+      "maker": "Jorge Mazal for Lenny's Newsletter (Lenny Rachitsky)",
+      "url": "https://www.lennysnewsletter.com/p/how-duolingo-reignited-user-growth",
+      "platform": "email",
+      "format": "email",
+      "year": 2023,
+      "types": [
+        "mobile-app",
+        "creator"
+      ],
+      "move": "A guest insider tells the full story with real numbers and the failures first, which made it one of the most-shared growth posts",
+      "evidence": "checked 2026-12-04; page live, dated 2023-02-28, shows 1,027 likes; text cites '350% growth acceleration' and '4.5x growth' (company insider, self-reported).",
+      "tags": [
+        "case-study",
+        "numbers",
+        "guest-post"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "gamediscoverco-mortal-rite",
+      "name": "This game used TikTok to get 120m views, 60k Steam wishlists",
+      "maker": "Simon Carless (GameDiscoverCo)",
+      "url": "https://newsletter.gamediscover.co/p/this-game-used-tiktok-to-get-120m",
+      "platform": "email",
+      "format": "email",
+      "year": 2022,
+      "types": [
+        "game"
+      ],
+      "move": "The headline is the result with both numbers; the body shows the developer's own chart of views against wishlists",
+      "evidence": "checked 2026-12-04; page live (also republished at gamedeveloper.com). Figures self-reported by Round Toast Studios.",
+      "tags": [
+        "numbers-headline",
+        "case-study",
+        "newsletter"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "james-clear-3-2-1",
+      "name": "3-2-1 Thursday newsletter",
+      "maker": "James Clear",
+      "url": "https://jamesclear.com/3-2-1",
+      "platform": "email",
+      "format": "email",
+      "year": 2026,
+      "types": [
+        "creator"
+      ],
+      "move": "A fixed format in the name (3 ideas, 2 quotes, 1 question) that readers can skim in a minute, every week",
+      "evidence": "checked 2026-12-04; archive page live with dated issues back to 2021. List size not verified here.",
+      "tags": [
+        "format",
+        "weekly",
+        "skim"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "tim-ferriss-5-bullet-friday",
+      "name": "5-Bullet Friday",
+      "maker": "Tim Ferriss",
+      "url": "https://tim.blog/5-bullet-friday/",
+      "platform": "email",
+      "format": "email",
+      "year": 2026,
+      "types": [
+        "creator"
+      ],
+      "move": "Five short recommendations every Friday; the constraint is the promise",
+      "evidence": "checked 2026-12-04; signup and archive page live.",
+      "tags": [
+        "format",
+        "curation",
+        "weekly"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "austin-kleon-newsletter",
+      "name": "Austin Kleon's weekly newsletter",
+      "maker": "Austin Kleon",
+      "url": "https://austinkleon.com/newsletter/",
+      "platform": "email",
+      "format": "email",
+      "year": 2026,
+      "types": [
+        "creator"
+      ],
+      "move": "A short weekly list of things the author found, so readers get the author's taste, not his pitch",
+      "evidence": "checked 2026-12-04; newsletter page live.",
+      "tags": [
+        "curation",
+        "weekly",
+        "taste"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "morning-brew-daily",
+      "name": "Morning Brew daily issue",
+      "maker": "Morning Brew",
+      "url": "https://www.morningbrew.com/issues/latest",
+      "platform": "email",
+      "format": "email",
+      "year": 2026,
+      "types": [
+        "creator",
+        "website"
+      ],
+      "move": "Business news rewritten in a casual voice with puns in the section heads, built for a 5-minute morning read",
+      "evidence": "checked 2026-12-04; 'Latest Issue | Morning Brew' returned 200 via curl (rolling URL, changes daily). Performance not verified.",
+      "tags": [
+        "voice",
+        "daily",
+        "news"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "dropbox-hn-2007",
+      "name": "My YC app: Dropbox - Throw away your USB drive",
+      "maker": "Drew Houston (Dropbox)",
+      "url": "https://news.ycombinator.com/item?id=8863",
+      "platform": "Hacker News",
+      "format": "launch",
+      "year": 2007,
+      "types": [
+        "saas"
+      ],
+      "move": "Title names the old thing it replaces ('Throw away your USB drive'); the founder answers critics in the thread",
+      "evidence": "checked 2026-12-04; HN item live; 104 points, 71 comments, 2007-04-04 (HN API).",
+      "tags": [
+        "replace-x",
+        "founder",
+        "hn"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "supabase-launch-hn",
+      "name": "Supabase (YC S20) - An open source Firebase alternative",
+      "maker": "Supabase (Paul Copplestone, Ant Wilson)",
+      "url": "https://news.ycombinator.com/item?id=23319901",
+      "platform": "Hacker News",
+      "format": "launch",
+      "year": 2020,
+      "types": [
+        "devtool",
+        "open-source"
+      ],
+      "move": "Positions as 'open source [famous product] alternative', a one-line category everyone on HN understands",
+      "evidence": "checked 2026-12-04; 1,120 points, 366 comments, 2020-05-27 (HN API).",
+      "tags": [
+        "alternative-to",
+        "open-source",
+        "hn"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "plausible-show-hn",
+      "name": "Show HN: Plausible - Self-Hosted Google Analytics alternative",
+      "maker": "Plausible (Marko Saric, Uku Taht)",
+      "url": "https://news.ycombinator.com/item?id=24696145",
+      "platform": "Hacker News",
+      "format": "launch",
+      "year": 2020,
+      "types": [
+        "open-source",
+        "saas"
+      ],
+      "move": "A Show HN title built on the incumbent's name plus the value the audience cares about (self-hosted)",
+      "evidence": "checked 2026-12-04; 351 points, 139 comments, 2020-10-06 (HN API).",
+      "tags": [
+        "show-hn",
+        "alternative-to",
+        "privacy"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "ollama-show-hn",
+      "name": "Show HN: Ollama - Run LLMs on your Mac",
+      "maker": "Ollama (Jeffrey Morgan)",
+      "url": "https://news.ycombinator.com/item?id=36802582",
+      "platform": "Hacker News",
+      "format": "launch",
+      "year": 2023,
+      "types": [
+        "open-source",
+        "devtool"
+      ],
+      "move": "A five-word promise naming the outcome and the machine you already own",
+      "evidence": "checked 2026-12-04; 284 points, 94 comments, 2023-07-20 (HN API).",
+      "tags": [
+        "show-hn",
+        "short-title",
+        "local"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "valtown-show-hn",
+      "name": "Show HN: Val Town - A Cloud Scripting Site",
+      "maker": "Val Town (Steve Krouse)",
+      "url": "https://news.ycombinator.com/item?id=34343122",
+      "platform": "Hacker News",
+      "format": "launch",
+      "year": 2023,
+      "types": [
+        "devtool"
+      ],
+      "move": "The founder posts it himself and stays in the comments, which turns the launch into a conversation",
+      "evidence": "checked 2026-12-04; 332 points, 71 comments, 2023-01-11 (HN API). Founder posted as stevekrouse.",
+      "tags": [
+        "show-hn",
+        "founder",
+        "comments"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "posthog-launch-hn",
+      "name": "Launch HN: PostHog (YC W20) - open-source product analytics",
+      "maker": "PostHog (James Hawkins, Tim Glaser)",
+      "url": "https://news.ycombinator.com/item?id=22376732",
+      "platform": "Hacker News",
+      "format": "launch",
+      "year": 2020,
+      "types": [
+        "open-source",
+        "saas"
+      ],
+      "move": "A Launch HN text post: the founders tell why they built it and ask for feedback, with no link-out",
+      "evidence": "checked 2026-12-04; 282 points, 83 comments, 2020-02-20 (HN API).",
+      "tags": [
+        "launch-hn",
+        "text-post",
+        "feedback"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "bun-hn-launch",
+      "name": "Bun: Fast JavaScript runtime, transpiler, and NPM client written in Zig",
+      "maker": "Jarred Sumner (Bun / Oven)",
+      "url": "https://news.ycombinator.com/item?id=31993429",
+      "platform": "Hacker News",
+      "format": "launch",
+      "year": 2022,
+      "types": [
+        "open-source",
+        "devtool"
+      ],
+      "move": "Leads with benchmark speed on a landing page built for the launch (bun.sh/?launch)",
+      "evidence": "checked 2026-12-04; 1,431 points, 314 comments, 2022-07-05 (HN API); submitted URL https://bun.sh/?launch.",
+      "tags": [
+        "benchmarks",
+        "speed",
+        "hn"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "supabase-launch-week-16",
+      "name": "Supabase Launch Week 16",
+      "maker": "Supabase",
+      "url": "https://supabase.com/launch-week",
+      "platform": "website",
+      "format": "launch",
+      "year": 2026,
+      "types": [
+        "devtool",
+        "open-source"
+      ],
+      "move": "Bundles releases into one dated week (one per day for 5 days) with a 'claim your card' ticket that people share",
+      "evidence": "checked 2026-12-04; page live: 'Launch Week 16 | 5 days of Supabase | Starts 7th December, 2026 | Claim your card'.",
+      "tags": [
+        "launch-week",
+        "ticket",
+        "cadence"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "linear-ph-new-linear",
+      "name": "The New Linear (Product Hunt)",
+      "maker": "Linear",
+      "url": "https://www.producthunt.com/products/linear/launches/the-new-linear",
+      "platform": "Product Hunt",
+      "format": "launch",
+      "year": 2024,
+      "types": [
+        "saas",
+        "devtool"
+      ],
+      "move": "Relaunches a known product on Product Hunt as 'The New X', with a positioning tagline instead of a feature list",
+      "evidence": "checked 2026-12-04 via WebFetch (curl got 403); launch 2024-04-02, tagline 'The purpose-built system for product development'. Vote count ambiguous on page. Linear also won Launch of the Day 2020-06-30 per its PH awards page (search summary).",
+      "tags": [
+        "relaunch",
+        "tagline",
+        "product-hunt"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "exploding-kittens-kickstarter",
+      "name": "Exploding Kittens",
+      "maker": "Exploding Kittens (Elan Lee, Matthew Inman, Shane Small)",
+      "url": "https://www.kickstarter.com/projects/elanlee/exploding-kittens",
+      "platform": "website",
+      "format": "launch",
+      "year": 2015,
+      "types": [
+        "ecommerce",
+        "creator"
+      ],
+      "move": "A tiny goal ($10K) that is beaten instantly, which turns the campaign into a story about how far over it can go",
+      "evidence": "checked 2026-12-04 via Wayback snapshot 2026-11-08 (Kickstarter returns 403 to bots): $8,782,571 pledged of $10,000 goal, 219,382 backers.",
+      "tags": [
+        "kickstarter",
+        "low-goal",
+        "momentum"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "pebble-kickstarter",
+      "name": "Pebble: E-Paper Watch for iPhone and Android",
+      "maker": "Pebble Technology (Eric Migicovsky)",
+      "url": "https://www.kickstarter.com/projects/getpebble/pebble-e-paper-watch-for-iphone-and-android",
+      "platform": "website",
+      "format": "launch",
+      "year": 2012,
+      "types": [
+        "ecommerce"
+      ],
+      "move": "Pre-sells hardware with a founder demo video and early-bird reward tiers",
+      "evidence": "checked 2026-12-04 via Wayback snapshot 2026-11-26: $10,266,845 pledged of $100,000 goal, 68,929 backers.",
+      "tags": [
+        "kickstarter",
+        "pre-sale",
+        "hardware"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "tiny-glade-steam",
+      "name": "Tiny Glade Steam page",
+      "maker": "Pounce Light (Anastasia Opara, Tomasz Stachowiak)",
+      "url": "https://store.steampowered.com/app/2198150/",
+      "platform": "Steam",
+      "format": "store",
+      "year": 2024,
+      "types": [
+        "game"
+      ],
+      "move": "The short description is the fantasy in one sentence ('doodle whimsical castles'), and the capsule shows the toy, not a logo wall",
+      "evidence": "checked 2026-12-04; page live; released 2024-09-23; 23,325 recommendations; 2 trailers, 9 screenshots (Steam appdetails). 10K wishlists in first 24h (howtomarketagame.com).",
+      "tags": [
+        "steam",
+        "fantasy-line",
+        "capsule"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "balatro-steam",
+      "name": "Balatro Steam page",
+      "maker": "LocalThunk / Playstack",
+      "url": "https://store.steampowered.com/app/2379780/",
+      "platform": "Steam",
+      "format": "store",
+      "year": 2024,
+      "types": [
+        "game"
+      ],
+      "move": "The first words of the description are a 3-word category the buyer already understands: 'The poker roguelike.'",
+      "evidence": "checked 2026-12-04; page live; released 2024-02-20; 163,890 recommendations (Steam appdetails).",
+      "tags": [
+        "steam",
+        "category-line",
+        "short"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "vampire-survivors-steam",
+      "name": "Vampire Survivors Steam page",
+      "maker": "poncle",
+      "url": "https://store.steampowered.com/app/1794680/",
+      "platform": "Steam",
+      "format": "store",
+      "year": 2022,
+      "types": [
+        "game"
+      ],
+      "move": "An imperative first line that is the core loop ('Mow down thousands of night creatures and survive until dawn!')",
+      "evidence": "checked 2026-12-04; page live; released 2022-10-20; 254,593 recommendations.",
+      "tags": [
+        "steam",
+        "verb-first",
+        "loop"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "lethal-company-steam",
+      "name": "Lethal Company Steam page",
+      "maker": "Zeekerss",
+      "url": "https://store.steampowered.com/app/1966720/",
+      "platform": "Steam",
+      "format": "store",
+      "year": 2023,
+      "types": [
+        "game"
+      ],
+      "move": "A one-sentence description that states genre, verb and dark joke: 'scavenging... to sell scrap to the Company'",
+      "evidence": "checked 2026-12-04; page live; released 2023-10-23; 412,565 recommendations; 1 trailer.",
+      "tags": [
+        "steam",
+        "one-sentence",
+        "solo-dev"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "thronefall-steam",
+      "name": "Thronefall Steam page",
+      "maker": "Grizzly Games (Jonas Tyroller, Paul Schnepf) / Mythwright",
+      "url": "https://store.steampowered.com/app/2239150/",
+      "platform": "Steam",
+      "format": "store",
+      "year": 2024,
+      "types": [
+        "game"
+      ],
+      "move": "Leads with the word 'minimalist' to set scope and price expectations at once",
+      "evidence": "checked 2026-12-04; page live; released 2024-10-11; 23,516 recommendations; short description 'A minimalist game about building and defending your little kingdom.'",
+      "tags": [
+        "steam",
+        "scope",
+        "minimal"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "dredge-steam",
+      "name": "DREDGE Steam page",
+      "maker": "Black Salt Games / Team17",
+      "url": "https://store.steampowered.com/app/1562430/",
+      "platform": "Steam",
+      "format": "store",
+      "year": 2023,
+      "types": [
+        "game"
+      ],
+      "move": "A cozy genre plus a twist in one line: 'a fishing adventure with a sinister undercurrent'",
+      "evidence": "checked 2026-12-04; page live; released 2023-03-30; 48,939 recommendations; 5 trailers, 13 screenshots.",
+      "tags": [
+        "steam",
+        "twist",
+        "genre"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "peak-steam",
+      "name": "PEAK Steam page",
+      "maker": "Team PEAK (Aggro Crab, Landfall)",
+      "url": "https://store.steampowered.com/app/3527290/",
+      "platform": "Steam",
+      "format": "store",
+      "year": 2025,
+      "types": [
+        "game"
+      ],
+      "move": "Sells the failure ('the slightest mistake can spell your doom'), which is what co-op friends clip and share",
+      "evidence": "checked 2026-12-04; page live; released 2025-06-16; 320,604 recommendations.",
+      "tags": [
+        "steam",
+        "co-op",
+        "failure"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "isadoras-edge-steam",
+      "name": "Isadora's Edge Steam page (coming soon)",
+      "maker": "InboundShovel Games",
+      "url": "https://store.steampowered.com/app/3125320/",
+      "platform": "Steam",
+      "format": "store",
+      "year": 2026,
+      "types": [
+        "game"
+      ],
+      "move": "A coming-soon page opened years early so every devlog and Short has a wishlist target",
+      "evidence": "checked 2026-12-04; page live, status 'Coming soon', 5 screenshots. Developer's YouTube Shorts reach 1.5M views; wishlist total not verified.",
+      "tags": [
+        "steam",
+        "coming-soon",
+        "wishlist"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "webfishing-steam",
+      "name": "WEBFISHING Steam page",
+      "maker": "lamedeveloper",
+      "url": "https://store.steampowered.com/app/3146520/",
+      "platform": "Steam",
+      "format": "store",
+      "year": 2024,
+      "types": [
+        "game"
+      ],
+      "move": "An honest, playful one-liner about what you actually do ('a multiplayer chatroom-focused fishing game')",
+      "evidence": "checked 2026-12-04; page live; released 2024-10-11; 57,463 recommendations.",
+      "tags": [
+        "steam",
+        "honest",
+        "multiplayer"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "duolingo-app-store",
+      "name": "Duolingo App Store page",
+      "maker": "Duolingo",
+      "url": "https://apps.apple.com/us/app/duolingo-learn-languages/id570060128",
+      "platform": "App Store",
+      "format": "store",
+      "year": 2012,
+      "types": [
+        "mobile-app"
+      ],
+      "move": "Keeps the store page current with live-event promos, so the listing changes with the season",
+      "evidence": "checked 2026-12-04; page live (US); 4.72 stars from 5,659,818 ratings (iTunes API). Live-event promo text seen on page; attribution uncertain.",
+      "tags": [
+        "app-store",
+        "ratings",
+        "events"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "cal-ai-app-store",
+      "name": "Cal AI App Store page",
+      "maker": "Viral Development LLC (Cal AI)",
+      "url": "https://apps.apple.com/us/app/cal-ai-calorie-tracker/id6480417616",
+      "platform": "App Store",
+      "format": "store",
+      "year": 2024,
+      "types": [
+        "mobile-app"
+      ],
+      "move": "The app name says the category ('Calorie Tracker') so search and creator videos land on a page that matches",
+      "evidence": "checked 2026-12-04; page live (US); 4.8 stars from 378,266 ratings; released 2024-04-08 (iTunes API).",
+      "tags": [
+        "app-store",
+        "name-keyword",
+        "ugc-landing"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "flighty-app-store",
+      "name": "Flighty App Store page",
+      "maker": "Flighty (Ryan Jones)",
+      "url": "https://apps.apple.com/us/app/flighty-live-flight-tracker/id1358823008",
+      "platform": "App Store",
+      "format": "store",
+      "year": 2019,
+      "types": [
+        "mobile-app"
+      ],
+      "move": "The name carries the job ('Live Flight Tracker'), and the page leads with polish that earned Apple recognition",
+      "evidence": "checked 2026-12-04; page live (US); 4.85 stars from 166,331 ratings (iTunes API); page text mentions 'Apple Design Award'.",
+      "tags": [
+        "app-store",
+        "craft",
+        "award"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "finch-app-store",
+      "name": "Finch App Store page",
+      "maker": "Finch Care PBC",
+      "url": "https://apps.apple.com/us/app/finch-self-care-pet/id1528595748",
+      "platform": "App Store",
+      "format": "store",
+      "year": 2021,
+      "types": [
+        "mobile-app"
+      ],
+      "move": "Names the emotional hook in the title ('Self-Care Pet'): a character to care for, not a habit tracker",
+      "evidence": "checked 2026-12-04; page live (US); 4.95 stars from 782,487 ratings (iTunes API).",
+      "tags": [
+        "app-store",
+        "character",
+        "emotion"
+      ],
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "locket-app-store",
+      "name": "Locket Widget App Store page",
+      "maker": "Locket Labs (Matt Moss)",
+      "url": "https://apps.apple.com/us/app/locket-widget/id1600525061",
+      "platform": "App Store",
+      "format": "store",
+      "year": 2021,
+      "types": [
+        "mobile-app"
+      ],
+      "move": "The name is the mechanic ('Widget'): photos from friends land on your home screen, explained in two words",
+      "evidence": "checked 2026-12-04; page live (US); 4.76 stars from 599,339 ratings; released 2021-12-30 (iTunes API).",
+      "tags": [
+        "app-store",
+        "mechanic",
+        "social"
+      ],
+      "checked": "2026-12-04"
+    }
+  ]
+}

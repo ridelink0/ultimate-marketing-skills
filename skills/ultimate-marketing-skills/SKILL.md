@@ -1,13 +1,15 @@
 ---
 name: ultimate-marketing-skills
-description: Use whenever someone wants to market, launch, promote or grow an app, game, website, SaaS, developer tool, local business, store or creator account - social posts, short-form video for TikTok, Reels and YouTube Shorts, X and LinkedIn threads, Reddit and Discord launches, Product Hunt and Show HN, store pages, ad and competitor research, a content calendar, or "what should I do to get users". Runs advised, assisted or autonomous: plans, writes in the founder's voice, renders captioned vertical video with ffmpeg, queues everything for approval, and publishes approved posts through official APIs inside a written policy.
+description: Use whenever someone wants to market, launch, promote or grow an app, game, website, SaaS, developer tool, local business, store or creator account, including the one-line ask "I need marketing for this app". Video first - short-form video for TikTok, Reels, YouTube Shorts, LinkedIn and X, studied as a 3x3 frame sheet and storyboarded - plus photos and carousels, posts and threads, emails, Reddit and Discord launches, Product Hunt and Show HN, store pages, Google, YouTube, Meta and TikTok ads, analytics, ad and competitor research, and a content calendar. Runs advised, assisted or autonomous, from the terminal or from Claude Duet and the Claude app through Remote Control: plans, writes in the founder's voice, renders captioned vertical video with ffmpeg, queues everything for approval, and publishes or spends only inside a written policy.
 ---
 
 # Ultimate Marketing Skills
 
-The studio's marketing desk, and the code that runs it. Social first: the
-feeds decide who sees what, so the work is native video, honest posts in a
-real voice, and a loop that measures what landed. Old-era tactics (press
+The studio's marketing desk, and the code that runs it. Video first: the
+feeds decide who sees what, and they lead with video, so the work is native
+video built from real product footage, photos and posts in a real voice, an
+email list, and a loop that measures what landed. Everything UMS learns from
+is credited in CREDITS.md: every source, every real example, every pack. Old-era tactics (press
 releases nobody reads, hashtag walls, bought followers) are out.
 
 ## How marketing works now
@@ -63,6 +65,16 @@ deals): `references/sales.md` and the `sales-playbook` skill. Email
 (sequences, newsletters, launch emails, deliverability): `references/email.md`
 and the `email-marketing` skill.
 
+## "I need marketing for this app"
+
+That sentence, from the terminal or from Claude Duet or the Claude app over
+Remote Control (`references/duet.md`), is the whole brief. Run the one-ask
+route in `references/workflows.md` without a questionnaire: read the repo,
+write the brief, pick the ladder, study real references, plan two weeks video
+first, make and check everything, queue it, and report in two sentences. Ask
+at most one question. For anything smaller, pick the lightest workflow in the
+same file that answers the request.
+
 ## Start every job here
 
 ```bash
@@ -101,14 +113,18 @@ only when the person asks: `ums mode autopilot --from-chat "<their words>"`.
 
 1. **Brief and voice.** `.ums/brief.md`, `.ums/voice.md`. Voice comes from
    what the founder actually wrote, never adjectives. `references/copy.md`.
-2. **Research.** Competitors' live ads and the formats winning this month:
-   `ums adlib "<category>"` gives the official libraries; read
-   `references/visual-research.md`. Save screenshots to `.ums/research/`.
+2. **Research.** Look at real things before deciding: `ums refs --type <t>
+   --format video` lists credited examples with the move worth taking;
+   `ums adlib "<category>"` gives the official ad libraries. Watch reference
+   videos with `ums video study <file>`: one 3x3 sheet is the video, read it
+   and fill in the teardown. `references/visual-research.md`.
 3. **Plan.** `ums advise`, then a two-week calendar in `.ums/calendar.md`:
    one idea per post, each with its platform, format and hook.
-4. **Make.** Posts: write, then `ums check --platform <p>` until no errors.
-   Video: storyboard, `ums video build`, `ums video sheet`, open the PNG and
-   look at it, fix, `ums video check`. `references/video.md`.
+4. **Make.** Video first: storyboard, `ums video build`, `ums video study`
+   on your own render and read the sheet, fix, `ums video check`
+   (`references/video.md`). Photos and carousels: `references/visual-research.md`.
+   Posts: write, then `ums check --platform <p>` until no errors. Emails:
+   `references/email.md`.
 5. **Queue.** `ums queue add` for every item. Fix blocking checks.
 6. **Approve.** The person approves items (supervised) or a batch (autopilot).
 7. **Publish.** `ums run` for API routes; Claude in Chrome or the person for
@@ -121,9 +137,10 @@ only when the person asks: `ums mode autopilot --from-chat "<their words>"`.
 | File | When |
 |---|---|
 | `references/new-era.md` | how marketing works now: read before planning |
+| `references/workflows.md` | lightest to hardest workflow, the one-ask route, video routes |
 | `references/autonomy.md` | modes, approvals, one-command workflows, scheduling |
 | `references/platforms.md` | how each feed distributes and what each wants |
-| `references/video.md` | storyboard schema, hooks, captions, audio, tools |
+| `references/video.md` | how video wins now (sourced), watching as a 3x3 sheet, storyboards, sound, paid video |
 | `references/visual-research.md` | ad libraries, swipe files, thumbnails, store art |
 | `references/copy.md` | voice, the copy tells, platform formats |
 | `references/chrome.md` | Claude in Chrome and the built-in browser for assisted publishing |
@@ -132,9 +149,16 @@ only when the person asks: `ums mode autopilot --from-chat "<their words>"`.
 | `references/measure.md` | the weekly loop and reports |
 | `references/claude-surfaces.md` | which Claude surface does which job |
 | `references/mcp.md` | marketing MCP servers and making them cheaper and safer |
+| `references/ads.md` | Google, YouTube, Meta, TikTok and other ads; analytics MCPs; the spend guard |
+| `references/duet.md` | working from Claude Duet, the Claude app or another session |
 | `references/sales.md` | pipeline, outreach rules, discovery calls, deals |
 | `references/email.md` | sequences, newsletters, deliverability, email law |
 | `references/research.md` | where every claim came from, and how to refresh it |
+
+Credits: `ums credits` writes CREDITS.md from `data/sources.json`,
+`data/corpus.json` and `data/integrations.json`. Cite a new source in a
+reference only after adding it to `data/sources.json`; the tests fail on an
+uncredited link.
 
 Sister plugin: Ultimate Frontend Skills builds landing pages, store pages,
 share cards and reference boards. `ums packs` lists it and the other pinned

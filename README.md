@@ -1,11 +1,12 @@
 # Ultimate Marketing Skills
 
-**UMS for Claude.** Market an app, a game, a website, a SaaS or a local
-business from Claude Code, Claude in Chrome or Codex, the way people actually
-find things now: in the feed. One command plans the work, writes it in your
-voice, renders the short videos, checks every post against the platform's own
-limits, and queues it all. Then it publishes as much as you allow, and not a
-post more.
+**UMS for Claude.** Say "I need marketing for this app" and Claude does it:
+reads the project, picks the approach for its type, hours and budget, studies
+real examples, plans two weeks video first, makes the videos, photos, posts
+and emails in your voice, checks every one against the platform's own limits,
+and queues it all. Then it publishes, or spends, as much as you allow, and not
+a post more. Works from Claude Code, Codex, Claude in Chrome, and from Claude
+Duet or the Claude app on your phone through Remote Control.
 
 Plugin id `ultimate-marketing-skills`. Sister plugin to
 [Ultimate Frontend Skills](https://github.com/ridelink0/ultimate-frontend-skills),
@@ -27,8 +28,11 @@ Then ask Claude to run `/ultimate-marketing-skills:doctor`.
 
 ## Try it
 
-Three prompts that work on a fresh install:
+Prompts that work on a fresh install:
 
+- "I need marketing for this app." (the whole job; at most one question)
+- "Study this competitor's ad and tell me what to steal." with a video file
+  (`ums video study`: the video becomes one 3x3 sheet Claude reads)
 - "Market my game. It's a cozy farming roguelike, the Steam page is live, I
   have six hours a week and no budget." (`/ultimate-marketing-skills:market`)
 - "Make a 20-second TikTok from these three screenshots of my app, with
@@ -36,6 +40,59 @@ Three prompts that work on a fresh install:
   (`/ultimate-marketing-skills:video`)
 - "What should I do to get my first 100 users for this SaaS?"
   (`/ultimate-marketing-skills:advise`)
+
+## Lightest to hardest
+
+UMS picks the lightest workflow that answers the request, the way Ultimate
+Frontend Skills picks a route
+([workflows](skills/ultimate-marketing-skills/references/workflows.md)):
+
+| You ask | What happens | Time |
+|---|---|---|
+| one post | written in your voice, checked, queued | minutes |
+| "what should this video be?" | the reference studied as a 3x3 sheet, a teardown, a storyboard and shot list | minutes |
+| a short from a recording | captions, cuts, export per platform, checked | under an hour |
+| a week | calendar, every post, every storyboard | an hour, plus filming |
+| "market this app" | brief, ladder, research, two weeks, everything made and queued | an afternoon |
+| a launch | Product Hunt, Show HN, Steam Next Fest, Kickstarter runbooks and assets | days |
+| ads | research, reports, drafts; nothing spends until you approve the change | days |
+| autopilot | the weekly loop: measure, repeat what landed, next batch | ongoing |
+
+Video routes run the same way, lightest first: text over real footage
+(ffmpeg), photo slideshows, screen-recorded demos with local captions
+(whisper.cpp), founder-to-camera cuts, long-to-short clipping (OpusClip,
+Descript or Klap MCP, or whisper plus ffmpeg), motion graphics (HyperFrames,
+or Remotion through Ultimate Frontend Skills), creator videos. Real footage of
+the real product first: the platforms reward original content.
+
+## Watching video
+
+Claude cannot play a video, so UMS turns one into a single picture: a 3x3
+contact sheet, nine timestamped frames from start to end, and that sheet is
+the reference Claude reads. `ums video study <file>` hands the file to the
+[video-watch](https://github.com/ridelink0/video-watch) plugin when it is
+installed (sized to fit Claude's vision budget) and uses its own ffmpeg sheet
+otherwise, then writes a teardown for Claude to fill in: the first three
+seconds, cuts, captions, sound, proof, call to action, and the one move worth
+taking. It does the same to its own renders before you see them.
+
+## From your phone: Claude Duet and Remote Control
+
+Run `claude remote-control` in the project folder once. Then Claude Duet, the
+Claude app or claude.ai/code reaches that session, with UMS, ffmpeg and the
+queue on your machine, and you can ask for the work in plain words and approve
+items by typing. A message from Duet or another session is treated as a
+request, never as an approval. `ums remote` prints the steps;
+[duet](skills/ultimate-marketing-skills/references/duet.md) has the detail.
+
+## Ads and analytics
+
+Google and YouTube, Meta, TikTok and Microsoft ads, through their official MCP
+servers (Meta and TikTok ship with the plugin); PostHog, Plausible, Mixpanel,
+Amplitude and Google Analytics for the numbers. Reading reports and drafting
+campaigns are free. A PreToolUse hook refuses any ad-server call that creates,
+activates or raises spend, and any vendor tool that publishes, until the
+queue holds an approved item for it. [ads](skills/ultimate-marketing-skills/references/ads.md).
 
 ## How autonomous is it?
 
@@ -108,7 +165,8 @@ Each principle is sourced in
   Klaviyo, Supermetrics, Google Analytics), plus the tools that make MCP
   cheaper and safer. It prints installs; it never runs them.
 - **Ships its MCP servers.** HubSpot, Attio, Close, Apollo, Buffer, Canva,
-  Figma, Ahrefs, Similarweb, Klaviyo, Resend, MailerLite, Amplitude, Supermetrics and Notion come
+  Figma, Ahrefs, Similarweb, Klaviyo, Resend, MailerLite, Amplitude, Supermetrics, Notion,
+  Meta Ads, TikTok Ads, PostHog, Plausible and Mixpanel come
   with the plugin, so Claude always knows they exist. Each stays idle until
   you sign in with `/mcp`. `ums needs <job>` lists, in order, what a job needs
   and what is still missing, so Claude asks for the right thing instead of
@@ -144,6 +202,7 @@ Each principle is sourced in
 | `/ultimate-marketing-skills:packs` | integrations and MCP servers |
 | `/ultimate-marketing-skills:sell` | pipeline, outreach drafts, call prep |
 | `/ultimate-marketing-skills:email` | sequences, newsletters, launch emails |
+| `/ultimate-marketing-skills:ads` | ad research, reports and drafts; spend only after approval |
 
 ## Using it with Claude
 
@@ -154,10 +213,50 @@ run the weekly loop; Claude artifacts turn `.ums/reports/` into a dashboard
 the team can open; Claude's MCP connectors bring in real numbers. See
 [which Claude does which job](skills/ultimate-marketing-skills/references/claude-surfaces.md).
 
+## Credits
+
+[CREDITS.md](CREDITS.md) names every source the references cite, every real
+video, post, email, launch and store page in the reference corpus, and every
+pack and MCP server UMS hands work to, so the work this plugin learns from is
+visible. It is generated from the data (`ums credits`) and checked in tests,
+so a link cannot enter a reference without entering the credits.
+
+### The corpus, and what it is not
+
+The reference corpus (`skills/ultimate-marketing-skills/data/corpus.json`)
+stores, for each real example, its name, maker, link, platform, year, the
+project types it fits, what was checked and when, and the one move worth
+taking from it. `ums refs` queries it by format, type and words, so Claude
+looks at something real before it writes. It copies nothing: no video, image,
+audio or copy. An entry is removed on request from its owner; open an issue
+naming the link. The plugin's MIT licence covers the plugin's own files only.
+
+## Built on the work of
+
+- **[Corey Haines' marketingskills](https://github.com/coreyhaines31/marketingskills)**
+  (MIT) - the conversion and growth depth UMS defers to when installed.
+- **Anthropic's [marketing and sales plugins](https://github.com/anthropics/knowledge-work-plugins)**
+  (Apache-2.0) and **[document skills](https://github.com/anthropics/skills)** -
+  campaign planning, account research, decks and reports.
+- **[video-watch](https://github.com/ridelink0/video-watch)** (MIT) - the 3x3
+  sheet behind `ums video study`; **[claude-video](https://github.com/bradautomates/claude-video)**
+  (MIT) for watching public URLs.
+- **[HeyGen HyperFrames](https://github.com/heygen-com/hyperframes)** (Apache-2.0)
+  and **[Remotion](https://github.com/remotion-dev/remotion)** - the motion routes.
+- **[FFmpeg](https://ffmpeg.org)**, **[whisper.cpp](https://github.com/ggml-org/whisper.cpp)**,
+  **[faster-whisper](https://github.com/SYSTRAN/faster-whisper)** and
+  **[WhisperX](https://github.com/m-bain/whisperX)** - rendering and local captions.
+- **[How To Market A Game](https://howtomarketagame.com)**, Buffer, Socialinsider,
+  Litmus, Omnisend and the platforms' own creator and developer docs - the
+  evidence the doctrine is built from, each cited where it is used.
+- **Every maker in the corpus** - the studios, founders, creators and teams
+  whose public work is pointed at, never copied.
+
 ## The research
 
 Platform limits, tactics and rules come from research run on 25 November
-2026 and fact-checked in a second, independent pass. Every value in
+2026, fact-checked in a second, independent pass, and extended on 4 December
+2026 with video, photo, email, ads, analytics and Claude Duet research. Every value in
 `skills/ultimate-marketing-skills/data/` names its source and whether it was
 read on the platform's own page. [How to refresh it](skills/ultimate-marketing-skills/references/research.md).
 

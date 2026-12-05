@@ -47,6 +47,33 @@ every image kept.
   polished was not found in primary sources. Test it on your own account
   instead of trusting a blog.
 
+## Photos and carousels
+
+Multi-slide formats win on stills. Instagram carousels led 2025 engagement at
+0.55 percent against Reels 0.52 and single images 0.37 (67.5M posts,
+[Socialinsider](https://www.socialinsider.io/instagram-benchmarks)); Reels
+reached 1.36 times more accounts while carousels got 1.12 times more
+engagement ([Buffer, 4M posts](https://buffer.com/resources/instagram-reach-engagement-analysis/)).
+On LinkedIn, document carousels reached 21.77 percent median engagement
+against 7.35 for video
+([Buffer 2026](https://buffer.com/resources/data-best-content-format-social-media/),
+[Metricool](https://metricool.com/linkedin-trends-study-2025/)). On X an image
+does not beat plain text. On TikTok the carousel-versus-video evidence
+conflicts, so test both on the account.
+
+Defaults: a 1080x1350 (4:5) carousel, which posts correctly through APIs; one
+idea per slide, the payoff on slide one, the call to action on the last.
+Instagram's 3:4 grid and 20-slide carousels, TikTok photo mode's 35 photos
+and Pinterest's 2:3 pin are reported by third parties only and stay
+unverified in `data/platforms.json`. The originality rule covers photos and
+carousels too since 30 April 2026: make them, do not repost them
+(references/video.md).
+
+Customer photos help, modestly: showing UGC lifted conversion 3.8 percent in
+PowerReviews' data
+([PowerReviews](https://www.powerreviews.com/how-ugc-impacts-conversion-2023/));
+use them only with the customer's permission.
+
 ## Turning research into a brief
 
 `board.md` ends with three hooks to test, each pointing to the examples that
@@ -57,3 +84,14 @@ That brief feeds the storyboard (`video.md`) and the calendar.
 
 Steam capsules, App Store screenshots and previews have exact sizes:
 `ums specs steam-trailer`, `ums specs appstore-preview`, and `platforms.md`.
+
+- **App Store:** 1 to 10 screenshots per device size, 1320x2868 among the
+  6.9-inch sizes; a change is flagged for April 2027, so recheck before then
+  ([Apple](https://developer.apple.com/help/app-store-connect/reference/screenshot-specifications)).
+- **Google Play:** no "Best", "#1", "Top", "New", "Sale" or "Download now"
+  in screenshots, taglines at most 20 percent of the image, alt text up to 140
+  characters, four screenshots at 1080 px or more to be eligible for featuring
+  ([Play Console Help](https://support.google.com/googleplay/android-developer/answer/9866151?hl=en)).
+- **Steam capsules** (920x430, 462x174, 1232x706, 748x896) carry the logo and
+  artwork only: no review quotes, awards or sale text
+  ([Steamworks](https://partner.steamgames.com/doc/store/assets)).

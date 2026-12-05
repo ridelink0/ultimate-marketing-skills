@@ -1,5 +1,28 @@
 # Changelog
 
+## 1.1.0 - 2026-12-04
+
+Video first, with credits.
+
+- `ums video study <file>`: one 3x3 contact sheet of nine timestamped frames
+  is the reference Claude reads for a video (video-watch when installed, the
+  built-in ffmpeg engine otherwise), plus a teardown template and optional
+  hook frames.
+- `ums refs` and `ums credits`: 693 sources and a 90-entry corpus of real
+  videos, posts, emails, launches, store pages and ads, each with what it
+  does and how it was checked; CREDITS.md is generated and a test fails on
+  any uncredited link in the references.
+- New references: workflows (every job from lightest to hardest and the
+  one-ask route), ads (Meta, TikTok, Google and YouTube, Microsoft; GA4,
+  PostHog, Plausible, Mixpanel), duet (Remote Control and working with
+  another Claude). Video, photo, email and measurement references rewritten
+  with sources.
+- Spend and publish guard: a PreToolUse hook refuses ad-server writes
+  without an approved `paid_spend` item, and vendor publish calls without an
+  approved queue item.
+- Bundled MCP servers: Meta Ads, TikTok Ads, PostHog, Plausible, Mixpanel.
+- `/ultimate-marketing-skills:ads` command; `ums remote`.
+
 ## 1.0.0 - 2026-11-25
 
 First release.

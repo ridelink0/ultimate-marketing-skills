@@ -107,12 +107,42 @@ measured; no source tested the best number or spacing of emails.
 | game-launch | Next Fest week, 14 days before release, release day | demo, date, out |
 | winback | 90 days quiet, +7, +14 then remove | ask, remind, remove (sunset) |
 
+## The inbox now reads first
+
+Apple Intelligence shows a summary in place of the preview text by default
+([Apple](https://support.apple.com/guide/mac-help/mchlb2dbea8f)), and Gmail's
+mobile apps show Gemini summary cards at the top of an email (off by default
+in the EEA, UK, Switzerland and Japan)
+([Google Workspace Updates](https://workspaceupdates.googleblog.com/2025/05/gemini-summary-cards-gmail-app.html)).
+Text higher in the HTML gets priority in Apple's summaries
+([Oracle](https://blogs.oracle.com/marketingcloud/post/ai-summaries-for-email-design-impacts-on-marketers)).
+So the offer and the call to action go in the first live-text sentence, never
+only inside an image.
+
+What earns the most is automation: automated emails were 2 percent of sends
+and 30 percent of email revenue in Omnisend's 27-billion-email data
+([Omnisend](https://www.omnisend.com/2026-ecommerce-marketing-report)); beehiiv
+automation emails click at 13.48 percent against 4.59 for regular issues
+([beehiiv](https://www.beehiiv.com/blog/2025-state-of-email-newsletters-by-beehiiv)).
+PostHog publishes its own onboarding numbers: 56 percent open, 7.4 click, 3
+conversion ([PostHog](https://posthog.com/blog/how-we-built-email-onboarding)).
+And video feeds a list: Tiny Glade's announcement email to a list built from
+its viral clips got a 28 percent click-through, against 1 percent or less on
+social
+([How To Market A Game](https://howtomarketagame.com/2023/06/12/marketing-your-steam-game-before-you-have-a-steam-page-the-tiny-glade-story/)).
+Every video plan with a launch in it ends in an email capture.
+
 ## Deliverability
 
 - **Gmail, Yahoo, Outlook.com bulk senders** (about 5,000 a day and up):
   SPF, DKIM and DMARC, aligned From domain, one-click unsubscribe, spam
   complaints under 0.10% at Gmail (never 0.30%) and under 0.3% at Yahoo.
-  Ultimate Marketing Skills has the full outreach rules.
+  Gmail has rejected non-compliant bulk mail outright since November 2025
+  ([Google](https://support.google.com/a/answer/14229414)); Microsoft rejects
+  with "550; 5.7.515" for Outlook.com senders over 5,000 a day
+  ([Microsoft](https://techcommunity.microsoft.com/blog/microsoftdefenderforoffice365blog/strengthening-email-ecosystem-outlook%E2%80%99s-new-requirements-for-high%E2%80%90volume-senders/4399730));
+  Yahoo sets no volume threshold ([Yahoo Sender Hub](https://senders.yahooinc.com/faqs)).
+  Set all of it up at any volume. Ultimate Marketing Skills has the full outreach rules.
 - **One-click unsubscribe** (RFC 8058): an HTTPS `List-Unsubscribe` header
   plus `List-Unsubscribe-Post: List-Unsubscribe=One-Click`, both covered by
   the DKIM signature; the POST must not redirect. Email services set these

@@ -1,21 +1,127 @@
 # Video
 
-Short vertical video is where attention is. UMS makes it from a storyboard
-with ffmpeg alone, checks it against each platform, and looks at its own
-render before anything is queued.
+Video is the main event: every feed now leads with it, and the platforms rank
+it on what strangers do in the first seconds, not on who follows you. UMS
+plans the video, watches references and its own renders as one 3x3 sheet,
+builds from a storyboard with ffmpeg, checks it against each platform, and
+queues it. The lightest route that answers the request wins
+(`references/workflows.md`).
+
+## How video wins now
+
+What the platforms themselves say ranks video:
+
+- **TikTok:** follower count and past hits are not direct ranking factors; the
+  For You feed predicts each viewer's response from likes, follows, comments,
+  finishing and "not interested"
+  ([TikTok Newsroom](https://newsroom.tiktok.com/en-us/how-tiktok-recommends-videos-for-you/)).
+- **Instagram:** watch time, likes per reach and sends per reach are the top
+  three Reels signals; sends matter most for reaching non-followers
+  ([Social Media Today](https://www.socialmediatoday.com/news/instagram-shares-algorithm-insights-2025/738034/)).
+  Only reels of three minutes or less are recommended to new audiences
+  ([Buffer](https://buffer.com/resources/instagram-reels-length)).
+- **YouTube Shorts:** a seed audience first, then wider or narrower on
+  "viewed versus swiped away"
+  ([TechCrunch](https://techcrunch.com/2023/08/25/youtube-demystifies-the-shorts-algorithm-views-and-answers-other-creator-questions/)).
+  A Short over one minute with any active Content ID claim is blocked
+  worldwide, so music on a long Short comes from the YouTube Audio Library
+  ([YouTube Help](https://support.google.com/youtube/answer/15424877?hl=en)).
+  Since 31 March 2025 a Shorts view counts every replay; compare across that
+  date with engaged views
+  ([TechCrunch](https://techcrunch.com/2025/03/26/youtube-is-changing-how-youtube-shorts-views-are-counted)).
+- **LinkedIn:** video up to 15 minutes, a vertical video feed, and about 80
+  percent of video ads watched muted
+  ([LinkedIn Help](https://www.linkedin.com/help/linkedin/answer/a548372),
+  [LinkedIn](https://business.linkedin.com/advertise/resources/marketing-terms/video-ads)).
+- **X:** 140 seconds without Premium, a full-screen Video Tab
+  ([X Help](https://help.x.com/en/using-x/premium-longer-videos)).
+
+So optimise, in this order: the first-seconds decision, completion and
+rewatch, then shares and sends. A fixed weight such as "a send is worth five
+likes" is folklore.
+
+**The hook.** Two to three seconds (ten on LinkedIn). TikTok's own guide says
+hook in three seconds and skip the logo intro
+([TikTok](https://ads.tiktok.com/business/en-AU/guides/video-advertising-guide));
+TikTok-commissioned research put about half of an ad's recall in the first
+two seconds
+([TikTok for Business](https://ads.tiktok.com/business/vi/blog/mediascience-study-brands-memorable-tiktok)).
+The strongest hook in the one large dataset (34,635 clips, vendor data) shows
+the finished result or the product in the first two seconds
+([OpusClip](https://www.opus.pro/blog/tiktok-hooks-that-go-viral-2026)).
+No platform publishes a good hold rate: benchmark each account against its own
+median, never a universal threshold.
+
+**Length and cadence** (measured, within-account):
+
+| Platform | Default | Stretch | Source |
+|---|---|---|---|
+| Instagram Reels | 30 to 60 s (views peak at 45 to 60 s) | 90 to 179 s gave +7.4% reach; 180 s or more lost 49.3% | [Socialinsider](https://www.socialinsider.io/blog/video-engagement-statistics/), [Buffer](https://buffer.com/resources/instagram-reels-length) |
+| TikTok | 30 to 90 s | views peak at 120 to 180 s when retention holds | [Socialinsider](https://www.socialinsider.io/blog/video-engagement-statistics/) |
+| LinkedIn | 30 to 90 s | 120 to 180 s | [Socialinsider](https://www.socialinsider.io/blog/video-engagement-statistics/) |
+| YouTube Shorts | 20 to 60 s | up to 3 min, music only from the Audio Library past 1 min | [YouTube Help](https://support.google.com/youtube/answer/15424877?hl=en) |
+
+Two to five posts a week per platform is the efficient cadence: more posting
+lifts the best post, not the typical one
+([Buffer, 11.4M TikTok posts](https://buffer.com/resources/how-often-should-you-post-on-tiktok/)).
+
+**Captions and sound.** Burn captions in by default; on TikTok keep sound too,
+since viewers were 15 percent more likely to skip an ad without it
+([TikTok](https://ads.tiktok.com/business/en-US/blog/creative-effectiveness)).
+
+**Originality is the gate.** Borders, watermarks, speed changes, credits and
+new captions do not make a repost original; accounts that mostly repost lose
+recommendations, and since 30 April 2026 that covers photos and carousels too
+([Instagram](https://creators.instagram.com/original-content-guidelines/),
+[TechCrunch](https://techcrunch.com/2026/04/30/instagram-restricts-reach-of-content-aggregators-in-new-crackdown/)).
+YouTube calls mass-produced narrated slideshows "inauthentic content"
+([TechCrunch](https://techcrunch.com/2025/07/09/youtube-prepares-crackdown-on-mass-produced-and-repetitive-videos-as-concern-over-ai-slop-grows));
+TikTok keeps reproduced content out of For You
+([TikTok Guidelines](https://www.tiktok.com/community-guidelines/en/integrity-authenticity/)).
+Cutting your own long video into Shorts is fine: link the long one, and have
+it pay off the Short's promise in its first 5 to 10 seconds
+([YouTube Blog](https://blog.youtube/creator-and-artist-stories/youtube-related-videos-traffic-guide/)).
+So every platform gets its own clean master, its own on-screen text and its
+own caption, and UMS never batches templated narrated slideshows.
+
+**Measure the business, not the views.** For apps and games the results are
+installs and wishlists. Have the store page live before pushing (one
+3.8M-view post produced nothing because the Steam page was not up), and say
+the product name on camera: 48 percent of one game's TikTok-driven wishlist
+traffic came through Steam search for the title
+([How To Market A Game](https://howtomarketagame.com/2023/09/11/three-inspiring-marketing-success-stories/)).
+
+## Watch before you make
+
+Claude cannot play a video. `ums video study <file>` turns it into one
+picture: a 3x3 contact sheet, nine timestamped frames from start to end, read
+left to right and top to bottom. That sheet is the video as far as Claude is
+concerned. The video-watch plugin makes it when installed (sized to about
+1,560 visual tokens, the largest size the standard vision tier takes without
+resizing); UMS's own ffmpeg sheet otherwise. `--hook` adds single frames from
+the first three seconds. The command writes `teardown.md` beside the sheet:
+fill it in from what the sheet shows, mark anything inferred, and credit the
+maker and the link.
+
+Study three things before a storyboard: two or three real references for the
+format (`ums refs --format video --type <t>`, then the files the person has
+or the ad libraries), the person's own best past video if there is one, and
+after the build, your own render. A public post with no file is watched in the
+browser (references/chrome.md); never download someone else's video unless the
+person has the right to it.
 
 ## The loop (never skip a step)
 
 1. **One idea.** A video says one thing. Write it as a sentence first.
 2. **Hook.** The payoff, the result or the problem on screen in the first
    two seconds, readable without sound. Most feeds start muted.
-3. **Storyboard** `storyboard.json` (schema below). 15 to 45 seconds for a
-   first test; Shorts take up to 3 minutes, Reels 3, TikTok more, but long
-   only works once short works.
+3. **Storyboard** `storyboard.json` (schema below). 30 to 60 seconds for a
+   first test (the table above); long only works once short works.
 4. **Build** `ums video build storyboard.json --out .ums/video/<name>.mp4`
-5. **Look** `ums video sheet <mp4> --out <png>` and open the PNG. Check the
-   first frame works as a still, text is inside the safe area, nothing is
-   cut off, captions do not cover the subject. Fix and rebuild.
+5. **Look** `ums video study <mp4> --hook` and read the 3x3 sheet and the hook
+   frames. Check the first frame works as a still, the result shows by two
+   seconds, text is inside the safe area, nothing is cut off, captions do not
+   cover the subject. Fix and rebuild.
 6. **Check** `ums video check <mp4> --platform tiktok` (and reels, shorts).
 7. **Export per platform** `ums video export <mp4> --platform reels --out ...`
    only when a platform needs a different size. Never upload a file carrying
@@ -96,4 +202,17 @@ Business accounts may only use music they have a licence for: TikTok's
 Commercial Music Library for TikTok, YouTube's Audio Library, or tracks you
 own or license. Trending sounds on TikTok are not cleared for business use.
 Original sound (voice, the product's own noise) is always safe.
+
+## Paid video
+
+Paid video now mostly means boosting organic and creator posts: TikTok Spark
+Ads run on a creator's authorisation code
+([TikTok Ads Help](https://ads.tiktok.com/help/article/spark-ads)), Reels ads
+must be under 90 seconds with no copyrighted music
+([Meta for Developers](https://developers.facebook.com/documentation/ads-commerce/marketing-api/creative/reels-ads)),
+and Google's ABCD framework asks for a face, early branding and sound-off
+title cards ([Google Ads Help](https://support.google.com/google-ads/answer/14783551)).
+Keep critical text in roughly the middle 60 percent of a 9:16 frame and cut a
+4:5 version for LinkedIn ([LinkedIn Help](https://www.linkedin.com/help/lms/answer/85306)).
+Every launch, budget or bid goes through references/ads.md.
 

@@ -1,10 +1,12 @@
 # Ultimate Marketing Skills (directory edition)
 
-Social-first marketing for Claude. Tell Claude what you are building and it
-picks the approach that fits your project, your hours and your budget, then
-writes the posts in your voice and plans the short videos, with every post
-checked against the platform's own limits and nothing published without your
-approval.
+Video-first marketing for Claude. Say "I need marketing for this app" and
+Claude picks the approach that fits your project, your hours and your budget,
+then plans the short videos, writes the posts and emails in your voice, and
+checks every post against the platform's own limits. Nothing is published,
+sent or paid for without your approval.
+
+Every source and reference behind the advice is credited in CREDITS.md.
 
 This edition is markdown and JSON only. The full edition, with the ffmpeg
 video engine, the approval queue and API publishing to X and Bluesky, is at

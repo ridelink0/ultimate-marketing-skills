@@ -1,5 +1,5 @@
 {
-  "description": "Points Claude at the ultimate-marketing-skills skill when a prompt is clearly about marketing, launching or promoting something. Silent on every other prompt.",
+  "description": "Points Claude at the ultimate-marketing-skills skill when a prompt is clearly about marketing, launching or promoting something (silent otherwise), and refuses ad-server MCP calls that can spend money unless the workspace queue holds an approved paid_spend item.",
   "hooks": {
     "UserPromptSubmit": [
       {
@@ -7,6 +7,18 @@
           {
             "type": "command",
             "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/nudge.mjs\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "mcp__.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/spend-guard.mjs\"",
             "timeout": 5
           }
         ]

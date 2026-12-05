@@ -1,6 +1,6 @@
 {
   "about": "Third-party skills, plugins and MCP servers UMS works with. Each is pinned to the commit read on the date given, with its licence. UMS does not vendor any of them: it routes to them when they are installed and prints the exact install command when they are not. A person runs the install; UMS never installs, enables or disables another plugin by itself.",
-  "checked": "2026-11-26",
+  "checked": "2026-12-04",
   "packs": [
     {
       "id": "marketingskills",
@@ -259,6 +259,118 @@
       "domain": "prospect, enrich lead, load sequence (previews before bulk add), analytics",
       "install": "claude plugin install apollo@claude-plugins-official",
       "routes": "Finding prospects for the sales playbook. Never let it load or send sequences without the person approving each message batch; it spends Apollo credits."
+    },
+    {
+      "id": "video-watch",
+      "name": "video-watch",
+      "kind": "plugin",
+      "repo": "https://github.com/ridelink0/video-watch",
+      "commit": "2690fde265d62e840b29edde0c9daf7e3084f7da",
+      "license": "MIT",
+      "domain": "watching a video as one 3x3 contact sheet of timestamped frames, sized for Claude's vision budget",
+      "routes": "ums video study hands it the file; the sheet is the reference Claude reads.",
+      "install": "claude plugin marketplace add ridelink0/video-watch && claude plugin install video-watch@video-watch"
+    },
+    {
+      "id": "claude-video",
+      "name": "claude-video /watch",
+      "kind": "plugin",
+      "repo": "https://github.com/bradautomates/claude-video",
+      "commit": "03ceb42f7fa2c4439aca01752118044baabffb8f",
+      "license": "MIT",
+      "domain": "watching public video URLs: captions first, then frames",
+      "routes": "Use for a public URL the person wants watched; UMS still writes the teardown."
+    },
+    {
+      "id": "anthropic-sales",
+      "name": "Anthropic sales plugin",
+      "kind": "plugin",
+      "repo": "https://github.com/anthropics/knowledge-work-plugins",
+      "commit": "93a4bd1e3f6d2fcdb8a826e036fe4a2c2fa006c6",
+      "license": "Apache-2.0",
+      "domain": "account research, call prep, outreach drafts",
+      "routes": "Owns sales research when installed; UMS keeps the pipeline and the approval rule.",
+      "install": "claude plugin marketplace add anthropics/knowledge-work-plugins && claude plugin install sales@knowledge-work-plugins"
+    },
+    {
+      "id": "anthropic-skills",
+      "name": "Anthropic document skills",
+      "kind": "skills",
+      "repo": "https://github.com/anthropics/skills",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "license": "Apache-2.0 per skill folder (no root licence file)",
+      "domain": "decks, PDFs, spreadsheets and documents: pitch decks, media kits, reports",
+      "routes": "Use for a media kit, a sponsor deck or a report the person will send."
+    },
+    {
+      "id": "claude-ads",
+      "name": "claude-ads",
+      "kind": "skills",
+      "repo": "https://github.com/AgriciDaniel/claude-ads",
+      "commit": "660b53340df3a0fb58347d3b4ea5bd4feff3145b",
+      "license": "MIT",
+      "domain": "paid ads audits and account reviews",
+      "routes": "Defer to it for a deep ad-account audit; spend still goes through the UMS queue."
+    },
+    {
+      "id": "claude-seo",
+      "name": "claude-seo",
+      "kind": "skills",
+      "repo": "https://github.com/AgriciDaniel/claude-seo",
+      "commit": "b209a0976b2bf5b1363c537c2505a53c2680316f",
+      "license": "MIT",
+      "domain": "technical and on-page SEO audits",
+      "routes": "Defer to it for SEO audits; UMS covers video SEO and AI answers."
+    },
+    {
+      "id": "aso-skills",
+      "name": "aso-skills",
+      "kind": "skills",
+      "repo": "https://github.com/appeeky/aso-skills",
+      "commit": "ed3ede48e242866a85b9bb88c5bcdb1771cbc655",
+      "license": "MIT",
+      "domain": "App Store and Google Play optimisation",
+      "routes": "Use for keyword fields and store listing tests; UMS covers store art and preview video."
+    },
+    {
+      "id": "social-research",
+      "name": "ScrapeCreators social media research skills",
+      "kind": "skills",
+      "repo": "https://github.com/ScrapeCreators/social-media-research-skills",
+      "commit": "64ba7b4dea71e130d2712ffb6c1c1024b3b7c4b2",
+      "license": "MIT",
+      "domain": "pulling public social posts and creator data through the ScrapeCreators API (paid)",
+      "routes": "Optional for trend research at scale; ad libraries come first."
+    },
+    {
+      "id": "whisper-cpp",
+      "name": "whisper.cpp",
+      "kind": "tool",
+      "repo": "https://github.com/ggml-org/whisper.cpp",
+      "commit": "197887742188b0ca0368e350b6815e57a80e1375",
+      "license": "MIT",
+      "domain": "local speech to text with word timings, for captions",
+      "routes": "Free local captions for ums video build; no upload."
+    },
+    {
+      "id": "faster-whisper",
+      "name": "faster-whisper",
+      "kind": "tool",
+      "repo": "https://github.com/SYSTRAN/faster-whisper",
+      "commit": "6cb639e70786aea42b9233006ae60eaf07190bdb",
+      "license": "MIT",
+      "domain": "local speech to text (Python), word timings",
+      "routes": "Alternative to whisper.cpp; whisper-ctranslate2 wraps it."
+    },
+    {
+      "id": "whisperx",
+      "name": "WhisperX",
+      "kind": "tool",
+      "repo": "https://github.com/m-bain/whisperX",
+      "commit": "8d8e43bf3698dd1df4b011c0f1a8dd1d468ae365",
+      "license": "BSD-2-Clause",
+      "domain": "word-level alignment and speaker labels",
+      "routes": "Use when captions must be word-exact or two people talk."
     }
   ],
   "mcp": [
@@ -430,6 +542,62 @@
       "access": "ads only, about 40 core tools in the layered server",
       "use": "ad account data; organic posting is not part of it",
       "docs": "https://ads.tiktok.com/resources/help/article/about-tiktok-for-business-mcp-server"
+    },
+    {
+      "id": "tiktok-ads",
+      "name": "TikTok Ads (official, progressive endpoint)",
+      "url": "https://business-api.tiktok.com/open_mcp/tt-ads-mcp-layer",
+      "official": true,
+      "access": "read and write; no confirmation step of its own",
+      "use": "TikTok ad reports and creative; writes held by the spend guard"
+    },
+    {
+      "id": "posthog",
+      "name": "PostHog",
+      "url": "https://mcp.posthog.com/mcp",
+      "official": true,
+      "access": "read and write, read-only mode available",
+      "use": "product analytics, funnels and events for the weekly report"
+    },
+    {
+      "id": "plausible",
+      "name": "Plausible",
+      "url": "https://plausible.io/mcp",
+      "official": true,
+      "access": "read-only, no API key",
+      "use": "site traffic, sources and goals"
+    },
+    {
+      "id": "mixpanel",
+      "name": "Mixpanel",
+      "url": "https://mcp.mixpanel.com/mcp",
+      "official": true,
+      "access": "read and write (US endpoint; EU and India endpoints exist)",
+      "use": "product analytics"
+    },
+    {
+      "id": "opusclip",
+      "name": "OpusClip",
+      "url": "https://mcp.opus.pro/mcp",
+      "official": true,
+      "access": "clip, caption, schedule and publish",
+      "use": "long video into shorts; route any posting through the UMS queue, not its publish tools"
+    },
+    {
+      "id": "descript",
+      "name": "Descript",
+      "url": "https://api.descript.com/v2/mcp",
+      "official": true,
+      "access": "edit, transcribe, publish",
+      "use": "text-based editing of talking-head and demo videos; publishing through the UMS queue"
+    },
+    {
+      "id": "twelvelabs",
+      "name": "TwelveLabs Jockey",
+      "url": "https://mcp.twelvelabs.io/jockey/mcp",
+      "official": true,
+      "access": "video understanding",
+      "use": "searching and summarising a library of long videos"
     }
   ],
   "mcpTooling": [

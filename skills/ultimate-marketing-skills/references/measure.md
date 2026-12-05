@@ -6,8 +6,14 @@ Marketing that is not measured is a guess repeated. Once a week:
    average watch time or completion, likes, comments, shares or sends, saves,
    profile visits, and the one number that matters for the project (wishlists,
    installs, signups, orders). Read them in each platform's analytics, or
-   from connected MCP servers (Supermetrics, Google Analytics, Amplitude,
-   HubSpot) when installed.
+   from connected MCP servers when installed: PostHog, Plausible, Mixpanel,
+   Amplitude, Google Analytics, Supermetrics, Meta and TikTok ad reports
+   (references/ads.md). Run analytics servers read-only.
+   For video, count engaged views and viewed-versus-swiped where the platform
+   shows them: a YouTube Shorts view counts every replay since 31 March 2025.
+   For email, count clicks and conversions: over half of opens come from
+   Apple Mail Privacy Protection, so an open rate proves nothing
+   ([Litmus](https://www.litmus.com/apple-mail-privacy-protection-resources)).
 2. **Compare with the account's own median**, not with other accounts.
    Feeds are heavy-tailed: most posts do little and a few do most of it.
 3. **Write** `.ums/reports/<date>.md`:

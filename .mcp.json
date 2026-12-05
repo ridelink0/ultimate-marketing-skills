@@ -59,6 +59,26 @@
     "mailerlite": {
       "type": "http",
       "url": "https://mcp.mailerlite.com/mcp"
+    },
+    "meta-ads": {
+      "type": "http",
+      "url": "https://mcp.facebook.com/ads"
+    },
+    "tiktok-ads": {
+      "type": "http",
+      "url": "https://business-api.tiktok.com/open_mcp/tt-ads-mcp-layer"
+    },
+    "posthog": {
+      "type": "http",
+      "url": "https://mcp.posthog.com/mcp"
+    },
+    "plausible": {
+      "type": "http",
+      "url": "https://plausible.io/mcp"
+    },
+    "mixpanel": {
+      "type": "http",
+      "url": "https://mcp.mixpanel.com/mcp"
     }
   }
 }

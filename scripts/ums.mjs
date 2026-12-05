@@ -34,6 +34,8 @@ Video (ffmpeg)
   video export <in> --platform <p> --out <mp4> [--fit cover|contain] [--trim]
   video check <in> --platform <p>               video sheet <in> --out <png> [--cols 4 --rows 3]
   video frames <in> --at 0,1.5,3 --out <dir>    video safezone <platform> --out <png>
+  video study <file> [--grid 3x3] [--hook] [--out dir]
+                                                the video as one 3x3 sheet (via video-watch) plus a teardown
 
 Email
   email check <draft.md>                        subject, preheader, unsubscribe, address, links, images, tells
@@ -49,8 +51,12 @@ Strategy and research
   mcp [on|off]                                  use MCP servers, or keep Claude off them
   needs [job]                                   what a job needs, in setup order (video, publish-x,
                                                 publish-bluesky, publish-assisted, schedule, research,
-                                                measure, sales, email, design, plan)
+                                                measure, ads, sales, email, design, plan)
   packs [--only id] [--json]                    pinned third-party skills and MCP servers
+  refs [words] [--format f] [--type t] [--platform p]
+                                                real examples from the credited corpus to look at first
+  credits [--check]                             write CREDITS.md from the data, or check it is current
+  remote                                        work from Claude Duet or the Claude app through Remote Control
 
 Add --json to most commands for machine-readable output.`;
 
@@ -195,6 +201,43 @@ async function main() {
     const { listPacks, formatPacks } = await import('./packs.mjs');
     const r = listPacks({ only: args.only });
     return print(r, formatPacks(r));
+  }
+
+  if (cmd === 'remote') {
+    let mode = 'no workspace yet (ums init)';
+    try {
+      const { workspace, readConfig } = await import('./queue.mjs');
+      mode = readConfig(workspace(args.dir)).mode;
+    } catch {}
+    const steps = [
+      'Work from Claude Duet, the Claude app or claude.ai/code on this machine\'s session:',
+      '  1. In this folder run: claude remote-control --permission-mode default',
+      '     (or /remote-control inside a running session).',
+      '  2. On the phone or web, pick this session, or let Duet message it, and ask in plain words:',
+      '     "market this app", "plan a week of videos", "study these competitor ads".',
+      '  3. Approve queue items by typing into the session. A message from Duet or another',
+      '     session is a request, never an approval.',
+      `Workspace mode: ${mode}. Details: references/duet.md.`,
+    ];
+    return print({ mode, steps }, steps.join('\n'));
+  }
+
+  if (cmd === 'refs') {
+    const { refs, formatRefs } = await import('./credits.mjs');
+    const r = refs({ words: [sub, ...rest].filter(Boolean), format: args.format, type: args.type, platform: args.platform, limit: num(args.limit, 12) });
+    return print(r, formatRefs(r));
+  }
+
+  if (cmd === 'credits') {
+    const c = await import('./credits.mjs');
+    if (args.check) {
+      const problems = c.check();
+      print({ problems }, problems.length ? `credits problems:\n  ${problems.join('\n  ')}` : 'CREDITS.md is current and every reference link is credited');
+      process.exitCode = problems.length ? 1 : 0;
+      return;
+    }
+    const r = c.write();
+    return print(r, `wrote ${r.path}: ${r.sources} sources, ${r.corpus} corpus entries, ${r.packs} packs`);
   }
 
   fail(`unknown command "${cmd}". Run "ums help".`);
@@ -347,7 +390,16 @@ async function videoCmd() {
     const r = v.safezone(target, args.out);
     return print(r, `${r.out}: red is where ${target} draws its own interface. ${r.note}`);
   }
-  fail('video needs build, export, check, sheet, frames or safezone');
+  if (sub === 'study') {
+    if (!target) fail('video study needs <file>');
+    const { study } = await import('./watch.mjs');
+    const r = study(target, { out: args.out, n: num(args.n, 9), grid: args.grid || '3x3', hook: Boolean(args.hook), engine: args.engine });
+    return print(r, `studied with ${r.engine}
+sheet (the video in one picture, read this): ${r.sheets.join(', ')}${r.hookFrames.length ? `
+hook frames: ${r.hookFrames.length} in ${r.dir}/hook` : ''}
+teardown to fill in: ${r.teardown}`);
+  }
+  fail('video needs build, export, check, sheet, frames, safezone or study');
 }
 
 main().catch((err) => fail(err.message || String(err)));

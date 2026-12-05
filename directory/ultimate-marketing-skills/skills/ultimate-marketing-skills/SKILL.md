@@ -46,9 +46,10 @@ Make the files, then say what you made and where in two sentences.
 | File | When |
 |---|---|
 | `references/new-era.md` | how marketing works now: read before planning |
+| `references/workflows.md` | every job from lightest to hardest, and the one-ask route |
 | `references/autonomy.md` | modes and approvals |
 | `references/platforms.md` | how each feed distributes |
-| `references/video.md` | storyboards, hooks, captions, sound |
+| `references/video.md` | how video wins now, watching references, storyboards, sound |
 | `references/visual-research.md` | ad libraries and boards |
 | `references/copy.md` | voice and the copy tells |
 | `references/chrome.md` | assisted publishing in a browser |
@@ -57,4 +58,10 @@ Make the files, then say what you made and where in two sentences.
 | `references/measure.md` | the weekly loop |
 | `references/claude-surfaces.md` | which Claude surface does which job |
 | `references/mcp.md` | marketing MCP servers |
+| `references/ads.md` | paid ads and analytics: research and reports freely, spend only on approval |
+| `references/duet.md` | working from a phone or with another Claude through Remote Control |
 | `references/research.md` | sources and refreshing them |
+
+Every source behind these references, and the reference corpus of real
+videos, posts, emails, launches and store pages, is credited in CREDITS.md,
+`data/sources.json` and `data/corpus.json`.

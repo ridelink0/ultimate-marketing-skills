@@ -28,6 +28,13 @@
           "optional": true,
           "why": "website renders, Remotion motion pieces, share cards",
           "how": "claude plugin marketplace add ridelink0/ultimate-frontend-skills && claude plugin install ultimate-frontend-skills@ultimate-frontend-skills"
+        },
+        {
+          "kind": "plugin",
+          "id": "video-watch",
+          "optional": true,
+          "why": "turns a reference or a finished render into one 3x3 sheet Claude reads (ums video study)",
+          "how": "install the video-watch plugin (github.com/ridelink0/video-watch); without it ums video study uses its own ffmpeg sheet"
         }
       ]
     },
@@ -149,6 +156,27 @@
           "optional": true,
           "why": "site traffic and conversions",
           "how": "see github.com/googleanalytics/google-analytics-mcp (runs locally with Google credentials)"
+        },
+        {
+          "kind": "mcp",
+          "id": "posthog",
+          "optional": true,
+          "why": "product analytics, funnels and events; has a read-only mode",
+          "how": "/mcp, then sign in to posthog"
+        },
+        {
+          "kind": "mcp",
+          "id": "plausible",
+          "optional": true,
+          "why": "site traffic, sources and goals; read-only, no API key",
+          "how": "/mcp, then sign in to plausible"
+        },
+        {
+          "kind": "mcp",
+          "id": "mixpanel",
+          "optional": true,
+          "why": "product analytics (US endpoint bundled; EU and India endpoints exist)",
+          "how": "/mcp, then sign in to mixpanel"
         }
       ]
     },
@@ -251,6 +279,46 @@
           "optional": true,
           "why": "writes the calendar into Notion",
           "how": "/mcp, then sign in to notion"
+        }
+      ]
+    },
+    "ads": {
+      "name": "Read, draft and (with approval) run paid ads",
+      "steps": [
+        {
+          "kind": "workspace",
+          "id": "queue",
+          "why": "every activation, un-pause and budget or bid increase is a paid_spend item the person approves; the spend guard hook blocks ad-server writes without one",
+          "how": "ums init, then ums queue add --action paid_spend --amount <usd> for each change"
+        },
+        {
+          "kind": "mcp",
+          "id": "meta-ads",
+          "why": "Facebook and Instagram ads: reports, and campaigns created after approval; no Meta app needed",
+          "how": "/mcp, then sign in to meta-ads",
+          "manual": "export Ads Manager reports as CSV into .ums/reports"
+        },
+        {
+          "kind": "mcp",
+          "id": "tiktok-ads",
+          "optional": true,
+          "why": "TikTok ads reporting and creative; its write tools have no confirmation step of their own, so the spend guard holds them",
+          "how": "/mcp, then sign in to tiktok-ads",
+          "manual": "export TikTok Ads Manager reports as CSV"
+        },
+        {
+          "kind": "plugin",
+          "id": "google-ads-mcp",
+          "optional": true,
+          "why": "Google and YouTube ads reporting; writes are limited (assets, YouTube upload, labels) and confirmed twice; run it read-only",
+          "how": "github.com/googleads/google-ads-mcp, run locally with Google Cloud credentials; Explorer access (2,880 operations a day) needs no developer token since Sep 2026"
+        },
+        {
+          "kind": "surface",
+          "id": "browser",
+          "optional": true,
+          "why": "LinkedIn, Reddit, X, Pinterest, Snapchat and Apple Ads have no official MCP server: read their managers in the signed-in browser or from CSV exports",
+          "how": "Claude in Chrome or the built-in browser, signed in by the person"
         }
       ]
     }

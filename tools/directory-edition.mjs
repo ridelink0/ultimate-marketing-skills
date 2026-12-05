@@ -37,6 +37,8 @@ export function render() {
   for (const name of readdirSync(join(SKILL, 'references'))) {
     let text = readFileSync(join(SKILL, 'references', name), 'utf8');
     text = stripGithubOnly(text);
+    text = stripGenerationRows(text);
+    text = text.replace('The spend guard hook enforces\nit:', 'In the full edition a hook enforces\nit:');
     files.set(`skills/ultimate-marketing-skills/references/${name}`, text);
   }
   // Script-only data stays out: needs.json names credential environment
@@ -45,8 +47,15 @@ export function render() {
   const SCRIPT_ONLY = new Set(['needs.json', 'integrations.json', 'bench.json']);
   for (const name of readdirSync(join(SKILL, 'data'))) {
     if (SCRIPT_ONLY.has(name)) continue;
-    files.set(`skills/ultimate-marketing-skills/data/${name}`, readFileSync(join(SKILL, 'data', name), 'utf8'));
+    let body = readFileSync(join(SKILL, 'data', name), 'utf8');
+    if (name === 'sources.json') {
+      const data = JSON.parse(body);
+      data.sources = data.sources.filter((s) => !GENERATION.test(s.url));
+      body = JSON.stringify(data, null, 2) + '\n';
+    }
+    files.set(`skills/ultimate-marketing-skills/data/${name}`, body);
   }
+  files.set('CREDITS.md', readFileSync(join(ROOT, 'CREDITS.md'), 'utf8').split('\n').filter((l) => !GENERATION.test(l)).join('\n'));
   files.set('commands/advise.md', ADVISE_CMD);
   files.set('commands/plan-week.md', PLAN_CMD);
   files.set('README.md', README);
@@ -58,6 +67,15 @@ export function render() {
 // Drops any "## ... (GitHub edition only)" section up to the next "## ".
 export function stripGithubOnly(text) {
   return text.replace(/\n## [^\n]*\(GitHub edition only\)[\s\S]*?(?=\n## |$)/g, '\n').replace(/\n{3,}/g, '\n\n');
+}
+
+// Sources for AI image, video and voice generation tools stay out of the
+// directory edition (policy 4B). Labelling and disclosure sources stay in.
+export const GENERATION = /elevenlabs|heygen\.com|heygen-mcp|synthesia|hedra\.com|runwayml|runway\.com\/news|sora-2|lumamcp|lumalabs|kling|veo-3|hexgrad\/kokoro|wan-video|video-gen-api/i;
+
+// Drops table rows and lines that point at AI generation tools (policy 4B).
+export function stripGenerationRows(text) {
+  return text.split('\n').filter((l) => !/AI avatar or generated|\(full edition only\)/i.test(l)).join('\n');
 }
 
 function build() {
@@ -130,9 +148,10 @@ Make the files, then say what you made and where in two sentences.
 | File | When |
 |---|---|
 | \`references/new-era.md\` | how marketing works now: read before planning |
+| \`references/workflows.md\` | every job from lightest to hardest, and the one-ask route |
 | \`references/autonomy.md\` | modes and approvals |
 | \`references/platforms.md\` | how each feed distributes |
-| \`references/video.md\` | storyboards, hooks, captions, sound |
+| \`references/video.md\` | how video wins now, watching references, storyboards, sound |
 | \`references/visual-research.md\` | ad libraries and boards |
 | \`references/copy.md\` | voice and the copy tells |
 | \`references/chrome.md\` | assisted publishing in a browser |
@@ -141,7 +160,13 @@ Make the files, then say what you made and where in two sentences.
 | \`references/measure.md\` | the weekly loop |
 | \`references/claude-surfaces.md\` | which Claude surface does which job |
 | \`references/mcp.md\` | marketing MCP servers |
+| \`references/ads.md\` | paid ads and analytics: research and reports freely, spend only on approval |
+| \`references/duet.md\` | working from a phone or with another Claude through Remote Control |
 | \`references/research.md\` | sources and refreshing them |
+
+Every source behind these references, and the reference corpus of real
+videos, posts, emails, launches and store pages, is credited in CREDITS.md,
+\`data/sources.json\` and \`data/corpus.json\`.
 `;
 
 const HEAD = `Use the \`ultimate-marketing-skills\` skill for everything below and follow its rule
@@ -175,11 +200,13 @@ approval; publish nothing.
 
 const README = `# Ultimate Marketing Skills (directory edition)
 
-Social-first marketing for Claude. Tell Claude what you are building and it
-picks the approach that fits your project, your hours and your budget, then
-writes the posts in your voice and plans the short videos, with every post
-checked against the platform's own limits and nothing published without your
-approval.
+Video-first marketing for Claude. Say "I need marketing for this app" and
+Claude picks the approach that fits your project, your hours and your budget,
+then plans the short videos, writes the posts and emails in your voice, and
+checks every post against the platform's own limits. Nothing is published,
+sent or paid for without your approval.
+
+Every source and reference behind the advice is credited in CREDITS.md.
 
 This edition is markdown and JSON only. The full edition, with the ffmpeg
 video engine, the approval queue and API publishing to X and Bluesky, is at
