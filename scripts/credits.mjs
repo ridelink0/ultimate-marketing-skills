@@ -79,6 +79,9 @@ export function validate({ sources, corpus }) {
     if (!e.name || !e.maker || !e.move) errs.push(`corpus ${e.id}: name, maker and move required`);
     if (!FORMATS.includes(e.format)) errs.push(`corpus ${e.id}: format must be one of ${FORMATS.join(', ')}`);
     if (e.move && e.move.length > 240) errs.push(`corpus ${e.id}: move is one line, 240 characters at most`);
+    if (e.phrasing != null && (typeof e.phrasing !== 'string' || e.phrasing.length > 240 || /\n/.test(e.phrasing))) errs.push(`corpus ${e.id}: phrasing is one line, 240 characters at most`);
+    if (e.image != null && !/^https:\/\//.test(e.image)) errs.push(`corpus ${e.id}: image must be an https URL or absent`);
+    if (e.year != null && !(Number.isInteger(e.year) && e.year > 1990 && e.year <= 2100)) errs.push(`corpus ${e.id}: year must be a whole number`);
   }
   return errs;
 }
@@ -185,7 +188,10 @@ export function check() {
 }
 
 // The corpus, filtered. Words match name, maker, move, tags and kind.
-export function refs({ words = [], format, type, platform, limit = 12 } = {}) {
+// pick: no two from the same maker and no two leading with the same tag.
+// Three takes on one idea teach the idea; three different answers teach the
+// decision (the Ultimate Frontend Skills rule for its awards corpus).
+export function refs({ words = [], format, type, platform, limit = 12, pick = false } = {}) {
   const { corpus } = loadAll();
   const q = words.map((w) => String(w).toLowerCase()).filter(Boolean);
   const hits = corpus.filter((e) => {
@@ -195,12 +201,36 @@ export function refs({ words = [], format, type, platform, limit = 12 } = {}) {
     const hay = [e.name, e.maker, e.move, e.platform, ...(e.tags || []), ...(e.types || [])].join(' ').toLowerCase();
     return q.every((w) => hay.includes(w));
   });
-  return hits.slice(0, limit);
+  // Newest first: formats and phrasing are perishable.
+  hits.sort((x, y) => (Number(y.year) || 0) - (Number(x.year) || 0));
+  if (!pick) return hits.slice(0, limit);
+  const makers = new Set();
+  const leads = new Set();
+  const out = [];
+  for (const e of hits) {
+    const maker = String(e.maker || e.id).toLowerCase();
+    const lead = String((e.tags || [])[0] || e.id).toLowerCase();
+    if (makers.has(maker) || leads.has(lead)) continue;
+    makers.add(maker);
+    leads.add(lead);
+    out.push(e);
+    if (out.length >= limit) break;
+  }
+  return out;
 }
+
+export const LEARN = [
+  'How to learn from these:',
+  '  1. Look at each one: --look puts their pictures on one 3x3 sheet; ums video study <file> for a video you have.',
+  '  2. Name the one move worth taking, the phrasing pattern it follows (talks:), and what not to copy.',
+  '  3. Make our version in the founder\'s voice and that pattern, with our proof. Never copy words, footage, music or layout.',
+  '  4. Ship it, read the numbers against this account\'s usual, then: ums lessons add --ref <id> ...',
+  '  5. Read ums lessons before the next plan. A rule measured here outranks general advice.',
+].join('\n');
 
 export function formatRefs(list) {
   if (!list.length) return 'no corpus entries match; widen the words or drop a filter';
   return list
-    .map((e) => `${e.name} - ${[e.maker, e.platform, e.year].filter(Boolean).join(', ')}\n  ${e.url}\n  move: ${e.move}${e.evidence ? `\n  seen: ${e.evidence}` : ''}`)
-    .join('\n\n');
+    .map((e) => `${e.name} - ${[e.maker, e.platform, e.year].filter(Boolean).join(', ')} [${e.id}]\n  ${e.url}\n  take: ${e.move}${e.phrasing ? `\n  talks: ${e.phrasing}` : ''}${e.image ? `\n  picture: ${e.image}` : ''}${e.evidence ? `\n  seen: ${e.evidence}` : ''}`)
+    .join('\n\n') + `\n\n${LEARN}`;
 }

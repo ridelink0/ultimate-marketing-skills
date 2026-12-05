@@ -10,6 +10,48 @@ writing, read them and note: sentence length, words they use, words they never
 use, how they open, whether they joke. Write in that voice. If there are no
 samples, ask for one paragraph about why they built it, and use that.
 
+## Phrasing comes from the references
+
+Voice and phrasing are two different things. Voice is whose words they are:
+the founder's vocabulary, facts, opinions and jokes, from `.ums/voice.md`.
+Phrasing is how this format talks on this platform this month: the shape of
+the hook, how many words sit on screen, lowercase or title case, whether the
+caption is one line or five, whether it ends on a question, how the call to
+action is worded. A founder's blog voice pasted onto a TikTok reads as an ad;
+the platform's phrasing in someone else's words reads as a template. The post
+needs both.
+
+So before writing a video's on-screen text, a caption, a post, a thread, a
+launch post or an email:
+
+1. Pull references for the format and platform: `ums refs --format <f>
+   --platform <p> --pick` (`--look` adds the pictures). Each corpus entry has
+   a `phrasing` line: how it talks, written as a pattern with placeholders.
+2. Write down the pattern the references share, and where they disagree.
+   Note the hook form ("<result> in <time>", "POV: <situation>", a
+   question, a number first), the words per screen, the case, the caption
+   shape and the call to action.
+3. Write the draft in the founder's voice, in that pattern. Their words,
+   their facts, the format's shape.
+4. Never lift a reference's actual sentence or its joke. A pattern with the
+   placeholders filled by this product is ours; a reference's sentence with
+   one word changed is a copy. Quote nobody without credit.
+5. Run `ums tells` and `ums check` as below. A pattern that fails the tells
+   (for example "not just X, it's Y") is dropped, however common it is.
+
+The pattern a draft follows is written in the calendar next to the post
+(`pattern: <corpus id>`), so the weekly report can say which patterns paid.
+Patterns that win on this account become lessons (`ums lessons add`), and a
+measured lesson outranks a reference's pattern.
+
+**So Claude:** writes each piece in the founder's voice and in the phrasing
+the current references for that format use, says which reference the pattern
+came from, and never copies a reference's words.
+
+**So Claude:** treats phrasing as perishable. It takes the pattern from
+references checked this season (`ums refs` lists the year; prefer the newest),
+and a pattern that stopped working on this account is retired in a lesson.
+
 ## The audit
 
 ```bash

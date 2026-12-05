@@ -1,5 +1,29 @@
 # Changelog
 
+## 1.2.0 - 2026-12-05
+
+References that teach, and a loop that learns.
+
+- Phrasing: every corpus entry records how it talks (hook wording pattern,
+  on-screen text, caption shape, call to action). Claude writes in the
+  founder's voice and in the phrasing of the current references for that
+  format, never in a reference's words (references/copy.md).
+- Reference pictures: `ums refs --look` fetches each reference's picture
+  (YouTube thumbnails, email and store screenshots, page preview images)
+  through a public-address-only, size-capped fetch and tiles them into one
+  3x3 sheet with a credited index; `ums look <folder>` does the same for
+  browser screenshots of a public video.
+- `ums refs --pick`: three references that disagree (no shared maker or lead
+  move), newest first.
+- Lessons: `ums lessons add` records what was tried, from which reference,
+  the result against the account's usual, why, and the rule for next time;
+  `ums lessons` reads the rules back before every plan.
+- Every new reference ends in what Claude does differently (So Claude lines)
+  and how it improves from the results; teardowns gain "How it talks", "Our
+  version" and "After it ships".
+- The corpus adds newer social-first examples, mostly from the second half of
+  2026, including Instagram, LinkedIn, carousels and photos.
+
 ## 1.1.0 - 2026-12-04
 
 Video first, with credits.

@@ -81,6 +81,13 @@ ${hookFrames.map((f) => `- ${f}`).join('\n') || '- none'}
 - Proof shown (real product, numbers, faces, reviews):
 - Call to action and when it lands:
 
+## How it talks
+
+- Hook words, as a pattern with <placeholders> (quote at most a few words):
+- On-screen text: words per screen, case, position, how long each stays:
+- Caption: length, first line, question or not, call to action wording:
+- Spoken lines (if any): sentence length, who speaks, first words:
+
 ## The one move worth taking
 
 -
@@ -88,6 +95,22 @@ ${hookFrames.map((f) => `- ${f}`).join('\n') || '- none'}
 ## What not to copy
 
 -
+
+## Our version
+
+- The move, made with our product and our proof (one line):
+- Our hook and on-screen text: the founder's words in the pattern above:
+- Which post in the calendar gets it:
+- What we expect, and the number that will tell us (engaged views, viewed
+  versus swiped, sends, clicks, installs, wishlists):
+
+## After it ships
+
+Fill this in when the numbers are in, then record it:
+ums lessons add --ref "<credit above>" --tried "<our version>" --result "<numbers vs usual>" --why "<reason, or guess>" --rule "<what we do next time>"
+
+- Result:
+- Keep or change:
 `;
 }
 

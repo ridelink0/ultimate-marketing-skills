@@ -16,8 +16,9 @@ that holds `.codex-plugin/` in its place in every command.
 Follow references/video.md exactly:
 
 0. If there is a reference video file, `node "${CLAUDE_PLUGIN_ROOT}/scripts/ums.mjs" video study <file>`: read the one 3x3 sheet it makes
-   (the video as nine frames) and fill in the teardown. Look up real examples with `node "${CLAUDE_PLUGIN_ROOT}/scripts/ums.mjs" refs --format video`.
+   (the video as nine frames) and fill in the teardown. Look up real examples with `node "${CLAUDE_PLUGIN_ROOT}/scripts/ums.mjs" refs --format video --pick --look` and note how each talks.
 1. One idea, one hook that works with the sound off in the first two seconds: show the result first.
+   On-screen text and caption: the founder's voice in the references' phrasing pattern (references/copy.md).
 2. Write `storyboard.json` next to the media.
 3. `node "${CLAUDE_PLUGIN_ROOT}/scripts/ums.mjs" video build storyboard.json --out .ums/video/<name>.mp4`
 4. `node "${CLAUDE_PLUGIN_ROOT}/scripts/ums.mjs" video study <mp4> --hook` and read the sheet and hook frames. Fix anything cut

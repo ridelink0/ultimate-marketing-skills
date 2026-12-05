@@ -113,24 +113,34 @@ only when the person asks: `ums mode autopilot --from-chat "<their words>"`.
 
 1. **Brief and voice.** `.ums/brief.md`, `.ums/voice.md`. Voice comes from
    what the founder actually wrote, never adjectives. `references/copy.md`.
-2. **Research.** Look at real things before deciding: `ums refs --type <t>
-   --format video` lists credited examples with the move worth taking;
+2. **Research.** Read `ums lessons` first: what this account already
+   measured outranks everything else. Then look at real things:
+   `ums refs --type <t> --format <f> --pick --look` gives three credited
+   references that disagree, newest first, with the move worth taking, how
+   each one talks (`talks:`), and their pictures on one 3x3 sheet.
    `ums adlib "<category>"` gives the official ad libraries. Watch reference
-   videos with `ums video study <file>`: one 3x3 sheet is the video, read it
-   and fill in the teardown. `references/visual-research.md`.
+   videos with `ums video study <file>`, or nine browser screenshots and
+   `ums look <folder>` when there is no file: one 3x3 sheet is the video.
+   `references/visual-research.md`.
 3. **Plan.** `ums advise`, then a two-week calendar in `.ums/calendar.md`:
-   one idea per post, each with its platform, format and hook.
+   one idea per post, each with its platform, format, hook and the reference
+   pattern or lesson it follows.
 4. **Make.** Video first: storyboard, `ums video build`, `ums video study`
    on your own render and read the sheet, fix, `ums video check`
    (`references/video.md`). Photos and carousels: `references/visual-research.md`.
    Posts: write, then `ums check --platform <p>` until no errors. Emails:
-   `references/email.md`.
+   `references/email.md`. Every piece of text, on screen or in a caption,
+   post or email, is the founder's voice in the phrasing pattern of the
+   current references for that format (`references/copy.md`); never a
+   reference's own words.
 5. **Queue.** `ums queue add` for every item. Fix blocking checks.
 6. **Approve.** The person approves items (supervised) or a batch (autopilot).
 7. **Publish.** `ums run` for API routes; Claude in Chrome or the person for
    the rest (`references/chrome.md`). `ums queue done <id> --url <url>`.
 8. **Measure.** After seven days, read each post's numbers and write
-   `.ums/reports/<date>.md`: what to repeat, what to cut. `references/measure.md`.
+   `.ums/reports/<date>.md`: what to repeat, what to cut. Turn each result
+   into a lesson (`ums lessons add`), so the next round starts smarter.
+   `references/measure.md`.
 
 ## References (read when the step needs them)
 
@@ -142,7 +152,7 @@ only when the person asks: `ums mode autopilot --from-chat "<their words>"`.
 | `references/platforms.md` | how each feed distributes and what each wants |
 | `references/video.md` | how video wins now (sourced), watching as a 3x3 sheet, storyboards, sound, paid video |
 | `references/visual-research.md` | ad libraries, swipe files, thumbnails, store art |
-| `references/copy.md` | voice, the copy tells, platform formats |
+| `references/copy.md` | voice, phrasing from references, the copy tells, platform formats |
 | `references/chrome.md` | Claude in Chrome and the built-in browser for assisted publishing |
 | `references/compliance.md` | disclosure law, AI labels, music, reviews |
 | `references/search.md` | search and AI answers |

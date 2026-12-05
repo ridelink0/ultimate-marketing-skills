@@ -28,6 +28,11 @@ scripts/video.mjs                 ffmpeg engine
 scripts/post.mjs                  X and Bluesky official API routes
 scripts/checks.mjs, tells.mjs     platform and copy checks
 scripts/advise.mjs, adlib.mjs, doctor.mjs, packs.mjs
+scripts/credits.mjs               sources, corpus, refs, CREDITS.md (tested in test/credits.test.mjs)
+scripts/watch.mjs, look.mjs       3x3 sheets: a video file, reference pictures, browser screenshots
+scripts/lessons.mjs               .ums/lessons.md, the five-part learning loop
+scripts/lib/network.mjs           public-address-only fetch, vendored from image-deep-research
+hooks/spend-guard.mjs             PreToolUse ad-spend and vendor-publish guard
 commands/*.md                     one slash command each
 hooks/                            UserPromptSubmit nudge
 tools/directory-edition.mjs       builds directory/ultimate-marketing-skills (markdown + JSON)

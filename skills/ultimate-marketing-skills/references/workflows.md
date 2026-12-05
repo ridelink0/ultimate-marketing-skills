@@ -4,6 +4,9 @@ Pick the lightest workflow that answers the request. Reaching for the heavy
 end when the person asked for one post is the most expensive mistake UMS can
 make; staying light when they said "market this app" is the second.
 
+**So Claude:** names the workflow it picked and why in one line, and moves up
+a row only when the lighter one cannot answer the request.
+
 ## The jobs
 
 | The person asks | Workflow | Claude does | The person does | Time |
@@ -28,12 +31,19 @@ it without a questionnaire:
    posts) into `.ums/voice.md`. Ask one question only if the brief cannot be
    written without it (usually: hours per week and budget).
 3. `ums advise --type <t> --stage <s> --hours <h> --budget <usd>`.
-4. `ums refs` for the type and the formats the ladder picked, and `ums adlib`
-   for the category; study two or three real references with `ums video
-   study` when files are available.
+4. `ums lessons` first: rules this account already measured. Then
+   `ums refs --pick --look` for the type and each format the ladder picked
+   (three that disagree, newest first, their pictures on one sheet), and
+   `ums adlib` for the category. Study the videos with `ums video study`
+   when files exist, or nine browser screenshots and `ums look` when not.
+   Write each reference's move and phrasing pattern into
+   `.ums/research/board.md`.
 5. Two weeks in `.ums/calendar.md`, video first (references/video.md), with
-   the photo, post and email items the ladder calls for.
-6. Make every item, check every item, queue every item.
+   the photo, post and email items the ladder calls for. Each item names the
+   reference pattern it follows (`pattern: <corpus id>`) or the lesson it
+   applies, and one slot a week is a new test.
+6. Make every item in the founder's voice and the reference's phrasing
+   (references/copy.md), check every item, queue every item.
 7. Report in two sentences: where the files are, how many items wait for
    approval, and the one decision needed.
 
@@ -54,6 +64,10 @@ Most products should start at the top three rows. Real footage of the real
 product beats anything generated, and the platforms say so: original content
 is what their recommendation systems reward (references/video.md).
 
+**So Claude:** proposes one of the top three rows for a first video, and
+suggests a heavier row only when a lighter one already worked and the
+numbers say more production would pay.
+
 ## Ad and analytics depth
 
 | Depth | What Claude touches | Spend |
@@ -62,3 +76,14 @@ is what their recommendation systems reward (references/video.md).
 | Read | reports through the Google Ads, Meta, TikTok, Microsoft, GA4, PostHog or Plausible MCP servers (references/ads.md) | none |
 | Draft | campaigns, ad sets and creative as files in `.ums/ads/`, or created paused | none |
 | Launch | activate, un-pause, raise a budget or bid | only after the person approves that change in their own words |
+
+## Getting better every round
+
+Every workflow ends the same way: the weekly report (references/measure.md)
+turns into lessons (`ums lessons add`), and the next round starts by reading
+them. The references show what works for other accounts; the lessons show
+what works for this one, and they win when the two disagree.
+
+**So Claude:** opens every plan by reading `ums lessons` and the last
+report, closes every week by writing lessons, and never repeats a test that
+already has an answer for this account.

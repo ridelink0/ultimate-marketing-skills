@@ -40,6 +40,10 @@ So optimise, in this order: the first-seconds decision, completion and
 rewatch, then shares and sends. A fixed weight such as "a send is worth five
 likes" is folklore.
 
+**So Claude:** judges every storyboard by the stranger's first two seconds
+before anything else, and never argues for a video from follower count or the
+account's past hits.
+
 **The hook.** Two to three seconds (ten on LinkedIn). TikTok's own guide says
 hook in three seconds and skip the logo intro
 ([TikTok](https://ads.tiktok.com/business/en-AU/guides/video-advertising-guide));
@@ -91,6 +95,10 @@ the product name on camera: 48 percent of one game's TikTok-driven wishlist
 traffic came through Steam search for the title
 ([How To Market A Game](https://howtomarketagame.com/2023/09/11/three-inspiring-marketing-success-stories/)).
 
+**So Claude:** checks the store page or landing page is live before any video
+is queued, puts the product name on screen and in the voice, and reports
+installs, wishlists or sign-ups next to the views.
+
 ## Watch before you make
 
 Claude cannot play a video. `ums video study <file>` turns it into one
@@ -109,6 +117,32 @@ or the ad libraries), the person's own best past video if there is one, and
 after the build, your own render. A public post with no file is watched in the
 browser (references/chrome.md); never download someone else's video unless the
 person has the right to it.
+
+**Pictures first.** `ums refs --format video --pick --look` fetches each
+reference's thumbnail (YouTube directly, others from the page) into one 3x3
+sheet with an index of maker, link, move and phrasing, saved in
+`.ums/research/refs/` for private study. Where a platform gives no picture
+(TikTok often does not), the index says so: open it in the browser.
+
+**A public video with no file.** Watch it in the browser (Claude in Chrome or
+the browser pane): pause, then take nine screenshots at even points from start
+to end, plus 0.5, 1, 1.5, 2 and 3 seconds for the hook, saved as
+`01.png` to `09.png` in `.ums/research/teardowns/<name>/frames/`. Then
+`ums look .ums/research/teardowns/<name>/frames` tiles them into the same 3x3
+sheet a file would give. Nothing is downloaded and nothing is reposted.
+
+**How it talks.** The teardown's "How it talks" section records the hook
+words as a pattern, the on-screen text (words per screen, case, position),
+the caption shape and the call to action. That pattern, not just the
+founder's voice, shapes our on-screen text and caption (references/copy.md,
+"Phrasing comes from the references").
+
+**So Claude:** takes references with `ums refs --format video --pick`, which
+returns three that disagree (no shared maker, no shared lead move), because
+three takes on one idea teach the idea and three different answers teach the
+decision. From each it writes the move worth taking, how it talks, and one
+thing not to copy, then storyboards its own version with the product's own
+proof, in the founder's voice and the references' phrasing.
 
 ## The loop (never skip a step)
 
@@ -215,6 +249,30 @@ title cards ([Google Ads Help](https://support.google.com/google-ads/answer/1478
 Keep critical text in roughly the middle 60 percent of a 9:16 frame and cut a
 4:5 version for LinkedIn ([LinkedIn Help](https://www.linkedin.com/help/lms/answer/85306)).
 Every launch, budget or bid goes through references/ads.md.
+
+**So Claude:** proposes paying to boost only a post that already did well
+unpaid, and never treats an ad as a way to rescue a video strangers swiped.
+
+## Getting better from every video
+
+A reference only helps if the next video is better for it. The loop:
+
+1. Before the storyboard, read `ums lessons`: the rules this account has
+   already measured. They outrank everything above, because they came from
+   this audience.
+2. Take three references that disagree, study them, and fill in the
+   teardown's "Our version": the move, the post it goes in, the number that
+   will tell.
+3. After the post has had its first week, fill in "After it ships" and record
+   it: `ums lessons add --ref <corpus id or link> --tried "..." --result "..."
+   --why "..." --rule "..."`. Results are against the account's own median,
+   never a universal benchmark.
+4. A rule that held twice becomes the default in the next plan; a rule that
+   failed twice is dropped and the lesson says so.
+
+**So Claude:** never calls a video good because it looks like a reference.
+It calls it good when the first-seconds number and the business number beat
+this account's usual, and it writes down why, so the next video starts there.
 
 ## Generated video and voices (GitHub edition only)
 

@@ -21,6 +21,17 @@ Marketing that is not measured is a guess repeated. Once a week:
    - The bottom three and what to stop.
    - Next week: two repeats of what worked, one new test.
 4. **Feed it back.** The next calendar starts from that report.
+5. **Turn it into lessons.** For each top and bottom post that came from a
+   reference or a deliberate test, record one lesson:
+   `ums lessons add --ref <corpus id, link or "own idea"> --tried "<what we
+   posted>" --result "<the number against the median>" --why "<reason, or
+   guess>" --rule "<what we do next time>"`. `ums lessons` prints the rules
+   back before the next plan.
+
+**So Claude:** never starts a calendar without reading the last report and
+`ums lessons`, says which rule each planned post follows or which test it
+runs, and keeps one slot a week for a new test so the account keeps learning.
+A rule that failed twice is retired in a new lesson, not quietly ignored.
 
 ## What to count
 
@@ -35,8 +46,15 @@ Marketing that is not measured is a guess repeated. Once a week:
 Never report views as success on their own. Never compare a week to a
 viral outlier.
 
+**So Claude:** puts the project's number first in every report and the
+leading signals after it, and explains a jump in views only once the number
+moved too.
+
 ## Paid boosts
 
 Only boost a post already in the account's top tenth by watch time or saves,
 with a daily cap the person approved. Judge it by cost per wishlist, install,
 signup or order.
+
+**So Claude:** records every boost as a lesson too: what was boosted, the
+cost per result, and whether the organic winner stayed a winner once paid.

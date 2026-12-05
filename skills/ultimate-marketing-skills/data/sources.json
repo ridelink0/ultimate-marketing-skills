@@ -1,6 +1,6 @@
 {
   "about": "Every source the Ultimate Marketing Skills references cite, with its evidence label (verified, measured, reported or practice) and the date it was read.",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "sources": [
     {
       "id": "claude-video-readme",
@@ -8570,6 +8570,455 @@
         "launch"
       ],
       "note": "archive copy; notes give the http form; $10,266,845 from 68,929 backers on a $100,000 goal"
+    },
+    {
+      "id": "newcomer-startups-impress-on-x-2026",
+      "title": "Startups Work to Impress on X as VCs Look for Buzz, and Wonder What's Real",
+      "publisher": "Newcomer",
+      "url": "https://www.newcomer.co/p/startups-work-to-impress-on-x-as",
+      "kind": "reported",
+      "checked": "2026-12-05",
+      "topics": [
+        "launch",
+        "video",
+        "platforms"
+      ],
+      "note": "2026-12-03, partly paywalled. Jev launch video 36M views; Subquadratic 4.5M; startups offering VCs payment for feed exposure."
+    },
+    {
+      "id": "zachmoskow-1m-launch-views-17k",
+      "title": "How We Got 1.1M Launch Views for $17K",
+      "publisher": "Zach Moskow on X (article)",
+      "url": "https://x.com/zachmoskow/status/2124235285676302431",
+      "kind": "practice",
+      "checked": "2026-12-05",
+      "topics": [
+        "launch",
+        "video",
+        "ads"
+      ],
+      "note": "2026-11-24. Concentrate AI launch 1,137,586 views; launch video $6,000 of about $17K total."
+    },
+    {
+      "id": "subahwadhwani-agentcloak-launch-breakdown",
+      "title": "How this launch video got 2.2M views & 3000 users for a browser extension",
+      "publisher": "Subah Wadhwani on X (article)",
+      "url": "https://x.com/subahwadhwani/status/2112198236941455661",
+      "kind": "practice",
+      "checked": "2026-12-05",
+      "topics": [
+        "launch",
+        "video"
+      ],
+      "note": "2026-10. AgentCloak launch breakdown by the agency that made it; marked paid partnership in search snippets."
+    },
+    {
+      "id": "mitchell-100-ai-launch-videos-study",
+      "title": "We studied 100 AI launch videos (941 million views)",
+      "publisher": "Mitchell (@MitcheIl) on X",
+      "url": "https://x.com/MitcheIl/status/2125246562662048154",
+      "kind": "practice",
+      "checked": "2026-12-05",
+      "topics": [
+        "launch",
+        "video",
+        "measure"
+      ],
+      "note": "2026-11-24. Thread on follower count, length and startup vs OpenAI reach; only the first post read."
+    },
+    {
+      "id": "contentrewards-ramp-tony-stock-clipping",
+      "title": "Ramp Tony Stock NYSE clipping campaign",
+      "publisher": "Content Rewards",
+      "url": "https://contentrewards.com/c/campaigns/dcf13e71-d568-44a8-b5a8-687ae70afab4",
+      "kind": "verified",
+      "checked": "2026-12-05",
+      "topics": [
+        "video",
+        "ads",
+        "platforms"
+      ],
+      "note": "Campaign platform's own page: $1.00 per 1K views, $5,870 budget, 17 creators, TikTok/Instagram/YouTube, top clipper 13.6M Instagram views. Brief locked behind join."
+    },
+    {
+      "id": "kapwing-trial-reels-study",
+      "title": "Instagram Trial Reels Study: What We Learned after a Trial Reel Hit 1 Million Views",
+      "publisher": "Kapwing",
+      "url": "https://www.kapwing.com/resources/instagram-trial-reels-study-what-we-learned-after-a-trial-reel-hit-1-million-views/",
+      "kind": "measured",
+      "checked": "2026-12-05",
+      "topics": [
+        "video",
+        "platforms",
+        "measure"
+      ],
+      "note": "2025-10-07, Emily Peng. 10-day test, two reels each posted as trial and regular: trend reel trial got 2.3x views, product reel regular won. Small sample."
+    },
+    {
+      "id": "postiz-trial-reels-3x-mrr",
+      "title": "Instagram App Marketing: How Trial Reels Turned 3.7M Views Into 3x MRR",
+      "publisher": "Postiz",
+      "url": "https://postiz.com/blog/instagram-app-marketing-trial-reels",
+      "kind": "practice",
+      "checked": "2026-12-05",
+      "topics": [
+        "video",
+        "platforms"
+      ],
+      "note": "2026-11-26. Unnamed photo-to-design app: 3.72M views in 30 days, about 30K downloads, five Edits versions of one reel as trial reels; 5th version 111K views. App and reels kept private."
+    },
+    {
+      "id": "eglitis-trial-reels-playbook",
+      "title": "Trial reels playbook (X article)",
+      "publisher": "Eglitis (@eglitisX) on X",
+      "url": "https://x.com/eglitisX/status/2125937729200685569",
+      "kind": "practice",
+      "checked": "2026-12-05",
+      "topics": [
+        "video",
+        "platforms"
+      ],
+      "note": "2026-11-26, 435 likes. Original source of the Postiz case; article body not readable logged-out."
+    },
+    {
+      "id": "gamediscoverco-hoofprint-bay-2026",
+      "title": "How Horses Of Hoofprint Bay rode a niche to 50k sales",
+      "publisher": "GameDiscoverCo (Simon Carless)",
+      "url": "https://newsletter.gamediscover.co/p/how-horses-of-hoofprint-bay-rode",
+      "kind": "reported",
+      "checked": "2026-12-05",
+      "topics": [
+        "video",
+        "launch"
+      ],
+      "note": "Posted 2026-12-01. 74k Steam wishlists by launch, Nov 4 launch at 5,700 CCU, ~50k copies in month 1; several TikTok and Reels videos blew up; 37% of demo players under 18."
+    },
+    {
+      "id": "gamediscoverco-who-won-next-fest-oct-2026",
+      "title": "Who 'won' October 2026's Steam Next Fest?",
+      "publisher": "GameDiscoverCo (Simon Carless)",
+      "url": "https://newsletter.gamediscover.co/p/who-won-october-2026s-steam-next",
+      "kind": "measured",
+      "checked": "2026-12-05",
+      "topics": [
+        "launch",
+        "measure"
+      ],
+      "note": "Posted 2026-10-27. Ranks by unique players: Worst Class Ever #1 (~600k players), Probably Stolen #2, Find The Needle #3. No social-video attribution given."
+    },
+    {
+      "id": "steamdeckhq-top-50-next-fest-oct-2026",
+      "title": "The top 50 demos from Steam Next Fest October 2026",
+      "publisher": "Steam Deck HQ",
+      "url": "https://steamdeckhq.com/news/the-top-50-demos-from-steam-next-fest-october-2026/",
+      "kind": "reported",
+      "checked": "2026-12-05",
+      "topics": [
+        "launch"
+      ],
+      "note": "Posted 2026-10-28. Reproduces Valve's top-50 by players; Find the Needle at #3. Leafborn, Batography, HOOD and Dream Hollow are not on it."
+    },
+    {
+      "id": "notebookcheck-sledding-game-100k",
+      "title": "Solo dev's first ever Steam game sells 100,000 copies in just five days",
+      "publisher": "Notebookcheck",
+      "url": "https://www.notebookcheck.net/It-means-the-world-to-me-Solo-dev-s-first-ever-Steam-game-sells-100-000-copies-in-just-five-days-with-Overwhelmingly-Positive-reviews.1292414.0.html",
+      "kind": "reported",
+      "checked": "2026-12-05",
+      "topics": [
+        "launch",
+        "video"
+      ],
+      "note": "May 2026. Sledding Game Early Access 2026-04-30, 100k copies in five days per the developer's Steam post; dev shared clips on TikTok, YouTube and Instagram. Read via search snippet."
+    },
+    {
+      "id": "retailgazette-shoezone-tiktok-shop",
+      "title": "Shoezone launches on TikTok Shop as retailer targets social-first growth",
+      "publisher": "Retail Gazette",
+      "url": "https://www.retailgazette.co.uk/blog/2026/05/shoezone-tiktok-shop-retailer-social-first-growth/",
+      "kind": "reported",
+      "checked": "2026-12-05",
+      "topics": [
+        "video",
+        "sales"
+      ],
+      "note": "May 2026. Shoezone's first social shopping channel on TikTok Shop, with street-interview content of real customers. Read via search snippet."
+    },
+    {
+      "id": "tiktok-newsroom-holiday-shop-2026",
+      "title": "What's shaping the holiday season on TikTok Shop",
+      "publisher": "TikTok Newsroom",
+      "url": "https://newsroom.tiktok.com/whats-shaping-the-holiday-season-on-tiktok-shop?lang=en",
+      "kind": "reported",
+      "checked": "2026-12-05",
+      "topics": [
+        "video",
+        "sales",
+        "platforms"
+      ],
+      "note": "2026-10-14. Company claims: Rihanna's Fenty Beauty TikTok Shop LIVE drew over 1M viewers in 12 hours; US live shopping sales more than doubled in H1 2026 year on year."
+    },
+    {
+      "id": "htmag-week-of-golden-age-2026",
+      "title": "The week of the golden age",
+      "publisher": "How To Market A Game (Chris Zukowski)",
+      "url": "https://howtomarketagame.com/2026/08/18/the-week-of-the-golden-age",
+      "kind": "practice",
+      "checked": "2026-12-05",
+      "topics": [
+        "launch",
+        "photo"
+      ],
+      "note": "2026-08-18. July 2026 small-team Steam best sellers; compares the Sir, We Have an Orc Problem and Halo capsules; developer wishlist numbers."
+    },
+    {
+      "id": "apple-2026-app-store-award-finalists",
+      "title": "Meet the 2026 App Store Award finalists",
+      "publisher": "Apple Newsroom",
+      "url": "https://apple.com/newsroom/2026/11/meet-the-2026-app-store-award-finalists",
+      "kind": "verified",
+      "checked": "2026-12-05",
+      "topics": [
+        "launch",
+        "platforms"
+      ],
+      "note": "2026-11-18. 45 finalists incl. Raylie, (Not Boring) Camera, setlog, Bevel; a list of apps whose store pages were refreshed in 2026."
+    },
+    {
+      "id": "google-best-of-play-2026",
+      "title": "Google Play unveils the best apps, games, and books of 2026",
+      "publisher": "Google (The Keyword)",
+      "url": "https://blog.google/products-and-platforms/platforms/google-play/best-of-play-awards-2026/",
+      "kind": "verified",
+      "checked": "2026-12-05",
+      "topics": [
+        "launch",
+        "platforms"
+      ],
+      "note": "2026-11-17. Notability Best App, Wispr Flow Best Innovative App; winners added award badges to Play screenshot 1 within two weeks."
+    },
+    {
+      "id": "sfstandard-merge-billboard",
+      "title": "Promiscuous Claude stuns in new AI billboard",
+      "publisher": "The San Francisco Standard",
+      "url": "https://sfstandard.com/2026/09/15/promiscuous-claude-stuns-new-ai-billboard/",
+      "kind": "reported",
+      "checked": "2026-12-05",
+      "topics": [
+        "ads",
+        "photo"
+      ],
+      "note": "2026-09-15. Merge MCP billboard on Lombard St; X photo reached 275,000 views; cites Artisan and PostHog as earlier made-for-virality boards."
+    },
+    {
+      "id": "sfstandard-notion-ai-dread",
+      "title": "Who's behind those AI dread billboards? A tech company",
+      "publisher": "The San Francisco Standard",
+      "url": "https://sfstandard.com/2026/07/24/ai-dread-billboards/",
+      "kind": "reported",
+      "checked": "2026-12-05",
+      "topics": [
+        "ads",
+        "photo"
+      ],
+      "note": "2026-07-24. Notion unbranded AI dread boards with a hotline; thousands of calls, about 200 voicemails."
+    },
+    {
+      "id": "creativebloq-notion-billboard",
+      "title": "This AI billboard might be too ballsy for its own good",
+      "publisher": "Creative Bloq",
+      "url": "https://www.creativebloq.com/news/this-ai-billboard-might-be-too-ballsy-for-its-own-good",
+      "kind": "practice",
+      "checked": "2026-12-05",
+      "topics": [
+        "ads",
+        "photo"
+      ],
+      "note": "2026-10-27. Critique of the wordless Notion app-icon lineup billboard; links the X post that spread it."
+    },
+    {
+      "id": "npr-cryptic-sf-billboards-2026",
+      "title": "Cryptic tech billboards in San Francisco have a cultural impact",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2026/03/18/nx-s1-5746115/billboards-san-francisco-tech-ai-advertising-marketing",
+      "kind": "reported",
+      "checked": "2026-12-05",
+      "topics": [
+        "ads",
+        "photo"
+      ],
+      "note": "2026-03-18. AI startups use deliberately cryptic outdoor ads aimed at insiders; costs and backlash."
+    },
+    {
+      "id": "sprout-instagram-carousel-2026",
+      "title": "Instagram carousel guide and brand examples",
+      "publisher": "Sprout Social",
+      "url": "https://sproutsocial.com/insights/instagram-carousel/",
+      "kind": "practice",
+      "checked": "2026-12-05",
+      "topics": [
+        "photo",
+        "platforms"
+      ],
+      "note": "Updated 2026-05-15. Ten brand carousel examples (Canva, Sprout, ColourPop, Fabletics Scrubs, Frank Body, Dossier); cites a 0.55% average carousel engagement rate from its own data."
+    },
+    {
+      "id": "smt-metricool-instagram-study-2026",
+      "title": "Metricool's 2026 Instagram Study Reveals Reels and Carousels Are Reshaping Platform Strategy",
+      "publisher": "Social Media Today (Metricool press release)",
+      "url": "https://www.socialmediatoday.com/press-release/20260615-metricools-2026-instagram-study-reveals-reels-and-carousels-are-reshaping-1/",
+      "kind": "measured",
+      "checked": "2026-12-05",
+      "topics": [
+        "photo",
+        "platforms",
+        "measure"
+      ],
+      "note": "2026-06-15. 24.4M posts from 375,118 accounts, Jan-Feb 2025 vs 2026: carousels get 9x the saves of single images; single-image reach -21.96%, interactions -25.41%, engagement -45.98% year over year. Press release only; full study not reviewed."
+    },
+    {
+      "id": "metricool-instagram-carousel-captions",
+      "title": "Instagram Adds Multiple Captions to Carousels",
+      "publisher": "Metricool",
+      "url": "https://metricool.com/instagram-carousel-multiple-captions/",
+      "kind": "reported",
+      "checked": "2026-12-05",
+      "topics": [
+        "photo",
+        "platforms"
+      ],
+      "note": "2026-06-24. A separate caption per carousel slide, with accessibility benefit. Instagram page for it not found."
+    },
+    {
+      "id": "smt-instagram-reorder-carousel",
+      "title": "Instagram allows users to rearrange carousel posts",
+      "publisher": "Social Media Today",
+      "url": "https://www.socialmediatoday.com/news/instagram-allows-users-to-rearrange-carousel-posts/815490/",
+      "kind": "reported",
+      "checked": "2026-12-05",
+      "topics": [
+        "photo",
+        "platforms"
+      ],
+      "note": "2026-03-23. Carousel slides can be reordered or removed after publishing, not added."
+    },
+    {
+      "id": "linkedin-help-upload-documents",
+      "title": "Upload and share documents on LinkedIn",
+      "publisher": "LinkedIn Help",
+      "url": "https://www.linkedin.com/help/linkedin/answer/a518909/",
+      "kind": "verified",
+      "checked": "2026-12-05",
+      "topics": [
+        "photo",
+        "platforms"
+      ],
+      "note": "Document posts accept PPT, PPTX, DOC, DOCX, PDF; max 100 MB and 300 pages; one file per post; title required, description optional."
+    },
+    {
+      "id": "linkedin-document-ads-specs",
+      "title": "Document Ads Specifications",
+      "publisher": "LinkedIn Marketing Solutions",
+      "url": "https://business.linkedin.com/advertise/ads/sponsored-content/document-ads/specs",
+      "kind": "verified",
+      "checked": "2026-12-05",
+      "topics": [
+        "photo",
+        "ads",
+        "platforms"
+      ],
+      "note": "Platform specs for document ads; recommends short documents (under 10 pages, per search snippet) within the 300-page cap."
+    },
+    {
+      "id": "pinterest-creative-best-practices",
+      "title": "Pinterest Ads: Creative Best Practices",
+      "publisher": "Pinterest Business",
+      "url": "https://business.pinterest.com/creative-best-practices/",
+      "kind": "verified",
+      "checked": "2026-12-05",
+      "topics": [
+        "photo",
+        "ads",
+        "platforms"
+      ],
+      "note": "2:3 vertical at 1000x1500; main message top, visual middle, details bottom; logo visible but not dominant; product as focal point in real settings; title up to 100 characters (first 40 show), description 800."
+    },
+    {
+      "id": "virlo-tiktok-slideshow-117",
+      "title": "TikTok slideshow marketing: the 5 formats and 2 slide counts winning in 117 viral slideshows",
+      "publisher": "Virlo",
+      "url": "https://virlo.ai/resources/tiktok-slideshow-marketing",
+      "kind": "measured",
+      "checked": "2026-12-05",
+      "topics": [
+        "photo",
+        "platforms"
+      ],
+      "note": "Updated 2026-11-19 (scan May 2026). 117 slideshows with 50K+ views in 30 days: 2-slide and 10-slide layouts dominate, 9-slide rare; transformation format took about 91% of 59.6M views; reviews drew fewest views. Vendor dataset."
+    },
+    {
+      "id": "shacknews-double-fine-brutal-legend-stretch-goal",
+      "title": "Double Fine adds Brutal Legend 2 to its Amnesia Fortnight Kickstarter as a $100M stretch goal",
+      "publisher": "Shacknews",
+      "url": "https://www.shacknews.com/article/150569/double-fine-amnesia-fortnite-brutal-legend-2-stretch-goal",
+      "kind": "reported",
+      "checked": "2026-12-05",
+      "topics": [
+        "launch",
+        "copy"
+      ],
+      "note": "2026-09-01, TJ Denzer. $400,000 base goal, 26 pitches voted on by backers, $100M stretch goal text ends 'Yes, really.'"
+    },
+    {
+      "id": "tubefilter-dropout-game-changer-kickstarter",
+      "title": "It's time for a Game Changer: Dropout raises $1.5 million (and counting) to develop board game",
+      "publisher": "Tubefilter",
+      "url": "https://www.tubefilter.com/2026/05/05/dropout-game-changer-board-crowdfunding-kickstarter-campaign/",
+      "kind": "reported",
+      "checked": "2026-12-05",
+      "topics": [
+        "launch"
+      ],
+      "note": "2026-05-05, Sam Gutelle. $40,000 goal met in under 12 hours; $1.5M at time of writing."
+    },
+    {
+      "id": "doomers-pine-computer-launch",
+      "title": "Pine Computer launch",
+      "publisher": "Doomers AI",
+      "url": "https://doomers.ai/launches/pine-computer",
+      "kind": "reported",
+      "checked": "2026-12-05",
+      "topics": [
+        "launch",
+        "platforms"
+      ],
+      "note": "Launch agency's own page: 24.3M views on X as of 2026-12-03, founder had about 1,200 to 2,379 followers; the agency ran the launch, so reach is a company claim and not purely organic."
+    },
+    {
+      "id": "doomers-ai-startups-2026-reach",
+      "title": "AI Startups 2026: Top Launches Ranked by Reach",
+      "publisher": "Doomers AI",
+      "url": "https://doomers.ai/guides/ai-startups-2026",
+      "kind": "reported",
+      "checked": "2026-12-05",
+      "topics": [
+        "launch",
+        "platforms"
+      ],
+      "note": "2026-10-21. Ranks 2026 X launch posts by views; discloses paid amplification on some launches it ran. Useful for finding launch tweets, not for organic benchmarks."
+    },
+    {
+      "id": "latka-unfair-launch-alloy-linkedin",
+      "title": "Unfair Launch founder interview (Nick Mihailou)",
+      "publisher": "Latka",
+      "url": "https://getlatka.com/companies/unfair-launch/interviews/unfair-launch-nick-mihailou-2026",
+      "kind": "reported",
+      "checked": "2026-12-05",
+      "topics": [
+        "launch",
+        "platforms"
+      ],
+      "note": "2026-05-12. Claims Alloy's founder LinkedIn launch post drew 10,000 signups in week one and 6,000 to 12,000 comments, driven by weeks of connection requests and about 50 early commenters. No post URL, so no entry."
     }
   ]
 }

@@ -401,6 +401,25 @@ export function frames(input, outDir, { at = [0] } = {}) {
   return outs;
 }
 
+// Tiles still images (reference photos, thumbnails, browser screenshots of a
+// video) into one sheet, in the order given, each fitted into a square tile.
+// 3x3 at 356 px with 6 px gaps is 1080x1080: about 1,555 image tokens, the
+// same budget as a video-watch sheet.
+export function tileImages(files, outFile, { cols = 3, rows = 3, tile = 356 } = {}) {
+  const list = files.slice(0, cols * rows);
+  if (!list.length) throw new Error('no images to tile');
+  const outAbs = resolve(outFile);
+  mkdirSync(dirname(outAbs), { recursive: true });
+  const tmp = mkdtempSync(join(tmpdir(), 'ums-tile-'));
+  try {
+    list.forEach((f, i) => run('ffmpeg', ['-hide_banner', '-loglevel', 'error', '-i', f, '-vf', `scale=${tile}:${tile}:force_original_aspect_ratio=decrease,pad=${tile}:${tile}:(ow-iw)/2:(oh-ih)/2:color=0x111111,format=rgb24`, '-frames:v', '1', '-y', join(tmp, `t${String(i).padStart(3, '0')}.png`)]));
+    run('ffmpeg', ['-hide_banner', '-loglevel', 'error', '-framerate', '1', '-i', join(tmp, 't%03d.png'), '-vf', `tile=${cols}x${rows}:padding=6:color=0x111111`, '-frames:v', '1', '-y', outAbs]);
+  } finally {
+    rmSync(tmp, { recursive: true, force: true });
+  }
+  return { out: outAbs, tiles: list.length };
+}
+
 export function sheet(input, outFile, { cols = 4, rows = 3, width = 270 } = {}) {
   const info = probe(input);
   const count = cols * rows;

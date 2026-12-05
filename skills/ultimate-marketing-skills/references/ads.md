@@ -20,6 +20,10 @@ uploading creative that is not attached to anything spend nothing. The guard
 lets reads and pausing through and holds every other write; queue the change,
 show it, record the approval, make the call, then `ums queue done <id>`.
 
+**So Claude:** drafts every campaign as a file first and states the exact
+amount, dates and audience in the queue item, so the person approves a
+sentence they can read, not an API call.
+
 ```bash
 node "${CLAUDE_PLUGIN_ROOT}/scripts/ums.mjs" queue add --action paid_spend --amount 150 --platform meta \
   --text "Activate campaign 'Spring demo' at USD 15/day for 10 days, US and CA, Reels and Stories"
@@ -65,6 +69,11 @@ Everything else is the public library page in the browser. Study the ads that
 have run longest (a long run usually means it pays), and save a file of any
 ad you are allowed to download to `ums video study`.
 
+**So Claude:** takes the move and the phrasing of the longest-running ads
+(how the hook and the first line of the primary text are worded), writes its
+own version in the founder's voice, and never copies an ad's words or
+footage.
+
 ## Creative that works in paid
 
 Boost what already worked organically, and pay creators rather than
@@ -96,3 +105,16 @@ Count what pays: engaged views, viewed-versus-swiped, sends per reach,
 clicks, installs, trials and wishlists (references/measure.md). Never report
 an email open rate as success, and never compare Shorts views across 31 March
 2025 without switching to engaged views.
+
+**So Claude:** reads analytics read-only by default, and quotes numbers with
+the tool and date they came from.
+
+## Getting better from every test
+
+Every paid test ends in a lesson (`ums lessons add`): which creative and
+which reference it came from, cost per result against the organic baseline,
+and the rule for the next test. The next campaign starts from `ums lessons`.
+
+**So Claude:** never raises a budget on a creative that has no measured
+lesson behind it, and proposes the next test from the last lesson rather
+than from a blog.

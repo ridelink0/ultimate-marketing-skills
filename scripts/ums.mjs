@@ -53,8 +53,13 @@ Strategy and research
                                                 publish-bluesky, publish-assisted, schedule, research,
                                                 measure, ads, sales, email, design, plan)
   packs [--only id] [--json]                    pinned third-party skills and MCP servers
-  refs [words] [--format f] [--type t] [--platform p]
-                                                real examples from the credited corpus to look at first
+  refs [words] [--format f] [--type t] [--platform p] [--pick]
+                                                real examples from the credited corpus to look at first;
+                                                --pick gives three that disagree (no shared maker or lead move);
+                                                --look fetches each one's picture into one 3x3 sheet [--out dir]
+  look <folder>                                 tile screenshots (nine frames of a video seen in the browser) into one sheet
+  lessons [add --ref r --tried t --result n --why w --rule r]
+                                                what this account has learned from references; read before planning
   credits [--check]                             write CREDITS.md from the data, or check it is current
   remote                                        work from Claude Duet or the Claude app through Remote Control
 
@@ -224,8 +229,31 @@ async function main() {
 
   if (cmd === 'refs') {
     const { refs, formatRefs } = await import('./credits.mjs');
-    const r = refs({ words: [sub, ...rest].filter(Boolean), format: args.format, type: args.type, platform: args.platform, limit: num(args.limit, 12) });
-    return print(r, formatRefs(r));
+    const r = refs({ words: [sub, ...rest].filter(Boolean), format: args.format, type: args.type, platform: args.platform, pick: Boolean(args.pick), limit: num(args.limit, args.pick ? 3 : 12) });
+    if (!args.look) return print(r, formatRefs(r));
+    const { look } = await import('./look.mjs');
+    const l = await look(r, { out: args.out });
+    const failed = l.failed.map((f) => `  ${f.id}: ${f.tried.join('; ') || 'nothing to try'}`).join('\n');
+    return print({ refs: r, ...l }, `${formatRefs(r)}\n\nsheet: ${l.sheet || 'none'}\nindex: ${l.index}${failed ? `\nno picture (open in the browser):\n${failed}` : ''}`);
+  }
+
+  if (cmd === 'look') {
+    if (!sub) fail('usage: ums look <folder of screenshots> [--out sheet.png]');
+    const { lookFolder } = await import('./look.mjs');
+    const r = lookFolder(sub, { out: args.out });
+    return print(r, `sheet: ${r.out} (${r.tiles} tiles, file-name order)${r.skipped.length ? `\nleft off: ${r.skipped.length} more; make a second folder` : ''}`);
+  }
+
+  if (cmd === 'lessons') {
+    const { workspace } = await import('./queue.mjs');
+    const l = await import('./lessons.mjs');
+    const root = workspace(args.dir).root;
+    if (sub === 'add') {
+      const r = l.addLesson(root, { ref: args.ref, tried: args.tried, result: args.result, why: args.why, rule: args.rule });
+      return print(r, `lesson recorded in ${r.file}`);
+    }
+    const r = l.readLessons(root);
+    return print(r, l.formatLessons(r));
   }
 
   if (cmd === 'credits') {

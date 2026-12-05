@@ -19,10 +19,11 @@ Steps:
    if `.ums/` does not exist. Fill `.ums/brief.md` from the repo, README, site and store
    page; ask the person only for what you cannot find.
 2. `node "${CLAUDE_PLUGIN_ROOT}/scripts/ums.mjs" advise --type <type> --stage <stage> --hours <h> --budget <usd>` and follow the ladder.
-3. Research: `node "${CLAUDE_PLUGIN_ROOT}/scripts/ums.mjs" refs --type <type>` for credited real examples, the ad libraries, and
-   `video study` on any reference file; write `.ums/research/board.md` (references/workflows.md, one-ask route).
+3. Research: `node "${CLAUDE_PLUGIN_ROOT}/scripts/ums.mjs" lessons` first, then `refs --type <type> --format <f> --pick --look`
+   (three real references that disagree, newest first, pictures on one sheet), the ad libraries, and `video study`
+   on any reference file; write each one's move and phrasing to `.ums/research/board.md` (references/workflows.md).
 4. Write a two-week calendar in `.ums/calendar.md` and every post in it, in the voice from
-   `.ums/voice.md`. Run `node "${CLAUDE_PLUGIN_ROOT}/scripts/ums.mjs" check --platform <p>` on each until it has no errors.
+   `.ums/voice.md` and the phrasing pattern of the references (references/copy.md), never their words. Run `node "${CLAUDE_PLUGIN_ROOT}/scripts/ums.mjs" check --platform <p>` on each until it has no errors.
 5. Video first (references/video.md): storyboard, build, `video study` the render and read the sheet, fix, check.
    Then photos and carousels (references/visual-research.md) and emails (references/email.md).
 6. Queue every item with `node "${CLAUDE_PLUGIN_ROOT}/scripts/ums.mjs" queue add`.

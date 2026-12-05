@@ -1,6 +1,6 @@
 {
-  "about": "Real, credited marketing examples Claude looks at before it writes; each entry stores a link and the one move worth taking, never the work itself, and is removed on request from its owner.",
-  "checked": "2026-12-04",
+  "about": "Real, credited marketing examples Claude looks at before it writes; each entry stores a link, the one move worth taking (move), how it talks (phrasing) and, where known, the picture to look at (image), never the work itself, and is removed on request from its owner.",
+  "checked": "2026-12-05",
   "entries": [
     {
       "id": "duolingo-superbowl-tiktok",
@@ -14,6 +14,7 @@
         "mobile-app"
       ],
       "move": "Rides the biggest cultural moment of the week within a day or two, with the mascot as the joke and no product pitch at all",
+      "phrasing": "Meme overlay '<celebrity> after <news moment>:' in lowercase at the top; caption a one-line lowercase joke 'not the only <mascot> with a <trend>' plus 2 hashtags, no CTA; 6 seconds",
       "evidence": "checked 2026-12-04; page live, posted 2025-02-10, 15.3M plays, 1.8M likes (TikTok page data). Caption tags #superbowl. (from title and caption; watch before relying on it)",
       "tags": [
         "mascot",
@@ -34,6 +35,7 @@
         "mobile-app"
       ],
       "move": "Puts the mascot on a green screen over a nostalgic reference the audience grew up with; the in-joke does the hook",
+      "phrasing": "Caption is a lowercase slang verdict '<mascot> <nostalgic toy> was cracked' plus 5 hashtags, no CTA; on-screen text is short all-caps lines ('I WAS 9!!') timed to the audio; 8 seconds",
       "evidence": "checked 2026-12-04; posted 2023-06-26, 1.0M plays, 109.6K likes (TikTok page data). Caption: '#greenscreen #webkinz'. Move inferred from caption. (from title and caption; watch before relying on it)",
       "tags": [
         "mascot",
@@ -54,6 +56,7 @@
         "mobile-app"
       ],
       "move": "Makes the post a challenge the viewer has to answer in the comments, so the comment section becomes the content",
+      "phrasing": "Caption asks a favor in lowercase, 'help an owl out here', with #interactive #challenge and an artist credit; on-screen lowercase instruction 'slide your thumb to the beat!' tells the viewer what to do; 16 s",
       "evidence": "checked 2026-12-04; posted 2025-10-07, 1.8M plays, 85K likes (TikTok page data). Caption tags #interactive #challenge and credits the artist. (from title and caption; watch before relying on it)",
       "tags": [
         "interactive",
@@ -75,6 +78,7 @@
         "creator"
       ],
       "move": "Posts a fan-made animation of the mascot and credits the artist in the caption; the community makes the content",
+      "phrasing": "Caption 'move over <rival character> the og <thing> is here' in lowercase plus an artist credit; on-screen text is a viewer-voice reaction, 'bro they got the <mascot>'; 5 seconds, no CTA",
       "evidence": "checked 2026-12-04; posted 2026-11-03, 9.9M plays, 2.5M likes (TikTok page data). Caption credits an artist handle. (from title and caption; watch before relying on it)",
       "tags": [
         "fan-art",
@@ -95,6 +99,7 @@
         "mobile-app"
       ],
       "move": "Frames the product demo as a usage tip ('make sure it can see every ingredient'), so the scan happens on screen while teaching",
+      "phrasing": "Caption is one how-to sentence: 'Make sure <app> can see <thing> when using <feature> to <benefit with a % number>', then 3 topic hashtags, no CTA; no on-screen text stickers; 36 seconds",
       "evidence": "checked 2026-12-04; posted 2025-03-17, 248.7K plays (TikTok page data). Company growth claims ($2M/mo to $30M/yr, ~250 paid creators) are secondary and conflicting: netinfluencer.com, blog.funnelfox.com (search summaries). (from title and caption; watch before relying on it)",
       "tags": [
         "demo",
@@ -115,6 +120,7 @@
         "mobile-app"
       ],
       "move": "A 9-second loop: point the phone at food and the numbers appear; the whole value fits before the viewer can scroll",
+      "phrasing": "Title is a 5-word brag, '<app> makes it too easy', plus a checkmark and 3 topic hashtags (#food #nutrition #calories); no question, no CTA",
       "evidence": "checked 2026-12-04; Cal AI channel, uploaded 2025-01-23, 9 s, 183,171 views (YouTube page). (from title and caption; watch before relying on it)",
       "tags": [
         "9-second",
@@ -135,6 +141,7 @@
         "game"
       ],
       "move": "A dev-humor sketch about making the game, with real game footage as the punchline; developer face plus subtitles",
+      "phrasing": "On-screen doubter asks what plan B is if <dream> fails; reply card 'Don't mess up plan A', then a '<launch> this <weekday>!' card; caption 'No one said <thing> would be easy' plus 4 hashtags",
       "evidence": "checked 2026-12-04; posted 2022-08-21, 4.4M plays, 462.7K likes (TikTok page data). Team self-reported 120M TikTok views, 640K followers, 60K+ wishlists pre-Early Access (GameDiscoverCo, Aug 2022). (from title and caption; watch before relying on it)",
       "tags": [
         "devlog",
@@ -155,6 +162,7 @@
         "game"
       ],
       "move": "Announces a new mode as a sequel to the account's most popular video, so returning viewers get the continuation",
+      "phrasing": "Caption opens 'Update to our most popular video!' then '<new mode> is live on <store>!'; two exclamations and 5 hashtags; no on-screen text stickers; 51 seconds",
       "evidence": "checked 2026-12-04; posted 2025-05-08, 1.3M plays, 75.4K likes (TikTok page data). Caption opens 'Update to our most popular video!'. (from title and caption; watch before relying on it)",
       "tags": [
         "sequel",
@@ -175,6 +183,7 @@
         "game"
       ],
       "move": "One small feature per clip, then a plain 'Wishlist it on Steam' ask; solo dev, no trailer edit",
+      "phrasing": "Caption is two exclamations, '<feature> in <game>!' then 'Wishlist it on Steam!', followed by 8 genre hashtags; no on-screen text stickers; 34 seconds",
       "evidence": "checked 2026-12-04; posted 2022-05-20, 2.7M plays, 173.1K likes (TikTok page data). Separately, howtomarketagame.com (Oct 2021) reports a TikTok day earned ~11,000 wishlists (91,738 total), attribution uncertain. (from title and caption; watch before relying on it)",
       "tags": [
         "one-feature",
@@ -195,6 +204,7 @@
         "game"
       ],
       "move": "Leads with the absurd premise (a spider train) in the first second; the caption is only the wishlist ask",
+      "phrasing": "Caption is only the ask 'Wishlist <game> on Steam!' plus 8 genre hashtags; it never describes the clip; no on-screen text stickers; 19 seconds",
       "evidence": "checked 2026-12-04; posted 2022-02-26, 1.7M plays, 181.4K likes (TikTok page data). Premise per the dev's other caption 'fight a spider train'. (from title and caption; watch before relying on it)",
       "tags": [
         "premise",
@@ -216,6 +226,7 @@
         "creator"
       ],
       "move": "Curator formula: 'This indie dev is making a [known game]-inspired [genre]', three bullet mechanics, then 'wishlist it now'",
+      "phrasing": "Caption template 'This indie dev is making a <known game>-inspired <genre> set <setting>', three dash bullets of mechanics, then 'It's called <name>.' and a wishlist-on-Steam-now close, 5 hashtags",
       "evidence": "checked 2026-12-04; posted 2026-05-19, 227.9K plays, 24.5K likes (TikTok page data). Caption shows the full formula. (from title and caption; watch before relying on it)",
       "tags": [
         "comparison",
@@ -237,6 +248,7 @@
         "creator"
       ],
       "move": "Opens with a 'What if you had to actually...' question that names the fantasy, then three mechanics as proof",
+      "phrasing": "Caption opens 'What if you had to actually <verb> <fantasy>?', four dash bullets of mechanics, then 'It's called <name>.' and a wishlist-on-Steam-now close, 5 hashtags; no on-screen stickers",
       "evidence": "checked 2026-12-04; posted 2026-11-09, 349.7K plays, 27.9K likes (TikTok page data). (from title and caption; watch before relying on it)",
       "tags": [
         "what-if",
@@ -258,6 +270,7 @@
         "creator"
       ],
       "move": "Teaches one game-design lesson in about a minute, using the dev's own game (Isadora's Edge) as every example",
+      "phrasing": "Title is a series name plus a how-to question, '<Series>: How to handle <design topic>?', then 2 niche hashtags (#indiegamedev #gamedev); no CTA",
       "evidence": "checked 2026-12-04; uploaded 2025-12-06, 64 s, 1,500,488 views (YouTube page). Wishlist outcome not found in a primary source. (from title and caption; watch before relying on it)",
       "tags": [
         "teach",
@@ -279,6 +292,7 @@
         "creator"
       ],
       "move": "Devlog zero lets the audience watch the team choose what to build, so viewers are invested before a Steam page exists",
+      "phrasing": "Title stacks stakes, question and episode number: 'Our Next Big <thing> | What to Make? (Devlog 0)'; title case, pipe separator, no CTA",
       "evidence": "checked 2026-12-04; uploaded 2022-10-28, 8 min, 144,458 views (YouTube page). The game became Thronefall (23,516 Steam recommendations). (from title and caption; watch before relying on it)",
       "tags": [
         "devlog",
@@ -300,6 +314,7 @@
         "creator"
       ],
       "move": "Closes the devlog series at 1.0 with the full making-of, turning launch week into a story for existing viewers",
+      "phrasing": "Title 'Making of <game>: Final Devlog', 5 words in title case, framing the upload as the finale of a series; no hook question, no CTA",
       "evidence": "checked 2026-12-04; uploaded 2024-10-11 (Thronefall 1.0 released 2024-10-11 per Steam), 21 min, 117,029 views. (from title and caption; watch before relying on it)",
       "tags": [
         "devlog",
@@ -321,6 +336,7 @@
         "creator"
       ],
       "move": "A long-arc retrospective that packs two years of weekly devlogs into one story for newcomers",
+      "phrasing": "Title '<game> - <time span> of Game Dev: Part 1': the duration is the hook and 'Part 1' promises more; title case, no CTA",
       "evidence": "checked 2026-12-04; uploaded 2017-12-17, 12.7 min, 317,119 views (YouTube page). Equilinox is on Steam (app 853550). (from title and caption; watch before relying on it)",
       "tags": [
         "devlog",
@@ -341,6 +357,7 @@
         "game"
       ],
       "move": "The devs explain the game themselves in under 50 seconds, three days before launch",
+      "phrasing": "Title 'Explaining <GAME>!' then 'Our new game together with <partner studio>' and 2 hashtags; game name in caps, an exclamation, the collaboration named up front",
       "evidence": "checked 2026-12-04; uploaded 2025-06-13, 48 s, 104,392 views. PEAK released 2025-06-16 with 320,604 Steam recommendations (Steam appdetails API). (from title and caption; watch before relying on it)",
       "tags": [
         "dev-face",
@@ -361,6 +378,7 @@
         "game"
       ],
       "move": "A 52-second solo-dev trailer that sells the co-op tension and the job premise (scavenge scrap for the Company), not features",
+      "phrasing": "Bare title '<Game> - Trailer', 3 words: no tagline, no hook wording, no CTA; the title is the only text read",
       "evidence": "checked 2026-12-04; uploaded 2023-08-01, 52 s, 1,280,905 views. Steam: 412,565 recommendations, released 2023-10-23. (from title and caption; watch before relying on it)",
       "tags": [
         "trailer",
@@ -381,6 +399,7 @@
         "game"
       ],
       "move": "A familiar base (poker) with one twist named in a single line: 'the poker roguelike', then numbers stacking up on screen",
+      "phrasing": "Title '<Game> - Launch Trailer | <CATEGORY LINE>': the 3-word category 'THE POKER ROGUELIKE' in all caps after a pipe; no CTA",
       "evidence": "checked 2026-12-04; uploaded 2024-02-20, 68 s, 170,806 views. Steam: 163,890 recommendations; App Store 4.96 from 109,444 ratings. (from title and caption; watch before relying on it)",
       "tags": [
         "one-liner",
@@ -401,6 +420,7 @@
         "game"
       ],
       "move": "Shows the escalation: the screen fills from a few enemies to thousands, which is the whole appeal of the game",
+      "phrasing": "Title puts the label first, 'Launch Trailer - <Game>', 4 words; no tagline or CTA; the title is the only text read",
       "evidence": "checked 2026-12-04; uploaded 2022-10-20, 63 s, 250,453 views. Steam: 254,593 recommendations. (from title and caption; watch before relying on it)",
       "tags": [
         "escalation",
@@ -421,6 +441,7 @@
         "game"
       ],
       "move": "A gameplay-montage trailer that walks through a season of the life you will live, set to the game's own music",
+      "phrasing": "Plain title '<Game> Trailer', 3 words; no tagline, no CTA; the title is the only text read",
       "evidence": "checked 2026-12-04; uploaded 2016-01-29, 189 s, 4,928,241 views. Steam: 909,445 recommendations. (from title and caption; watch before relying on it)",
       "tags": [
         "montage",
@@ -442,6 +463,7 @@
         "website"
       ],
       "move": "A 34-second manifesto cut for a 1.0 release: one line of belief, no feature list",
+      "phrasing": "Title '<Product> <version> | <3-word belief line>', here 'Everything or nothing' in sentence case; no feature words, no CTA",
       "evidence": "checked 2026-12-04; uploaded 2023-07-25, 34 s, 35,968 views. Third-party video titles claim Arc is shutting down; not verified. (from title and caption; watch before relying on it)",
       "tags": [
         "manifesto",
@@ -462,6 +484,7 @@
         "mobile-app"
       ],
       "move": "Answers the objection in the title ('why is it better?') and shows one task done side by side in 60 seconds",
+      "phrasing": "Title is the objection as a question, 'Why is <product> a better <category>?', 8 words in sentence case; no CTA",
       "evidence": "checked 2026-12-04; uploaded 2024-08-15, 60 s, 215,118 views. Side-by-side detail inferred from title, not frame-checked. (from title and caption; watch before relying on it)",
       "tags": [
         "objection",
@@ -482,6 +505,7 @@
         "saas"
       ],
       "move": "Names the user's pain as the promise ('never explain yourself again') instead of naming the AI feature",
+      "phrasing": "Title '<Product> | <4-word pain-free promise>', 'Never Explain Yourself Again' in title case; names the outcome, not the AI feature; no CTA",
       "evidence": "checked 2026-12-04; uploaded 2025-06-11, 78 s, 291,325 views. (from title and caption; watch before relying on it)",
       "tags": [
         "pain-promise",
@@ -502,6 +526,7 @@
         "saas"
       ],
       "move": "A 57-second launch film that shows the AI working inside the real product UI, not in a mock",
+      "phrasing": "Title 'Introducing the new <product feature>', 5 words in sentence case; classic launch-announcement frame, no CTA",
       "evidence": "checked 2026-12-04; uploaded 2024-09-25, 57 s, 8,191,379 views (likely includes paid promotion; not verified). (from title and caption; watch before relying on it)",
       "tags": [
         "launch",
@@ -523,6 +548,7 @@
         "devtool"
       ],
       "move": "A calm, product-only walkthrough with no talking head; the speed of the UI is the pitch",
+      "phrasing": "Title 'Intro to <product>', 3 words; plain, no adjectives, no hook or CTA",
       "evidence": "checked 2026-12-04; uploaded 2025-06-09, 241 s, 229,708 views. Style description partly inferred. (from title and caption; watch before relying on it)",
       "tags": [
         "walkthrough",
@@ -544,6 +570,7 @@
         "devtool"
       ],
       "move": "A 39-second teaser that announces a date window, not features, to start the waitlist early",
+      "phrasing": "Title is two fragments with full stops, 'New <product>. Coming <year>', 4 words; a date window instead of features, no CTA",
       "evidence": "checked 2026-12-04; uploaded 2025-12-18, 39 s, 119,312 views. (from title and caption; watch before relying on it)",
       "tags": [
         "teaser",
@@ -565,6 +592,7 @@
         "saas"
       ],
       "move": "Prompt in, working UI out, in 48 seconds; the result appears on screen before any explanation",
+      "phrasing": "Title 'Introducing <product>: <2-word new category>', title case; names the category it claims, no CTA",
       "evidence": "checked 2026-12-04; uploaded 2023-10-11, 48 s, 64,239 views. (from title and caption; watch before relying on it)",
       "tags": [
         "result-first",
@@ -585,6 +613,7 @@
         "saas"
       ],
       "move": "Launches one feature with a friendly 'say hello to' frame and a single 43-second use case",
+      "phrasing": "Title 'Say hello to <feature>', 4 words; a friendly greeting frame for one feature launch; no CTA",
       "evidence": "checked 2026-12-04; uploaded 2025-09-30, 43 s, 1,929,253 views (likely includes paid promotion; not verified). (from title and caption; watch before relying on it)",
       "tags": [
         "feature-launch",
@@ -605,6 +634,7 @@
         "saas"
       ],
       "move": "Answers the category question in the title in about 2 minutes, for people who have never heard of the product",
+      "phrasing": "Title is the category question then its answer, 'What is <product>? <category> for <audience>', 7 words; no CTA",
       "evidence": "checked 2026-12-04; uploaded 2023-06-28, 125 s, 108,492 views. (from title and caption; watch before relying on it)",
       "tags": [
         "explainer",
@@ -625,6 +655,7 @@
         "saas"
       ],
       "move": "A plain screen recording of the product working, narrated by the founder, before the product was public",
+      "phrasing": "Only text read is a third-party re-upload title, 'The Original <brand> Video Demo MVP by <founder>'; not the founder's own wording, so no hook or caption pattern from the maker",
       "evidence": "checked 2026-12-04; third-party re-upload (channel Adam Halasz, 2024-02-26), 258 s, 7,056 views. Original HN launch: 104 points (news.ycombinator.com/item?id=8863). (from title and caption; watch before relying on it)",
       "tags": [
         "founder",
@@ -645,6 +676,7 @@
         "ecommerce"
       ],
       "move": "A reply-to-comment video: a viewer's request becomes the hook, and the brand answers it on camera",
+      "phrasing": "Caption tags the commenter by @handle and answers in casual brand voice, 'we are working on it. Plz give us time', then 4 hashtags; no CTA; 50 seconds",
       "evidence": "checked 2026-12-04; posted 2025-08-14, 33.2M plays, 3.1M likes (TikTok page data). Caption replies to a user comment. (from title and caption; watch before relying on it)",
       "tags": [
         "comment-reply",
@@ -666,6 +698,7 @@
         "ecommerce"
       ],
       "move": "Owner-led day-in-the-life of a sell-out shift; the queue and empty trays are the social proof",
+      "phrasing": "Caption 'Day in the life of a <role>', then the proof 'we sold out again' and what a full <day> shift looks like, 5 hashtags; on-screen text is only clock-time stamps like 5:00am; 3 minutes",
       "evidence": "checked 2026-12-04; posted 2023-01-28, 21.5M plays, 3.3M likes (TikTok page data). Later post shows a production kitchen for worldwide shipping (1.9M plays). (from title and caption; watch before relying on it)",
       "tags": [
         "day-in-life",
@@ -686,6 +719,7 @@
         "ecommerce"
       ],
       "move": "The founder delivers the price-and-value pitch himself, deadpan, in one walking take through the warehouse",
+      "phrasing": "Title '<domain> - Our <product> Are <censored expletive> Great': the URL as the brand name plus a blunt, censored brag in title case; no CTA",
       "evidence": "checked 2026-12-04; uploaded 2012-03-06, 93 s, 29,097,018 views. Order and sales claims widely repeated but not verified here. (from title and caption; watch before relying on it)",
       "tags": [
         "founder",
@@ -706,6 +740,7 @@
         "ecommerce"
       ],
       "move": "A physical proof test (raw eggs under a pane of glass) turns an invisible benefit into something you can see",
+      "phrasing": "Title is a how-to with an insult, 'How to Use a <prop> to Determine if Your <category> is Awful - <brand>', plus a campaign hashtag; teaches the test, implies rivals fail",
       "evidence": "checked 2026-12-04; uploaded 2016-04-26, 239 s, 206,191,479 views (paid views likely; not verified). (from title and caption; watch before relying on it)",
       "tags": [
         "proof-demo",
@@ -726,6 +761,7 @@
         "ecommerce"
       ],
       "move": "Takes an embarrassing product and explains how it works through an absurd fairy-tale character, so people can share it",
+      "phrasing": "Title is an absurd first-person testimonial, 'This <character> Changed the Way I <taboo verb>', plus the brand hashtag; title case, no CTA",
       "evidence": "checked 2026-12-04; uploaded 2015-10-06, 173 s, 42,855,940 views. Sales-lift claims not verified here. (from title and caption; watch before relying on it)",
       "tags": [
         "absurd",
@@ -746,6 +782,7 @@
         "ecommerce"
       ],
       "move": "A repeatable series question ('Will it blend?') applied to the hottest product of the week; the demo is the stunt",
+      "phrasing": "Series question plus the object, 'Will It Blend? - <hot product>', 4 words; the question is the brand, the object is the news hook; no CTA",
       "evidence": "checked 2026-12-04; uploaded 2007-07-10, 97 s, 13,155,632 views. (from title and caption; watch before relying on it)",
       "tags": [
         "series",
@@ -766,6 +803,7 @@
         "saas"
       ],
       "move": "A customer-team mockumentary: real-feeling coworkers describe before and after in their own words",
+      "phrasing": "Title is a quoted, casual customer voice trailing off, '\"So Yeah, We Tried <product>...\"'; sounds like a team member talking, no CTA",
       "evidence": "checked 2026-12-04; uploaded 2014-08-12, 140 s, 1,479,445 views. (from title and caption; watch before relying on it)",
       "tags": [
         "testimonial",
@@ -786,6 +824,7 @@
         "ecommerce"
       ],
       "move": "Gives a commodity (canned water) an extreme, consistent brand voice so the ad is about attitude, not the product",
+      "phrasing": "Title '<brand> - Hey Kids, <violent verb> Your Thirst': a parody PSA addressed to kids with a brand-voice threat; title case, no CTA",
       "evidence": "checked 2026-12-04; uploaded 2019-05-07, 52 s, 1,250,245 views. Business outcomes not verified here. (from title and caption; watch before relying on it)",
       "tags": [
         "brand-voice",
@@ -806,6 +845,8 @@
         "game"
       ],
       "move": "Posts a weekend experiment clip with the honest 'early WIP' label and tech hashtags, before the game has a name",
+      "phrasing": "Opens 'Early WIP of my weekend project - a simple <thing>', a casual self-deprecating aside in brackets, tech hashtags inline (#procedural #shaders #rustlang), clip attached, no CTA",
+      "image": "https://pbs.twimg.com/ext_tw_video_thumb/1454791835646402560/pu/img/ZaG-19KlyZ49xc0t?format=webp&name=large",
       "evidence": "checked 2026-12-04; X oEmbed returned the post (2021-10-31): 'Early WIP of my weekend project - a simple #procedural wall-thingy'. Documented as the start of Tiny Glade by howtomarketagame.com.",
       "tags": [
         "wip",
@@ -826,6 +867,8 @@
         "game"
       ],
       "move": "A second WIP clip that shows visible progress since the last one, using #screenshotsaturday to ride a weekly ritual",
+      "phrasing": "Progress line 'My <project> now has <new feature>', a candid 'trickier than I had anticipated' note, a gamer joke, then hashtags ending #screenshotsaturday; clip attached, no CTA",
+      "image": "https://pbs.twimg.com/ext_tw_video_thumb/1469644884630020104/pu/img/hLaWVxvEfxpFFpFx?format=webp&name=large",
       "evidence": "checked 2026-12-04; X oEmbed returned the post (2021-12-11) with #screenshotsaturday.",
       "tags": [
         "wip",
@@ -846,6 +889,7 @@
         "game"
       ],
       "move": "Shares exact numbers and the fear behind them ('a game no one would know about'), then explains what worked",
+      "phrasing": "Thread opener: the fear first ('When starting as <role>, the scariest thought was...'), then today's rank with the exact count and timeframe, closing 'So, uh, HOW, right?' and a thread pointer",
       "evidence": "checked 2026-12-04; X oEmbed: '#87 top wishlisted game on Steam, having gathered 257,387 wl 3 months since the reveal' (self-reported, 2023-03-11).",
       "tags": [
         "numbers",
@@ -867,6 +911,8 @@
         "creator"
       ],
       "move": "A revenue milestone post with the exact MRR, a scarcity line ('only 3 ads left') and a usage stat, all in one tweet",
+      "phrasing": "Opens with the milestone '$0 to $<X> ARR in just <N> days!', then labelled revenue and stats update lines with exact figures and a scarcity CTA 'Only <N> <slots> left now'",
+      "image": "https://pbs.twimg.com/ext_tw_video_thumb/1899589883892543488/pu/img/YNi1pmAvO9GK6owK?format=webp&name=large",
       "evidence": "checked 2026-12-04; X oEmbed (2025-03-11): '$0 to $1 million ARR in just 17 days', '$87,000 MRR', '320,000 people have now flown' (self-reported).",
       "tags": [
         "build-in-public",
@@ -888,6 +934,8 @@
         "creator"
       ],
       "move": "A portfolio revenue breakdown, one line per product with its monthly figure, so every product gets a link",
+      "phrasing": "Opens 'I hit a new $<X>/mo revenue record', a quick joke on the number, 'At ~<N>% profit now:', then one line per product: icon, link, monthly figure ($161K/m); screenshot attached, no CTA",
+      "image": "https://pbs.twimg.com/media/GYDZL4Mb0AM18Cd?format=webp&name=large",
       "evidence": "checked 2026-12-04; X oEmbed (2024-09-22): 'I hit a new $420,000/mo revenue record... At ~80% profit' with per-product lines (self-reported).",
       "tags": [
         "revenue",
@@ -908,6 +956,8 @@
         "creator"
       ],
       "move": "Opens with origin plus proof ('60 writers... over 10,000 people... 7 figures'), then promises a numbered list",
+      "phrasing": "Three-sentence opener: origin with a small number, proof 'Since then, we have helped over <N>...', then 'Here are <N> dead-simple <things> that helped us <result>'; image attached",
+      "image": "https://pbs.twimg.com/media/GKuTkpMXMAAWvBX?format=webp&name=large",
       "evidence": "checked 2026-12-04; X oEmbed (2024-04-09) text as quoted (self-reported).",
       "tags": [
         "thread",
@@ -928,6 +978,8 @@
         "creator"
       ],
       "move": "Borrows authority: breaks down a famous primary source (Ogilvy's 10-bullet memo) one bullet per tweet",
+      "phrasing": "Authority opener '<superlative> <role> of all time: <name>', a dated source story and its bullet count, then 'Here's a breakdown of each one:' to start the thread; image attached",
+      "image": "https://pbs.twimg.com/media/E21exV3WUAoOHgU?format=webp&name=large",
       "evidence": "checked 2026-12-04; X oEmbed (2021-06-02): 'in just 10 bullets he put together a masterclass in effective writing. Here's a breakdown'.",
       "tags": [
         "breakdown",
@@ -949,6 +1001,8 @@
         "saas"
       ],
       "move": "Launch-week thread that shares the behind-the-scenes tool stack, so the launch is useful to non-buyers",
+      "phrasing": "Opens with a reader question 'Looking to build <thing>?', launch numbers (days, writers, team of 4), then 'Here's the stack powering the <areas>:' into the thread; image attached, no buy link",
+      "image": "https://pbs.twimg.com/media/FAkmzYIWQAM8LGT?format=webp&name=large",
       "evidence": "checked 2026-12-04; X oEmbed (2021-10-01): 'Ship 30 for 30 will help over 600 writers... Here's the stack'.",
       "tags": [
         "behind-scenes",
@@ -969,6 +1023,8 @@
         "saas"
       ],
       "move": "Launches by naming a shared annoyance ('Bye bye fake MRR screenshots'), then gives a 3-step how-it-works",
+      "phrasing": "Opens by waving off the shared annoyance, 'Bye Bye <enemy>', then 'I built <link>, the <category>', a numbered 1-2-3 how-it-works ending in a bonus, then an anti-gaming line; image attached",
+      "image": "https://pbs.twimg.com/media/G4iG3PZWIAAhcvb?format=webp&name=large",
       "evidence": "checked 2026-12-04; X oEmbed (2025-10-30) text: '1. Upload a read-only Stripe API key 2. Get a free page... 3. ...dofollow backlink'.",
       "tags": [
         "enemy",
@@ -990,6 +1046,8 @@
         "saas"
       ],
       "move": "A founder vision essay that argues for a new way of doing things and names the company only late",
+      "phrasing": "First-person CEO essay opening 'We don't talk a lot in public about <topic>'; one- or two-word section heads (Old, Mature, Not scaling), short candid paragraphs with self-deprecating jokes",
+      "image": "https://tailscale.com/api/og-image?id=0b540d93-452d-44c9-afea-1a174ffbfc56",
       "evidence": "checked 2026-12-04; page live. HN discussion: 517 points, 305 comments (news.ycombinator.com/item?id=41080991, 2024-07-26).",
       "tags": [
         "essay",
@@ -1010,6 +1068,8 @@
         "mobile-app"
       ],
       "move": "A one-job reminder with a progress bar to the next level, so the reader sees how close they are",
+      "phrasing": "Headline 'Daily <language> Reminder'; mascot-voice nudge 'keep the owl happy!'; progress line '<N> points away from level <N>'; one button 'Begin challenge'",
+      "image": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/daily-reminder-email-design-from-duolingo.png",
       "evidence": "checked 2026-12-04; RGE page live (dated 2014-05-08). Progress-bar detail from RGE commentary (search summary). (from title and caption; watch before relying on it)",
       "tags": [
         "reminder",
@@ -1030,6 +1090,8 @@
         "mobile-app"
       ],
       "move": "The welcome email gives one top tip instead of a feature tour",
+      "phrasing": "Subject 'Welcome to <app>! Our top tip to get you started'; the mascot greets in first person, one top-tip block (reach a <N>-day streak), a stat-backed plan, all-caps 'LEARN NOW' buttons",
+      "image": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/welcome-to-duolingo-our-top-tip-to-get-you-started.png",
       "evidence": "checked 2026-12-04; RGE page live (dated 2022-05-29); subject 'Welcome to Duolingo! Our top tip to get you started'. (from title and caption; watch before relying on it)",
       "tags": [
         "welcome",
@@ -1050,6 +1112,8 @@
         "mobile-app"
       ],
       "move": "A launch subject line that puns on the new feature and doubles as the CTA ('Your move.')",
+      "phrasing": "Subject '<Feature> is here. Your move.' with a sparkle icon first; headline '<Feature> is now on <app>!', three short step heads (basics, puzzles, real matches), 'START PLAYING' button twice",
+      "image": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/chess-is-here-your-move.png",
       "evidence": "checked 2026-12-04; RGE page live (dated 2025-07-16); sent with Amazon SES per RGE. (from title and caption; watch before relying on it)",
       "tags": [
         "subject-line",
@@ -1071,6 +1135,8 @@
         "devtool"
       ],
       "move": "A minimal welcome that points new users to the weekly changelog, so a habit of product updates starts on day one",
+      "phrasing": "Subject 'Welcome to <product>'; opens with a belief, 'At <product> we believe software can feel magical', three arrow links (Method, Guide, Changelog) with one line each, signed 'The <product> team'",
+      "image": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/welcome-to-linear.png",
       "evidence": "checked 2026-12-04; RGE page live (dated 2023-01-10), sent with Mailgun. Changelog pointer from a search summary of the email. (from title and caption; watch before relying on it)",
       "tags": [
         "welcome",
@@ -1091,6 +1157,8 @@
         "devtool"
       ],
       "move": "The onboarding email asks for the single activation step ('connect your repos') as the subject itself",
+      "phrasing": "Subject and headline are the action, 'Connect your <thing> to <product>'; preheader restates it as a benefit; one benefit sentence, an 'It also allows you to' list of 3, a control reassurance, one arrow button",
+      "image": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/cursor-connect-repos-onboarding.png",
       "evidence": "checked 2026-12-04; RGE page live (dated 2026-10-27), sent with Customer.io. (from title and caption; watch before relying on it)",
       "tags": [
         "activation",
@@ -1111,6 +1179,8 @@
         "devtool"
       ],
       "move": "The activation subject promises the first win and how long it takes ('in minutes')",
+      "phrasing": "Subject 'Ship your first <product> <win> in minutes'; opens '<plan> account is live.', one sentence on what you get, button 'Deploy your first project', then a coding-agent block with a copyable command",
+      "image": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/vercel-hobby-account-activation.png",
       "evidence": "checked 2026-12-04; RGE page live (dated 2026-11-05), sent with Customer.io. (from title and caption; watch before relying on it)",
       "tags": [
         "activation",
@@ -1132,6 +1202,8 @@
         "mobile-app"
       ],
       "move": "A first-name subject plus a tiny time cost ('in 30 seconds') to get the first task created",
+      "phrasing": "Subject '<First name>, take control of your day in <N> seconds'; body asks for the one nagging task, cites 15 years of users, closes with a question and an 'Add your first task' button",
+      "image": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/todoist-first-task-onboarding.png",
       "evidence": "checked 2026-12-04; RGE page live (dated 2026-11-09), sent with Iterable. (from title and caption; watch before relying on it)",
       "tags": [
         "personalized",
@@ -1153,6 +1225,8 @@
         "devtool"
       ],
       "move": "Newsjacks a partner's release; the subject states the news and the user benefit (lower pricing) together",
+      "phrasing": "Subject '<Model> is now open source, with lower pricing on <product>'; body: one news sentence, 'View model' button, an attributed benchmark claim, a price list, then 'To <goal>, run:' commands",
+      "image": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/ollama-mistral-large-open-source.png",
       "evidence": "checked 2026-12-04; RGE page live (dated 2026-10-30). (from title and caption; watch before relying on it)",
       "tags": [
         "newsjack",
@@ -1174,6 +1248,8 @@
         "website"
       ],
       "move": "A predictable, named monthly digest instead of one-off feature blasts, so the cadence becomes the brand",
+      "phrasing": "Subject is the series name '<Brand> Monthly'; preheader lists features ending 'and more'; intro 'This <month>, we introduced...', then per feature a heading, two sentences and an 'Explore <feature>.' link",
+      "image": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/framer-monthly-product-update.png",
       "evidence": "checked 2026-12-04; RGE page live (dated 2026-10-20). Body not machine-readable (image). (from title and caption; watch before relying on it)",
       "tags": [
         "digest",
@@ -1194,6 +1270,8 @@
         "mobile-app"
       ],
       "move": "Ties a feature to the season the reader is in right now (fall foliage)",
+      "phrasing": "Subject 'New! Find trails for <seasonal activity>' after two seasonal icons; preheader states a 7-day free trial; giant hero 'Find the best trails for <moment>', one-line pitch, 'Try it free' button twice",
+      "image": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/alltrails-fall-foliage-leaf-peeping.png",
       "evidence": "checked 2026-12-04; RGE page live (dated 2026-10-12). (from title and caption; watch before relying on it)",
       "tags": [
         "seasonal",
@@ -1215,6 +1293,8 @@
         "creator"
       ],
       "move": "A guest insider tells the full story with real numbers and the failures first, which made it one of the most-shared growth posts",
+      "phrasing": "Headline 'How <company> reignited <metric>'; subtitle 'The story behind <company>'s <N>% <result>' plus a tactic list; host intro 'Hey, Lenny here!', then why the guest's story captivated him",
+      "image": "https://substackcdn.com/image/fetch/$s_!-qzP!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Facd78b4f-7ef1-4ab9-84a3-903e83308449_1456x970.png",
       "evidence": "checked 2026-12-04; page live, dated 2023-02-28, shows 1,027 likes; text cites '350% growth acceleration' and '4.5x growth' (company insider, self-reported).",
       "tags": [
         "case-study",
@@ -1235,6 +1315,8 @@
         "game"
       ],
       "move": "The headline is the result with both numbers; the body shows the developer's own chart of views against wishlists",
+      "phrasing": "Headline 'This <thing> used <channel> to get <N> views, <N> <outcome>!'; teaser subtitle ending 'folks...'; bracketed newsletter boilerplate, 'Welcome back, folks' intro, then '<Channel>: lessons from <game>'",
+      "image": "https://substackcdn.com/image/fetch/$s_!rF6k!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fce813daf-9de1-4d77-b7ca-136d4f2c4ca5_800x450.jpeg",
       "evidence": "checked 2026-12-04; page live (also republished at gamedeveloper.com). Figures self-reported by Round Toast Studios.",
       "tags": [
         "numbers-headline",
@@ -1255,6 +1337,8 @@
         "creator"
       ],
       "move": "A fixed format in the name (3 ideas, 2 quotes, 1 question) that readers can skim in a minute, every week",
+      "phrasing": "Subject template '3-2-1: On <idea>, <idea>, and <idea>'; body in three all-caps sections named by count ('3 IDEAS FROM ME' etc.), Roman-numeral items, each idea a few short lines in quotes",
+      "image": "https://jamesclear.com/wp-content/uploads/2020/11/jc-twitter.png",
       "evidence": "checked 2026-12-04; archive page live with dated issues back to 2021. List size not verified here.",
       "tags": [
         "format",
@@ -1275,6 +1359,7 @@
         "creator"
       ],
       "move": "Five short recommendations every Friday; the constraint is the promise",
+      "phrasing": "Opens 'Greetings, friends.'; each bullet starts with a first-person category label ('<Thing> I'm loving', 'A quote that's on my mind') then a short note; signup CTA is a question offering a five-bullet Friday email",
       "evidence": "checked 2026-12-04; signup and archive page live.",
       "tags": [
         "format",
@@ -1295,6 +1380,8 @@
         "creator"
       ],
       "move": "A short weekly list of things the author found, so readers get the author's taste, not his pitch",
+      "phrasing": "Subject is a short evocative phrase ('I could do that...'), subtitle '<N> things worth sharing this week'; issues open 'Hey y'all,' then the numbered list; no hard sell",
+      "image": "https://austinkleon.com/wp-content/uploads/2019/05/d0e7e7ba-a07e-4609-add0-685e60e34d0e-1.jpg",
       "evidence": "checked 2026-12-04; newsletter page live.",
       "tags": [
         "curation",
@@ -1316,6 +1403,8 @@
         "website"
       ],
       "move": "Business news rewritten in a casual voice with puns in the section heads, built for a 5-minute morning read",
+      "phrasing": "Subject is a short teaser phrase after a coffee icon; jokey preheader; 'In today's newsletter, we'll get into:' plus 3 bullets; all-caps kicker over each story, punny section heads ('Tour de headlines')",
+      "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=auto,width=1200,height=630,quality=70,trim=213;0;212;0/https://storage.morningbrew.com/image/2025-12-03/image-198b64f5a165f14cb7be3074f2b0951a6fe5dba4-3000x2000-png/mbd_nothiring_ni_01.png",
       "evidence": "checked 2026-12-04; 'Latest Issue | Morning Brew' returned 200 via curl (rolling URL, changes daily). Performance not verified.",
       "tags": [
         "voice",
@@ -1336,6 +1425,7 @@
         "saas"
       ],
       "move": "Title names the old thing it replaces ('Throw away your USB drive'); the founder answers critics in the thread",
+      "phrasing": "Title 'My YC app: <product> - Throw away your <old thing>': first-person label plus an imperative naming what it replaces; link post to a screencast, no body text",
       "evidence": "checked 2026-12-04; HN item live; 104 points, 71 comments, 2007-04-04 (HN API).",
       "tags": [
         "replace-x",
@@ -1357,6 +1447,8 @@
         "open-source"
       ],
       "move": "Positions as 'open source [famous product] alternative', a one-line category everyone on HN understands",
+      "phrasing": "Title '<product> (YC <batch>) - An open source <incumbent> alternative'; one-line category, link post to the homepage, no body text",
+      "image": "https://supabase.com/images/og/supabase-og.png",
       "evidence": "checked 2026-12-04; 1,120 points, 366 comments, 2020-05-27 (HN API).",
       "tags": [
         "alternative-to",
@@ -1378,6 +1470,8 @@
         "saas"
       ],
       "move": "A Show HN title built on the incumbent's name plus the value the audience cares about (self-hosted)",
+      "phrasing": "Title 'Show HN: <product> - Self-Hosted <incumbent> alternative' in title case; link post to a dedicated self-hosting landing page, no body text",
+      "image": "https://plausible.io/assets/images/plausible_promo.jpg",
       "evidence": "checked 2026-12-04; 351 points, 139 comments, 2020-10-06 (HN API).",
       "tags": [
         "show-hn",
@@ -1399,6 +1493,8 @@
         "devtool"
       ],
       "move": "A five-word promise naming the outcome and the machine you already own",
+      "phrasing": "Title 'Show HN: <product> - Run <thing> on your <device>'; body opens 'Hi HN', gives founder credibility (prior Docker work) and the analogy, then 'It's an early project' and what is missing",
+      "image": "https://opengraph.githubassets.com/c73286c527d74ef463585056e2040338335edda9f905fc3926600dd80e632566/ollama/ollama",
       "evidence": "checked 2026-12-04; 284 points, 94 comments, 2023-07-20 (HN API).",
       "tags": [
         "show-hn",
@@ -1419,6 +1515,8 @@
         "devtool"
       ],
       "move": "The founder posts it himself and stays in the comments, which turns the launch into a conversation",
+      "phrasing": "Title 'Show HN: <product> - A <category> Site'; body opens 'Hey HN!', defines the core unit in quotes, gives team size, asks for feedback, then poses 'Why do we need yet another <category>?'",
+      "image": "https://static2.esm.town/assets/og-val-screen-Cr2KAVyQ.png",
       "evidence": "checked 2026-12-04; 332 points, 71 comments, 2023-01-11 (HN API). Founder posted as stevekrouse.",
       "tags": [
         "show-hn",
@@ -1440,6 +1538,7 @@
         "saas"
       ],
       "move": "A Launch HN text post: the founders tell why they built it and ask for feedback, with no link-out",
+      "phrasing": "Title 'Launch HN: <product> (YC <batch>) - open-source <category>'; text post opens '<names> here - we are building a <alt to incumbents>', origin with a failed first idea, ends asking for feature requests",
       "evidence": "checked 2026-12-04; 282 points, 83 comments, 2020-02-20 (HN API).",
       "tags": [
         "launch-hn",
@@ -1461,6 +1560,8 @@
         "devtool"
       ],
       "move": "Leads with benchmark speed on a landing page built for the launch (bun.sh/?launch)",
+      "phrasing": "Title '<product>: Fast <role>, <role>, and <role> written in <language>': speed adjective first, three roles listed, the implementation language as the hook; link post, no body",
+      "image": "https://bun.com/share_v4.png",
       "evidence": "checked 2026-12-04; 1,431 points, 314 comments, 2022-07-05 (HN API); submitted URL https://bun.sh/?launch.",
       "tags": [
         "benchmarks",
@@ -1482,6 +1583,8 @@
         "open-source"
       ],
       "move": "Bundles releases into one dated week (one per day for 5 days) with a 'claim your card' ticket that people share",
+      "phrasing": "Event-page copy in short fragments: 'Launch Week <N>', '<N> days of <brand>', 'Starts <date>', then the single CTA 'Claim your card'; meta description promises a new feature every day",
+      "image": "https://vibippqolhqfgygdlgsv.supabase.co/storage/v1/object/public/card-art/og-image.png",
       "evidence": "checked 2026-12-04; page live: 'Launch Week 16 | 5 days of Supabase | Starts 7th December, 2026 | Claim your card'.",
       "tags": [
         "launch-week",
@@ -1503,6 +1606,7 @@
         "devtool"
       ],
       "move": "Relaunches a known product on Product Hunt as 'The New X', with a positioning tagline instead of a feature list",
+      "phrasing": "Launch name 'The New <product>' with the tagline 'The purpose-built system for <job>'; description opens '<product> is a new species of <category>' and names well-known customers",
       "evidence": "checked 2026-12-04 via WebFetch (curl got 403); launch 2024-04-02, tagline 'The purpose-built system for product development'. Vote count ambiguous on page. Linear also won Launch of the Day 2020-06-30 per its PH awards page (search summary).",
       "tags": [
         "relaunch",
@@ -1564,6 +1668,8 @@
         "game"
       ],
       "move": "The short description is the fantasy in one sentence ('doodle whimsical castles'), and the capsule shows the toy, not a logo wall",
+      "phrasing": "Short description '<Game> is a small <genre> where you <verb> <three cozy nouns>', a mechanic line, then an anti-feature close 'No <A>, <B> or <C>: just kick back and <fantasy>'",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2198150/954e84df0c16f80c234c26b063f6ee159bfdcc70/capsule_616x353.jpg?t=1794648953",
       "evidence": "checked 2026-12-04; page live; released 2024-09-23; 23,325 recommendations; 2 trailers, 9 screenshots (Steam appdetails). 10K wishlists in first 24h (howtomarketagame.com).",
       "tags": [
         "steam",
@@ -1584,6 +1690,8 @@
         "game"
       ],
       "move": "The first words of the description are a 3-word category the buyer already understands: 'The poker roguelike.'",
+      "phrasing": "Short description opens with a 3-word fragment, 'The poker roguelike.', then '<Game> is a hypnotically satisfying <genre> where you <verb>, <verb>, and <verb>' with stacked adjectives",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2379780/3969126b54880055996297d922a5ccc9c976a671/capsule_616x353.jpg?t=1790693638",
       "evidence": "checked 2026-12-04; page live; released 2024-02-20; 163,890 recommendations (Steam appdetails).",
       "tags": [
         "steam",
@@ -1604,6 +1712,8 @@
         "game"
       ],
       "move": "An imperative first line that is the core loop ('Mow down thousands of night creatures and survive until dawn!')",
+      "phrasing": "Short description opens with an imperative, '<Verb> down thousands of <enemies> and survive until dawn!', one genre sentence, and closes on a 4-word twist, 'Be the bullet hell!'",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1794680/2a912933d59d324eab01a98309d0f66e4ae36042/capsule_616x353.jpg?t=1794307910",
       "evidence": "checked 2026-12-04; page live; released 2022-10-20; 254,593 recommendations.",
       "tags": [
         "steam",
@@ -1624,6 +1734,8 @@
         "game"
       ],
       "move": "A one-sentence description that states genre, verb and dark joke: 'scavenging... to sell scrap to the Company'",
+      "phrasing": "Short description is one 14-word sentence, 'A <genre> about <verb>ing at <place> to <grim job>'; no quality adjectives, the deadpan job framing carries the joke",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1966720/capsule_616x353.jpg?t=1775380053",
       "evidence": "checked 2026-12-04; page live; released 2023-10-23; 412,565 recommendations; 1 trailer.",
       "tags": [
         "steam",
@@ -1644,6 +1756,8 @@
         "game"
       ],
       "move": "Leads with the word 'minimalist' to set scope and price expectations at once",
+      "phrasing": "Short description is one 10-word sentence, 'A minimalist game about <verb>ing and <verb>ing your little <thing>'; scope word first, the diminutive sets the tone; no CTA",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2239150/4f801a84942031d0711710002a6c0811e0e0efe8/capsule_616x353.jpg?t=1794930251",
       "evidence": "checked 2026-12-04; page live; released 2024-10-11; 23,516 recommendations; short description 'A minimalist game about building and defending your little kingdom.'",
       "tags": [
         "steam",
@@ -1664,6 +1778,8 @@
         "game"
       ],
       "move": "A cozy genre plus a twist in one line: 'a fishing adventure with a sinister undercurrent'",
+      "phrasing": "Short description '<GAME> is a <mode> <cozy genre> with a sinister undercurrent', then three imperatives (sell, upgrade, dredge) and an ominous 'best left forgotten' closer",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1562430/fa9f07e78fb13a2f467f22716e2ea7235d8b371e/capsule_616x353.jpg?t=1793158823",
       "evidence": "checked 2026-12-04; page live; released 2023-03-30; 48,939 recommendations; 5 trailers, 13 screenshots.",
       "tags": [
         "steam",
@@ -1684,6 +1800,8 @@
         "game"
       ],
       "move": "Sells the failure ('the slightest mistake can spell your doom'), which is what co-op friends clip and share",
+      "phrasing": "Short description '<GAME> is a co-op <genre> where the slightest mistake can spell your doom', a premise sentence, then a dare question that ends on the title in caps",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3527290/c6791f0f1b7b29f6304e283ac7a2cabc27c7eb0d/capsule_616x353.jpg?t=1792684718",
       "evidence": "checked 2026-12-04; page live; released 2025-06-16; 320,604 recommendations.",
       "tags": [
         "steam",
@@ -1704,6 +1822,8 @@
         "game"
       ],
       "move": "A coming-soon page opened years early so every devlog and Short has a wishlist target",
+      "phrasing": "Short description opens with a question, 'Can you keep going when all hope is lost?', then a genre-and-setting sentence and three verbs (explore, battle, uncover) ending in '!'",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3125320/03aabd46c9fd47a489a5b2c4cbfc94256774419a/capsule_616x353.jpg?t=1765589514",
       "evidence": "checked 2026-12-04; page live, status 'Coming soon', 5 screenshots. Developer's YouTube Shorts reach 1.5M views; wishlist total not verified.",
       "tags": [
         "steam",
@@ -1724,6 +1844,8 @@
         "game"
       ],
       "move": "An honest, playful one-liner about what you actually do ('a multiplayer chatroom-focused fishing game')",
+      "phrasing": "Short description is the name in caps then a plain genre line, '<NAME> a multiplayer chatroom-focused <genre>!', followed by a 3-word invite 'Relax and fish' with a joke in brackets",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3146520/capsule_616x353.jpg?t=1728673229",
       "evidence": "checked 2026-12-04; page live; released 2024-10-11; 57,463 recommendations.",
       "tags": [
         "steam",
@@ -1744,6 +1866,8 @@
         "mobile-app"
       ],
       "move": "Keeps the store page current with live-event promos, so the listing changes with the season",
+      "phrasing": "Name '<Brand>: Learn <category>', subtitle lists four subjects; description opens 'Learn <X> & more with the world's most downloaded <category> app!', then an 'And now' new-course line and bullets",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6e/ef/30/6eef3023-de04-3b29-21f8-a993245b9abd/iPhone6.5_-_Default_-_first_screen_adapt_Var_2_01.jpg/600x1300bb-60.jpg",
       "evidence": "checked 2026-12-04; page live (US); 4.72 stars from 5,659,818 ratings (iTunes API). Live-event promo text seen on page; attribution uncertain.",
       "tags": [
         "app-store",
@@ -1764,6 +1888,8 @@
         "mobile-app"
       ],
       "move": "The app name says the category ('Calorie Tracker') so search and creator videos land on a page that matches",
+      "phrasing": "Name '<Brand> - <category>', subtitle adds two keywords; description opens 'HOW TO USE <APP>:' with three numbered steps (questions, photo, breakdown), then 'We aren't another complicated <category> app.'",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/12/f9/10/12f91008-6760-b4a7-788a-c15aa265442e/1.png/600x1300bb-60.jpg",
       "evidence": "checked 2026-12-04; page live (US); 4.8 stars from 378,266 ratings; released 2024-04-08 (iTunes API).",
       "tags": [
         "app-store",
@@ -1784,6 +1910,8 @@
         "mobile-app"
       ],
       "move": "The name carries the job ('Live Flight Tracker'), and the page leads with polish that earned Apple recognition",
+      "phrasing": "Subtitle 'World's Fastest Delay Alerts'; description opens with a press quote and award line, then 'The flight tracker your pilot uses.', a run of 'No <friction>.' lines, all-caps sections with numeric bullets",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/97/ed/78/97ed7848-d554-c5fb-67c0-9fe7a73e6aba/Title_6.png/600x1300bb-60.jpg",
       "evidence": "checked 2026-12-04; page live (US); 4.85 stars from 166,331 ratings (iTunes API); page text mentions 'Apple Design Award'.",
       "tags": [
         "app-store",
@@ -1804,6 +1932,8 @@
         "mobile-app"
       ],
       "move": "Names the emotional hook in the title ('Self-Care Pet'): a character to care for, not a habit tracker",
+      "phrasing": "Subtitle holds search keywords (journal, habit tracker); description opens 'Meet your new <character role>!', then the loop 'Take care of your <pet> by taking care of yourself!', all-caps heads, quoted reviews",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6f/a9/fe/6fa9feb6-41c9-7c26-0f5c-296558c9f0f1/iPhone_social_large_01.jpg/600x1300bb-60.jpg",
       "evidence": "checked 2026-12-04; page live (US); 4.95 stars from 782,487 ratings (iTunes API).",
       "tags": [
         "app-store",
@@ -1824,6 +1954,8 @@
         "mobile-app"
       ],
       "move": "The name is the mechanic ('Widget'): photos from friends land on your home screen, explained in two words",
+      "phrasing": "Subtitle 'Best friends first'; description opens with a one-sentence mechanic (friends' photos land on your Home Screen), then 'HOW IT WORKS' 1-2-3 and sections set against follower counts",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/16/c1/24/16c12417-8a70-2744-1760-523f5c9e85f8/en_1-1.jpg/600x1334bb-60.jpg",
       "evidence": "checked 2026-12-04; page live (US); 4.76 stars from 599,339 ratings; released 2021-12-30 (iTunes API).",
       "tags": [
         "app-store",
@@ -1831,6 +1963,2118 @@
         "social"
       ],
       "checked": "2026-12-04"
+    },
+    {
+      "id": "cluely-pov-ling-long-office-skit",
+      "name": "Cluely office skit \"POV: trying to socialize with Ling Long\"",
+      "maker": "Cluely (Roy Lee)",
+      "url": "https://www.tiktok.com/@cluely/video/7691753289259437325",
+      "platform": "TikTok",
+      "format": "video",
+      "year": 2026,
+      "posted": "2026-10-01",
+      "types": [
+        "ai-app",
+        "saas"
+      ],
+      "move": "Runs the brand account as a numbered office sitcom (Ep 33 to Ep 41) with the startup team as recurring characters; the product barely appears and the episode number pulls viewers to the next one",
+      "phrasing": "Hook 'POV: <awkward office situation with named coworker>' or 'Ep <n>: <scandal> at <company>', no on-screen pitch, one-line caption plus #officehumor #comedyskits #coworkersbelike",
+      "evidence": "checked 2026-12-05; TikTok oEmbed returned 200 (the 2026 oEmbed carries no title field) and the public post page gave caption, date and counts; 1.4M plays, 152.7K likes, 541 comments, 12.6K shares, 62 s. Same series: Ep 34 \"salaries get leaked at Cluely\" 702K plays (7687018462786391310), Ep 39 329.8K plays. (from title and caption; watch before relying on it)",
+      "tags": [
+        "skit",
+        "pov",
+        "series",
+        "founder-face"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "mytechceo-spy-training-skit",
+      "name": "MyTechCEO \"Mandatory spy training for vulnerable engineers\"",
+      "maker": "MyTechCEO (tech-founder persona creator)",
+      "url": "https://www.tiktok.com/@mytechceo/video/7708454422476623135",
+      "platform": "TikTok",
+      "format": "video",
+      "year": 2026,
+      "posted": "2026-11-15",
+      "types": [
+        "creator",
+        "saas"
+      ],
+      "move": "Turns the week's tech news (spy stories in AI labs) into a 40-second startup office skit with a recurring CEO character, posted within days of the headline, with a creator collab tagged",
+      "phrasing": "Caption is the punchline only, 'Mandatory <absurd policy> for <type of employee>', under 8 words, one emoji, collaborator tag; no hashtags, no CTA",
+      "evidence": "checked 2026-12-05; TikTok oEmbed returned 200 (the 2026 oEmbed carries no title field) and the public post page gave caption, date and counts; 2.5M plays, 228.6K likes, 988 comments, 43.7K shares, 15.9K saves, 41 s. Companion Short on YouTube \"She is definitely not a spy, just curious\" listed at 2.4M views on the channel Shorts tab. (from title and caption; watch before relying on it)",
+      "tags": [
+        "skit",
+        "trend-ride",
+        "newsjack"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "mytechceo-ramp-tokenmaxxing-paid-skit",
+      "name": "MyTechCEO x Ramp \"Tokenmaxxing until they realize the actual cost\"",
+      "maker": "MyTechCEO for Ramp",
+      "url": "https://www.youtube.com/shorts/ZEI83ZMcE_Y",
+      "platform": "YouTube Shorts",
+      "format": "video",
+      "year": 2026,
+      "posted": "2026-10-09",
+      "types": [
+        "saas",
+        "creator"
+      ],
+      "move": "A SaaS brand pays a skit creator to slot its product into his usual office-comedy format (AI token spend gets out of hand, finance tool is the punchline) instead of a scripted ad read",
+      "phrasing": "Title 'Tokenmaxxing until they realize the actual cost' pattern '<slang verb>ing until <consequence>' with a laughing emoji and the brand handle tagged; no hashtags, no link",
+      "evidence": "checked 2026-12-05; YouTube oEmbed returned 200 and the watch page gave date and counts; 624,924 views, 6,979 likes, 38 s, posted 2026-10-09 by MyTechCEO with @tryramp in the title. Same creator ran #ChatGPT_Partner (YouTube KKECQDp8SiU, 132.5K views) and a Solana paid partnership. (from title and caption; watch before relying on it)",
+      "tags": [
+        "ugc",
+        "skit",
+        "paid-creator"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "rileybrown-gemini-business-partner-demo",
+      "name": "Riley Brown \"Gemini for business is agentic\" #GoogleCloudPartner",
+      "maker": "Riley Brown (creator, VibeCode co-founder) for Google Gemini",
+      "url": "https://www.youtube.com/shorts/S7Ar2X7iVDE",
+      "platform": "YouTube Shorts",
+      "format": "video",
+      "year": 2026,
+      "posted": "2026-12-02",
+      "types": [
+        "ai-app",
+        "saas",
+        "creator"
+      ],
+      "move": "Paid creator demo framed as early access: the creator shows how his own 8-person team uses the product as a shared content factory, so the sponsor reads as his workflow, not a script",
+      "phrasing": "Hook '<Product> will be available for <audience>. And it's agentic.' then 'I got early access'; first-person description in short lines, disclosure hashtag #GoogleCloudPartner in the title",
+      "evidence": "checked 2026-12-05; YouTube oEmbed returned 200; 108 s, posted 2026-12-02; channel Shorts tab listed 519 thousand views. Description: \"I got early access to it recently\". Same creator: TikTok \"Introducing v2.video\" 35.1K plays, 1.9K saves. (from title and caption; watch before relying on it)",
+      "tags": [
+        "ugc",
+        "paid-creator",
+        "result-first",
+        "founder-face"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "canva-drag-and-drop-trixie-kimchi",
+      "name": "Canva \"Drag & Drop\" with Trixie Mattel and Kim Chi",
+      "maker": "Canva",
+      "url": "https://www.tiktok.com/@canva/video/7670952298088008967",
+      "platform": "TikTok",
+      "format": "video",
+      "year": 2026,
+      "posted": "2026-08-06",
+      "types": [
+        "saas",
+        "consumer-brand"
+      ],
+      "move": "Casts two drag queens as a recurring makeover crew who fix a real brand's design in Canva, teased with a \"Dropping <date>\" post first, and ends by asking viewers which brand to fix next",
+      "phrasing": "Caption 'The queens <@a> and <@b> fixed the branding. <joke about the client>' then question 'What should we <series name> next?' plus series hashtag; on-screen show title card",
+      "evidence": "checked 2026-12-05; TikTok oEmbed returned 200 (the 2026 oEmbed carries no title field) and the public post page gave caption, date and counts; 1.3M plays, 18.4K likes, 102 comments, 74 s. Teaser \"Dropping 07.30.26\" posted 2026-07-29 (7667980506197249298). (from title and caption; watch before relying on it)",
+      "tags": [
+        "skit",
+        "creator-collab",
+        "series",
+        "comment-prompt"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "sabrina-ramonov-10-chatgpt-commands",
+      "name": "Sabrina Ramonov \"10 ChatGPT commands to study\"",
+      "maker": "Sabrina Ramonov (founder, Blotato)",
+      "url": "https://www.tiktok.com/@sabrina_ramonov/video/7694694514350361869",
+      "platform": "TikTok",
+      "format": "video",
+      "year": 2026,
+      "posted": "2026-10-09",
+      "types": [
+        "ai-app",
+        "creator"
+      ],
+      "move": "Founder of an AI tool posts a fast numbered list of AI commands to camera; the list is built to be saved, and the comment ask invites viewers to add their own tip",
+      "phrasing": "Opens with the ask 'Hit follow and share your most UNHINGED tip!' then hook 'Stop asking AI for answers. Use these <n> <tool> commands to <goal>'; caption repeats the full numbered list",
+      "evidence": "checked 2026-12-05; TikTok oEmbed returned 200 (the 2026 oEmbed carries no title field) and the public post page gave caption, date and counts; 658K plays, 48.5K likes, 1,913 comments, 17.7K shares, 58.8K saves (saves above likes), 58 s. Reposted the same list 2026-12-02 (7714748617512340767). (from title and caption; watch before relying on it)",
+      "tags": [
+        "founder-face",
+        "listicle",
+        "tutorial"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "rileybrown-introducing-v2-video",
+      "name": "Riley Brown \"Introducing v2.video\"",
+      "maker": "Riley Brown (v2.video)",
+      "url": "https://www.tiktok.com/@rileybrown.ai/video/7713688018053303583",
+      "platform": "TikTok",
+      "format": "video",
+      "year": 2026,
+      "posted": "2026-11-29",
+      "types": [
+        "ai-app",
+        "devtool"
+      ],
+      "move": "Creator-founder launches his own product on the same feed where he normally reviews other AI tools, with a one-line analogy to a famous dev product",
+      "phrasing": "Caption is one line: 'Introducing <product>, the <famous product> for <new category>.' No hashtags, no emoji, no CTA; 3-minute talking demo",
+      "evidence": "checked 2026-12-05; TikTok oEmbed returned 200 (the 2026 oEmbed carries no title field) and the public post page gave caption, date and counts; 35.1K plays, 1,690 likes, 496 shares, 1,909 saves, 176 s. Cross-posted to YouTube Shorts (xU3WIlGhcqs, 1.9K views listed). (from title and caption; watch before relying on it)",
+      "tags": [
+        "launch-video",
+        "founder-face",
+        "build-in-public"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "jev-launch-video-diogo-almeida",
+      "name": "Jev launch video by Diogo Almeida",
+      "maker": "TypeSafe AI (Diogo Almeida)",
+      "url": "https://x.com/CompleteSkeptic/status/2099925682726002904",
+      "platform": "X",
+      "format": "launch",
+      "year": 2026,
+      "posted": "2026-09-15",
+      "types": [
+        "ai-app"
+      ],
+      "move": "Founder posts a 3-minute launch film from a personal account that opens on his own credential and a big question, then gives hard multipliers as bullets before the video",
+      "phrasing": "Hook 'After <credential>, I kept asking myself: why <big question>?' then 'I've spent <time> in stealth building <thing>'; caption bullets '<n>-<m>x faster'; native 16:9 video",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2099925575637057536/img/l4J_ZhkaxAe8FJXv.jpg",
+      "evidence": "checked 2026-12-05; X oEmbed (publish.x.com) returned 200 and the X syndication endpoint gave likes, replies and media type; 76,392 likes, 3,995 replies, one 176 s video. Newcomer (2026-12-03) reports the launch video at 36 million views. (from title and caption; watch before relying on it)",
+      "tags": [
+        "launch-video",
+        "founder-face",
+        "numbers"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "agentcloak-launch-video-peter-yared",
+      "name": "AgentCloak launch video",
+      "maker": "AgentCloak (Peter Yared)",
+      "url": "https://x.com/peteryared/status/2100960005289807961",
+      "platform": "X",
+      "format": "launch",
+      "year": 2026,
+      "posted": "2026-09-18",
+      "types": [
+        "ai-app",
+        "devtool"
+      ],
+      "move": "Launch post names the workaround users already do by hand (fake names in prompts), says why it fails, then shows the extension fixing it in a 2-minute demo",
+      "phrasing": "Hook 'Introducing <product>: Use any AI without <fear>.' then 'You probably <manual workaround>. But then <why it fails>.' short stacked lines, video attached, no hashtags",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2100957439264980992/img/iP7HeVLgX70tzR8D.jpg",
+      "evidence": "checked 2026-12-05; X oEmbed (publish.x.com) returned 200 and the X syndication endpoint gave likes, replies and media type; 6,951 likes, 370 replies, one 118 s video. Subah Wadhwani's X article (2026-11) credits it with 2.2M views and 3,000 users. (from title and caption; watch before relying on it)",
+      "tags": [
+        "launch-video",
+        "founder-face",
+        "problem-agitate"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "concentrate-ai-launch-video",
+      "name": "Concentrate AI launch video",
+      "maker": "Concentrate AI (Zach Moskow)",
+      "url": "https://x.com/zachmoskow/status/2120911237462524146",
+      "platform": "X",
+      "format": "launch",
+      "year": 2026,
+      "posted": "2026-11-12",
+      "types": [
+        "devtool",
+        "saas",
+        "ai-app"
+      ],
+      "move": "A niche B2B API launches with a one-minute film and a positioning line borrowed from a known tool (an OpenRouter for HIPAA), on a budget the founder later published",
+      "phrasing": "Hook 'Introducing <product> (<@handle>), the first <compliance>-compliant <category> for <industry>.' then 'One API and one <contract>'; 60 s 16:9 video, no hashtags",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2120910256746180608/img/MznBxo67sfoe5lUs.jpg",
+      "evidence": "checked 2026-12-05; X oEmbed (publish.x.com) returned 200 and the X syndication endpoint gave likes, replies and media type; 350 likes, 100 replies, one 60 s video. Founder's X article (2026-11-24) reports 1,137,586 views for about $17K total, $6,000 of it on the video. (from title and caption; watch before relying on it)",
+      "tags": [
+        "launch-video",
+        "founder-face",
+        "b2b"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "chatgpt-sent-feet-pics-got-shoes",
+      "name": "ChatGPT \"Sent feet pics. Got shoes.\"",
+      "maker": "OpenAI (ChatGPT)",
+      "url": "https://www.tiktok.com/@chatgpt/video/7710317905216326925",
+      "platform": "TikTok",
+      "format": "video",
+      "year": 2026,
+      "posted": "2026-11-20",
+      "types": [
+        "ai-app"
+      ],
+      "move": "Leads with the finished outcome (new shoes that fit) and a deliberately odd setup line, then shows the photo-to-recommendation use case that got there",
+      "phrasing": "Caption is two 3-word sentences, '<surprising input>. Got <result>.' No hashtags, no emoji, no CTA; the joke is the hook",
+      "evidence": "checked 2026-12-05; TikTok oEmbed returned 200 (the 2026 oEmbed carries no title field) and the public post page gave caption, date and counts; 83.7K plays, 1,488 likes, 123 comments, 344 shares, 52 s. (from title and caption; watch before relying on it)",
+      "tags": [
+        "result-first",
+        "use-case",
+        "deadpan"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "gemini-tasks-honeymoon-logistics",
+      "name": "Gemini \"Skip post-wedding burnout\" Tasks Short",
+      "maker": "Google Gemini",
+      "url": "https://www.youtube.com/shorts/K4g8jzMnOnw",
+      "platform": "YouTube Shorts",
+      "format": "video",
+      "year": 2026,
+      "posted": "2026-11-20",
+      "types": [
+        "ai-app"
+      ],
+      "move": "Sells an agent feature through one specific life moment (planning a honeymoon after the wedding) instead of a feature list",
+      "phrasing": "Title pattern 'Skip <painful moment> and let <feature> handle <specific job> for you.' one sentence, period, no hashtags",
+      "evidence": "checked 2026-12-05; YouTube oEmbed returned 200 and the watch page gave date and counts; 2,003,078 views but only 922 likes, 54 s, which suggests paid distribution. Sibling Short \"Tasks are expanding free of charge across 190 countries\" listed at 1.5M views. (from title and caption; watch before relying on it)",
+      "tags": [
+        "result-first",
+        "life-moment",
+        "paid-boost"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "ramp-tony-stock-pro-trader-ep1",
+      "name": "Ramp \"Tony Stock Pro Trader Ep. 1: Press start\"",
+      "maker": "Ramp (Eric Glyman)",
+      "url": "https://www.youtube.com/watch?v=PjL3ZGUHUDs",
+      "platform": "YouTube",
+      "format": "video",
+      "year": 2026,
+      "posted": "2026-10-07",
+      "types": [
+        "saas"
+      ],
+      "move": "Fintech runs a 4-episode comedy series with Tony Hawk and Bam Margera styled like the old Pro Skater games, ends at a live NYSE event, and pays clippers per 1K views to cut the event",
+      "phrasing": "Episode titles 'Tony Stock Pro Trader Ep. <n>: <skate slang>' and finale '<Progress is a Ramp>' pun; one-line description 'How <celebrity> got a job on <place>.' plus series site",
+      "evidence": "checked 2026-12-05; YouTube oEmbed returned 200 and the watch page gave date and counts; 67,821 views, 915 likes, 97 s. Finale posted by CEO Eric Glyman on X 2026-10-21 (271 likes, 117 s video). Content Rewards campaign page: $1.00 per 1K views, $5,870 budget, 17 creators, top clipper 13.6M Instagram views. TikTok Ep 1 only 2,607 plays. (from title and caption; watch before relying on it)",
+      "tags": [
+        "skit",
+        "series",
+        "celebrity",
+        "clipping"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "supabase-jev-newsjack-short",
+      "name": "Supabase \"The brand new AI: Jev\"",
+      "maker": "Supabase",
+      "url": "https://www.youtube.com/shorts/mwC5SjS1mJQ",
+      "platform": "YouTube Shorts",
+      "format": "video",
+      "year": 2026,
+      "posted": "2026-09-18",
+      "types": [
+        "devtool",
+        "open-source"
+      ],
+      "move": "Devtool channel explains the week's viral AI launch in a 59-second talking head three days after it drops, riding search demand for the name instead of talking about its own product",
+      "phrasing": "Title 'The brand new AI: <name>' (5 words), talking head to camera in a dim room; description one line then standard links block",
+      "evidence": "checked 2026-12-05; YouTube oEmbed returned 200 and the watch page gave date and counts; 112,449 views, 59 s, posted three days after the Jev launch; the channel's other recent Shorts mostly sit at 1K to 10K. Thumbnail viewed: single presenter close-up, no text. (from title and caption; watch before relying on it)",
+      "tags": [
+        "trend-ride",
+        "newsjack",
+        "talking-head"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "figma-gta6-3d-transforms",
+      "name": "Figma \"Testing 3D transforms for important things this week #GTA6\"",
+      "maker": "Figma",
+      "url": "https://www.tiktok.com/@figma/video/7708864946464967967",
+      "platform": "TikTok",
+      "format": "video",
+      "year": 2026,
+      "posted": "2026-11-16",
+      "types": [
+        "saas"
+      ],
+      "move": "Demos a new feature (3D transforms) on the biggest cultural release of the week three days before GTA 6 launched, so the demo doubles as a fan post",
+      "phrasing": "Caption 'Testing <new feature> for important things this week #<event>' lowercase-casual, single hashtag; 11 s clip, no voiceover",
+      "evidence": "checked 2026-12-05; TikTok oEmbed returned 200 (the 2026 oEmbed carries no title field) and the public post page gave caption, date and counts; 9,812 plays, 651 likes, 76 saves, 11 s. GitHub, Picsart and Photoroom also rode #GTA6 that week. (from title and caption; watch before relying on it)",
+      "tags": [
+        "trend-ride",
+        "feature-demo"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "ellycodes-day-in-life-ai-startup",
+      "name": "Ellen Chen \"day in my life as a software engineer @ an AI startup\"",
+      "maker": "Ellen Chen (@ellycodes_, engineer at Instinct)",
+      "url": "https://www.tiktok.com/@ellycodes_/video/7696688854723529997",
+      "platform": "TikTok",
+      "format": "video",
+      "year": 2026,
+      "posted": "2026-10-15",
+      "types": [
+        "ai-app",
+        "creator"
+      ],
+      "move": "Employee day-in-the-life vlog at an AI startup; the same account later posts in-app jokes about the product (texting the agent over plane wifi), so the employer gets a human face",
+      "phrasing": "Lowercase caption 'day in my life as a <role> @ an <company type>!' plus 5 hashtags; timestamped scenes with small lowercase captions",
+      "evidence": "checked 2026-12-05; TikTok oEmbed returned 200 (the 2026 oEmbed carries no title field) and the public post page gave caption, date and counts; 16.8K plays, 496 likes, 71 saves, 37 s. Product joke post \"when there is no WiFi on the plane but there is iMessage so you text Instinct\" 2026-11-17, 2,151 plays. (from title and caption; watch before relying on it)",
+      "tags": [
+        "day-in-life",
+        "employee-generated",
+        "pov"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "notion-singapore-hiring-employee-video",
+      "name": "Notion Singapore is hiring (employee video)",
+      "maker": "Notion (Marcus Cheu)",
+      "url": "https://www.linkedin.com/posts/activity-7533123114789150720-vX7X",
+      "platform": "LinkedIn",
+      "format": "video",
+      "year": 2026,
+      "posted": "2026-11-30",
+      "types": [
+        "saas",
+        "ai-app"
+      ],
+      "move": "A regional employee, not the brand page, posts the hiring video with a then-and-now headcount story and opens his own inbox for questions",
+      "phrasing": "Hook '<Company> <city> is hiring' then 'When I first started, there were only <n> of us.' arrow bullets for who should apply, ends 'P.S. my inbox is open'",
+      "image": "https://media.licdn.com/dms/image/v2/D5622AQHSi9VreKMRqA/feedshare-shrink_800/B56aIrrYBCG0Ag-/0/1796029121616?e=2147483647&v=beta&t=OJrmsa6qi76F74p-lxIvrF8IjCObGUd00bFdp5Pk2tI",
+      "evidence": "checked 2026-12-05; public LinkedIn post page fetched logged-out; JSON-LD gave date, likes and comments; 889 likes, 25 comments, video post, author Marcus Cheu, reshared on the Notion company page; the brand's own launch post that week drew 653 likes. (from title and caption; watch before relying on it)",
+      "tags": [
+        "employee-generated",
+        "hiring",
+        "founder-face"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "lovable-november-shipped-by-builders",
+      "name": "Lovable \"November at Lovable: here's what we shipped, from the people who built it\"",
+      "maker": "Lovable",
+      "url": "https://www.linkedin.com/posts/lovable-dev_november-at-lovable-heres-what-we-shipped-activity-7534251922418171904-0Ko5",
+      "platform": "LinkedIn",
+      "format": "video",
+      "year": 2026,
+      "posted": "2026-12-03",
+      "types": [
+        "ai-app",
+        "devtool",
+        "saas"
+      ],
+      "move": "Monthly changelog told on video by the engineers who built each feature, each bullet a plain user benefit with a number where there is one",
+      "phrasing": "Hook '<Month> at <company>: here's what we shipped, from the people who built it.' then bullets '<benefit>. <one-line how>' with figures like 43% fewer errors",
+      "image": "https://dms.licdn.com/playlist/vid/v2/D5605AQG90pFO90I-jQ/thumbnail-with-play-button-overlay-high/B56aI8KIQSIAC8-/0/1796305621297?e=2147483647&v=beta&t=4mx2-3nCvGic0yYCqsl2SvVJCYrq57PqIljeI3TaZKM",
+      "evidence": "checked 2026-12-05; public LinkedIn post page fetched logged-out; JSON-LD gave date, likes and comments; 139 likes, 17 comments, video post. The same brand runs a TikTok \"Day in my life\" employee series (7712489206882307350, 1,442 plays). (from title and caption; watch before relying on it)",
+      "tags": [
+        "employee-generated",
+        "changelog",
+        "behind-scenes"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "airbnb-reply-digicam-tokyo",
+      "name": "Airbnb \"Replying to @allison\" digicam Tokyo follow-up",
+      "maker": "Airbnb",
+      "url": "https://www.tiktok.com/@airbnb/video/7714045973000899853",
+      "platform": "TikTok",
+      "format": "video",
+      "year": 2026,
+      "posted": "2026-11-30",
+      "types": [
+        "mobile-app",
+        "consumer-brand"
+      ],
+      "move": "Answers a viewer comment from the previous day's Tokyo digicam video with a short reply video, turning one comment into a second post in the same thread",
+      "phrasing": "TikTok reply sticker 'Replying to @<user>' then one self-deprecating line, 'Not a <expert>, just a big fan of <place>.' plus 2 niche hashtags",
+      "evidence": "checked 2026-12-05; TikTok oEmbed returned 200 (the 2026 oEmbed carries no title field) and the public post page gave caption, date and counts; 2,528 plays, 32 likes, 5 comments, 9 s; replies to the 2026-11-30 post 7713772955922222349 about buying a digicam in Akihabara. Low numbers: take the move, not the result. (from title and caption; watch before relying on it)",
+      "tags": [
+        "comment-reply",
+        "series"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "kapwing-trial-reel-intern-things",
+      "name": "Kapwing \"Just intern things\" trial reel",
+      "maker": "Kapwing (Jasmine Chen)",
+      "url": "https://www.instagram.com/reel/DLAzSk7S4gv/",
+      "platform": "Instagram",
+      "format": "video",
+      "year": 2025,
+      "posted": "2025-06-17",
+      "types": [
+        "saas"
+      ],
+      "move": "A SaaS brand posts a relatable intern office-trend reel as a trial reel (shown to non-followers first), then publishes its own experiment comparing trial and regular reels",
+      "phrasing": "Caption 'Just intern things' plus one emoji and 6 broad hashtags (#startup #officelife); trend audio, no product mention on screen",
+      "evidence": "checked 2026-12-05; public reel page loaded logged-out in a browser: dated June 17, 2025, 86.8K likes, 64 comments, caption read. Kapwing's study (2025-10-07) puts it above 1.3M views. 2025 kept because trial reels and Edits versioning are still spreading in 2026 (Edits Assistant, Sept 2026). (from title and caption; watch before relying on it)",
+      "tags": [
+        "trend-ride",
+        "trial-reel",
+        "employee-generated"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "leafborn-next-fest-curious-caption",
+      "name": "Leafborn Next Fest clip that names the game only in the caption",
+      "maker": "Leafborn (LeafbornGame)",
+      "url": "https://www.tiktok.com/@leafborngame/video/7700648382674537748",
+      "platform": "TikTok",
+      "format": "video",
+      "year": 2026,
+      "posted": "2026-10-25",
+      "types": [
+        "game"
+      ],
+      "move": "Posts a strange physics clip of the leaf-body character during Next Fest with no title card, so viewers ask what it is, then answers in the caption with the name and the free demo",
+      "phrasing": "Hook is the visual alone; on-screen text is word-by-word burned subtitles of the voiceover; caption opens 'For anyone curious, game is <NAME>!' then 'Free demo out now on Steam!' plus #steamnextfest",
+      "evidence": "checked 2026-12-05; public post page data: posted 2026-10-25, 1.5M plays, 56.4K likes, 9,457 saves (TikTok page data). Posted during Steam Next Fest October 2026 (19-26 Oct). Viewed the cover and the first seconds on the post page (subtitle 'I mean'); did not watch in full (from title and caption; watch before relying on it)",
+      "tags": [
+        "trend-ride",
+        "launch-video",
+        "game-demo"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "dream-hollow-before-after-ai",
+      "name": "Dream Hollow 'my game before and after using AI'",
+      "maker": "Cup Dragon Games",
+      "url": "https://www.tiktok.com/@cupdragon.games/video/7709710197035502879",
+      "platform": "TikTok",
+      "format": "video",
+      "year": 2026,
+      "posted": "2026-11-19",
+      "types": [
+        "game"
+      ],
+      "move": "Uses the late-2026 'before and after AI' format to show hand-drawn art first, turning anti-AI sentiment into a pledge to follow the Kickstarter and wishlist",
+      "phrasing": "Hook 'My game before and after using AI' (7 words, white outlined text, top centre) then a 'Before:' label; caption is one plea line 'Please follow us on Kickstarter and wishlist <GAME>' plus 3 tags",
+      "evidence": "checked 2026-12-05; public post page data: posted 2026-11-19, 669.5K plays, 140.8K likes (TikTok page data). Same format also used by Ragbell (Uazo), 189.6K plays. Viewed the cover frame only (from title and caption; watch before relying on it)",
+      "tags": [
+        "before-after",
+        "trend-ride",
+        "wishlist-cta"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "batography-no-need-to-wishlist",
+      "name": "Batography 'There's no need to wishlist our cosy indie game'",
+      "maker": "Batography team (batographygame)",
+      "url": "https://www.tiktok.com/@batographygame/video/7711610022530354453",
+      "platform": "TikTok",
+      "format": "video",
+      "year": 2026,
+      "posted": "2026-11-24",
+      "types": [
+        "game"
+      ],
+      "move": "Reverse-psychology wishlist ask: the mascot bat pleads on camera while the text tells you not to wishlist, then the caption lists exactly what you would be missing",
+      "phrasing": "Hook 'There's no need to wishlist our cosy indie game!!' as caption opener; mascot close-up, no cover text; caption then lists 3 features as a 'Explore..., talk to..., take photos...' run",
+      "evidence": "checked 2026-12-05; public post page data: posted 2026-11-24, 328.3K plays, 76.5K likes (TikTok page data). Steam page app 3351430 linked to the same TikTok. Viewed the cover frame only (from title and caption; watch before relying on it)",
+      "tags": [
+        "mascot",
+        "wishlist-cta",
+        "reverse-psychology"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "hood-80-dollar-vs-799-game",
+      "name": "HOOD '80$ game vs 7.99$ game'",
+      "maker": "HOOD solo developer (windosh99game)",
+      "url": "https://www.tiktok.com/@windosh99game/video/7710018716456520973",
+      "platform": "TikTok",
+      "format": "video",
+      "year": 2026,
+      "posted": "2026-11-19",
+      "types": [
+        "game"
+      ],
+      "move": "Sets a cheap indie crime sim against an 80-dollar AAA game, then stacks one feature claim per text card (runs on a potato PC, co-op, legal shops, heists)",
+      "phrasing": "Hook '80$ game Vs 7.99$ game' (5 words, white text, top); later cards are 2-line sentence-case claims; caption 'Wishlist <GAME> on Steam!' plus a respectful aside to the AAA studio",
+      "evidence": "checked 2026-12-05; public post page data: posted 2026-11-19, 177.3K plays, 7.8K likes; on-screen text read from the post's text stickers in page data (TikTok page data). Viewed the cover frame ('7.99$ game') (from title and caption; watch before relying on it)",
+      "tags": [
+        "comparison",
+        "wishlist-cta",
+        "price-anchor"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "spacefudge-five-years-no-one-made-it",
+      "name": "Spacefudge '5 years because no one else made it'",
+      "maker": "Spacefudge (solo developer)",
+      "url": "https://www.tiktok.com/@spacefudge/video/7650600433018342670",
+      "platform": "TikTok",
+      "format": "video",
+      "year": 2026,
+      "posted": "2026-06-12",
+      "types": [
+        "game"
+      ],
+      "move": "The 'game I wish existed' story: a solo dev explains spending five years making the RPG nobody else would, told as a storytime devlog with pixel-art diagrams",
+      "phrasing": "Caption hook '<N> years because no one else made it' (7 words); white bold outlined beat text at top such as 'The ideas flooded in'; caption is the hook plus 8 tags including #storytime",
+      "evidence": "checked 2026-12-05; public post page data: posted 2026-06-12, 346.4K plays, 57.9K likes (TikTok page data). Viewed the cover frame only (from title and caption; watch before relying on it)",
+      "tags": [
+        "build-in-public",
+        "storytime",
+        "game-i-wish-existed"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "inbound-shovel-how-to-playtest",
+      "name": "Inbound Shovel 'Game Dev Secrets: How to Playtest!'",
+      "maker": "Inbound Shovel (InboundShovel Games)",
+      "url": "https://www.youtube.com/shorts/TPEn3Ur__sQ",
+      "platform": "YouTube Shorts",
+      "format": "video",
+      "year": 2026,
+      "posted": "2026-07-11",
+      "types": [
+        "game",
+        "creator"
+      ],
+      "move": "Turns one real devlog moment (playtesting) into an episode of a fixed-title comedy series, so every short is a repeatable slot that ends at the Steam and Kickstarter links",
+      "phrasing": "Title template 'Game Dev Secrets: <TOPIC>!' plus #indiegamedev #gamedev; description opens with Kickstarter and Steam wishlist links before any explanation",
+      "evidence": "checked 2026-12-05; YouTube oEmbed title and author confirmed; watch page shows published 2026-07-11, 1,436,598 views, 82,658 likes. Same series: Steam Patching 1.07M views (2026-08-29), Baking 1.05M (2026-08-08) (from title and caption; watch before relying on it)",
+      "tags": [
+        "skit",
+        "build-in-public",
+        "series"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "find-the-needle-funny-reviews",
+      "name": "Find The Needle Funny Reviews #4",
+      "maker": "Find The Needle Dev",
+      "url": "https://www.youtube.com/shorts/rdfrWg--Zbs",
+      "platform": "YouTube Shorts",
+      "format": "video",
+      "year": 2026,
+      "posted": "2026-11-29",
+      "types": [
+        "game"
+      ],
+      "move": "After a Next Fest top-3 finish and launch, reads five real Steam reviews aloud over gameplay as a numbered series, letting players' jokes sell the game",
+      "phrasing": "Title '#<N> <GAME> Funny Reviews' (numbered series); description 'Five real Steam reviews, read aloud' then a 3-item list of themes; channel also posts '<STREAMER> In <GAME>' clips",
+      "evidence": "checked 2026-12-05; YouTube oEmbed title confirmed; watch page shows published 2026-11-29, 25,174 views, 557 likes. Game ranked #3 by unique players in October 2026 Next Fest (GameDiscoverCo, Steam Deck HQ). Channel's 'Rubius In Find The Needle' has 31K views (from title and caption; watch before relying on it)",
+      "tags": [
+        "comment-reply",
+        "social-proof",
+        "series"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "sledding-game-fixes-update-dropped",
+      "name": "Sledding Game 'Bug fixes, yay' patch clip",
+      "maker": "Max (The Sledding Corporation, Sledding Game)",
+      "url": "https://www.tiktok.com/@sledding_game/video/7688023412140231950",
+      "platform": "TikTok",
+      "format": "video",
+      "year": 2026,
+      "posted": "2026-09-21",
+      "types": [
+        "game"
+      ],
+      "move": "Makes a boring patch into content: a funny physics moment with a single update banner, with the patch notes pushed to Steam instead of the video",
+      "phrasing": "On-screen 'FIXES & QOL UPDATE JUST DROPPED' (6 words, white bold caps, centre); deadpan 2-sentence caption 'Bug fixes, yay. Patch notes on Steam if you like reading.'",
+      "evidence": "checked 2026-12-05; public post page data: posted 2026-09-21, 37.2K plays, 5.4K likes (TikTok page data). Solo dev sold 100,000 copies in five days after 30 April 2026 Early Access (Notebookcheck). Viewed the cover frame only (from title and caption; watch before relying on it)",
+      "tags": [
+        "build-in-public",
+        "patch-notes",
+        "deadpan"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "turbo-dismount-2-mobile-when",
+      "name": "Turbo Dismount 2 'MOBILE WHEN?!' pre-order answer",
+      "maker": "Secret Exit",
+      "url": "https://www.tiktok.com/@secret_exit_games/video/7714382909729246486",
+      "platform": "TikTok",
+      "format": "video",
+      "year": 2026,
+      "posted": "2026-12-01",
+      "types": [
+        "game",
+        "mobile-app"
+      ],
+      "move": "Answers the comment players keep posting ('mobile when?') as the hook itself, then opens mobile pre-orders with both store links in the caption",
+      "phrasing": "Hook is the fan question in caps '<GAME> - MOBILE WHEN?!'; cover art 'COMING TO MOBILE!!' in comic lettering; caption 'Here is the answer: Pre-orders open NOW' then App Store and Google Play links",
+      "evidence": "checked 2026-12-05; public post page data: posted 2026-12-01, 76.5K plays, 5.4K likes (TikTok page data). Viewed the cover frame only (from title and caption; watch before relying on it)",
+      "tags": [
+        "comment-reply",
+        "pre-order",
+        "mobile-port"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "spirit-crossing-no-microtransactions",
+      "name": "Spirit Crossing 'designing without microtransactions'",
+      "maker": "Spry Fox",
+      "url": "https://www.tiktok.com/@spryfoxgames/video/7710353749402733838",
+      "platform": "TikTok",
+      "format": "video",
+      "year": 2026,
+      "posted": "2026-11-20",
+      "types": [
+        "game"
+      ],
+      "move": "A mid-size studio states one design value in the first frame (everything earned by play, no microtransactions) and proves it with a silly cosmetic",
+      "phrasing": "Native TikTok text box 'designing without microtransactions' (4 words, lowercase, lower third); one-sentence caption that ends on a joke detail ('shiny bread on your feet')",
+      "evidence": "checked 2026-12-05; public post page data: posted 2026-11-20, 95.5K plays, 14.7K likes (TikTok page data). Game launched on Steam 2026-11-16 (Steam page). Viewed the cover frame only (from title and caption; watch before relying on it)",
+      "tags": [
+        "values-post",
+        "behind-scenes",
+        "launch-video"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "hoofprint-bay-release-date-reveal",
+      "name": "Horses of Hoofprint Bay 'IT IS HAPPENING' release date reveal",
+      "maker": "The Mane Quest (Alice Ruppert) for Thogli Studios",
+      "url": "https://www.tiktok.com/@themanequest/video/7676460385121291542",
+      "platform": "TikTok",
+      "format": "video",
+      "year": 2026,
+      "posted": "2026-08-21",
+      "types": [
+        "game",
+        "creator"
+      ],
+      "move": "A creator-publisher with an existing horse-game audience reveals the release date in a short gameplay clip, then keeps posting founder-voice updates through launch week",
+      "phrasing": "Caps caption 'IT IS HAPPENING' (3 words) only; on-screen white box 'Release Date Reveal' at top over gameplay; later posts use long chatty captions asking to wishlist, subscribe and share",
+      "evidence": "checked 2026-12-05; public post page data: posted 2026-08-21, 42.8K plays, 6.5K likes (TikTok page data). GameDiscoverCo (2026-12-01): 74k wishlists by launch, ~50k copies in month 1, TikTok and Reels clips 'blew up'. Viewed the cover frame only (from title and caption; watch before relying on it)",
+      "tags": [
+        "launch-video",
+        "founder-face",
+        "wishlist-cta"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "ryanair-seat-c7-ronaldo",
+      "name": "Ryanair 'seat C7' Ronaldo chair joke",
+      "maker": "Ryanair",
+      "url": "https://www.tiktok.com/@ryanair/video/7690989972043746582",
+      "platform": "TikTok",
+      "format": "video",
+      "year": 2026,
+      "posted": "2026-09-29",
+      "types": [
+        "consumer-brand"
+      ],
+      "move": "Six-second self-own: a plane shot with one line that turns a celebrity meme into a jab at its own cramped seats, posted with almost no caption",
+      "phrasing": "On-screen 'if <CELEBRITY> can sit in a chair for 90 minutes, so can you' (lowercase, white, top centre, 2 lines); caption is 2 words, a seat number, plus the brand tag",
+      "evidence": "checked 2026-12-05; public post page data: posted 2026-09-29, 3.1M plays, 298.3K likes, 76.7K shares (TikTok page data). Account 2.9M followers. Viewed the cover frame only (from title and caption; watch before relying on it)",
+      "tags": [
+        "meme",
+        "self-deprecation",
+        "brand-account"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "pinesol-will-i-ever-feel-like-an-adult",
+      "name": "Pine-Sol brain-rot anime clip, Spark-authorised",
+      "maker": "Pine-Sol (Clorox)",
+      "url": "https://www.tiktok.com/@pinesol/video/7706571811437301023",
+      "platform": "TikTok",
+      "format": "video",
+      "year": 2026,
+      "posted": "2026-11-10",
+      "types": [
+        "consumer-brand"
+      ],
+      "move": "Brain-rot brand account: a 3D anime character sings a relatable adulting line with a cleaner joke, and the post is authorised and served as a paid ad",
+      "phrasing": "Caption is one relatable question 'Will I ever feel like an adult?!' (6 words); single bold white word captions mid-frame ('failing!'); original sound under the brand name",
+      "evidence": "checked 2026-12-05; public post page data: posted 2026-11-10, 285.2K plays, 35.1K likes, 15.4K shares; page data flags isAd true and adAuthorization true, which suggests it was boosted as a Spark-style ad (TikTok page data). Viewed the cover frame only (from title and caption; watch before relying on it)",
+      "tags": [
+        "mascot",
+        "spark-ad",
+        "brain-rot"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "medicube-mega-live-clip",
+      "name": "medicube US Store 'MEGA LIVE' live-shopping clip",
+      "maker": "medicube US Store",
+      "url": "https://www.tiktok.com/@medicube_official_shop/video/7713401315757395214",
+      "platform": "TikTok",
+      "format": "ad",
+      "year": 2026,
+      "posted": "2026-11-29",
+      "types": [
+        "ecommerce",
+        "consumer-brand"
+      ],
+      "move": "Cuts a screen recording of its own TikTok Shop LIVE, deal tiles and all, and boosts it as an ad so the feed sends viewers into the live room during Black Friday weekend",
+      "phrasing": "Caption hook 'MEGA LIVE, MEGA DEALS Happening Now!' then a list of live-only perks (free gifts, $10 drop, group deals, auctions); on-screen 'We are LIVE NOW!' over host with live UI kept in",
+      "evidence": "checked 2026-12-05; public post page data: posted 2026-11-29, 298.3K plays, 377 likes; isAd true (TikTok page data). Low likes against plays fits paid delivery. TikTok says US live shopping sales more than doubled in H1 2026 (TikTok Newsroom). Viewed the cover frame only (from title and caption; watch before relying on it)",
+      "tags": [
+        "live-commerce",
+        "tiktok-shop",
+        "spark-ad"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "ruiruisquishy-packing-tray-asmr",
+      "name": "Ruiruisquishy packing a tray of green squishies",
+      "maker": "Ruiruisquishy",
+      "url": "https://www.tiktok.com/@ruiruisquishy/video/7707288977685908766",
+      "platform": "TikTok",
+      "format": "video",
+      "year": 2026,
+      "posted": "2026-11-12",
+      "types": [
+        "ecommerce"
+      ],
+      "move": "ASMR order packing: one colour of product in clear bags on a white tray, packed by hand with the sound up, so the product texture is the whole video",
+      "phrasing": "Small white 'Asmr Packing order' label centre; caption in 3 short rhythmic beats 'All shades, all soft, all satisfying.' then 'Come see.' and #packingorders",
+      "evidence": "checked 2026-12-05; public post page data: posted 2026-11-12, 7.5M plays, 720.2K likes (TikTok page data). Viewed the cover frame only (from title and caption; watch before relying on it)",
+      "tags": [
+        "product-shot",
+        "asmr",
+        "packing-orders"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "shoezone-carnaby-street-interview",
+      "name": "Shoezone 'What's your go-to pair of shoes?' street interview",
+      "maker": "Shoezone",
+      "url": "https://www.tiktok.com/@shoezoneuk/video/7683469609789426966",
+      "platform": "TikTok",
+      "format": "ad",
+      "year": 2026,
+      "posted": "2026-09-10",
+      "types": [
+        "consumer-brand",
+        "ecommerce"
+      ],
+      "move": "A value shoe retailer that joined TikTok Shop in May 2026 runs a mic-in-hand street interview on a fashion street asking passers-by about their shoes, then pays to push it",
+      "phrasing": "Question as on-screen title 'What's your go-to pair of shoes?' (white bold, top) plus caps burned captions at the bottom; caption 'We asked <STREET> what's their go-to pair of shoes?'",
+      "evidence": "checked 2026-12-05; public post page data: posted 2026-09-10, 544 plays, 5 likes; isAd true (TikTok page data). Organic numbers are tiny; it shows the format, not a hit. Retail Gazette (May 2026) reports the TikTok Shop launch and street-interview content. Viewed the cover frame only (from title and caption; watch before relying on it)",
+      "tags": [
+        "street-interview",
+        "spark-ad",
+        "tiktok-shop"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "allsides-homeowner-refused-to-pay",
+      "name": "All Sides Pressure Washing 'Homeowner Refused To Pay'",
+      "maker": "All Sides Pressure Washing",
+      "url": "https://www.tiktok.com/@allsidespressurewashing/video/7706956006831475981",
+      "platform": "TikTok",
+      "format": "video",
+      "year": 2026,
+      "posted": "2026-11-11",
+      "types": [
+        "local-business"
+      ],
+      "move": "Wraps an ordinary house-wash before-and-after in a conflict story (customer refused to pay and threatened to sue) so people stay for the ending and the reveal",
+      "phrasing": "Title-case story caption '<JOB> But The Homeowner Refused To Pay And Said They Will Sue Me' (16 words); no cover text, owner on the wand in frame one; caption is the hook plus 5 trade tags",
+      "evidence": "checked 2026-12-05; public post page data: posted 2026-11-11, 1.6M plays, 55.3K likes (TikTok page data). Viewed the cover frame only (from title and caption; watch before relying on it)",
+      "tags": [
+        "before-after",
+        "storytime",
+        "local-service"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "kurts-pressure-washing-bloom-creator",
+      "name": "Kurt's Pressure Washing x Bloom Nutrition creator post",
+      "maker": "Kurt's Pressure Washing with Bloom Nutrition",
+      "url": "https://www.tiktok.com/@kurtspressurewashing/video/7705494704053357854",
+      "platform": "TikTok",
+      "format": "video",
+      "year": 2026,
+      "posted": "2026-11-07",
+      "types": [
+        "local-business",
+        "consumer-brand",
+        "creator"
+      ],
+      "move": "A drinks brand recruits a tradesman creator: his usual satisfying concrete clean, tagged to the brand's creator programme and authorised for Spark ads, so the brand rides niche feeds",
+      "phrasing": "Caption 'I have the most satisfying job in the WORLD!' then '@<BRAND> #<brand>creator'; on-screen word-by-word white caps captions (for example 'WASH FOR') over the surface-cleaner shot",
+      "evidence": "checked 2026-12-05; public post page data: posted 2026-11-07, 164.7K plays, 2.2K likes; adAuthorization true, isAd false (TikTok page data). #bloomcreator also carries HVAC and dance creators, e.g. Gary Brotherson 1.4M plays (2026-10-14). Viewed the cover frame only (from title and caption; watch before relying on it)",
+      "tags": [
+        "ugc",
+        "creator-collab",
+        "spark-ad"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "laundromat-girl-october-profit",
+      "name": "Laundromat Girl 'October Profit'",
+      "maker": "Laundromat Girl",
+      "url": "https://www.tiktok.com/@laundromatgirl/video/7706274968899833101",
+      "platform": "TikTok",
+      "format": "video",
+      "year": 2026,
+      "posted": "2026-11-10",
+      "types": [
+        "local-business"
+      ],
+      "move": "A local laundromat owner posts her monthly profit as a recurring numbers episode, filmed inside the shop, with reviews from in-store customers as proof",
+      "phrasing": "Native text box 'October Profit' (2 words, centre) plus small subtitles; caption is 3 words 'Link in bio!' plus #laundromat #smallbusiness",
+      "evidence": "checked 2026-12-05; public post page data: posted 2026-11-10, 341.7K plays, 43K likes, 9.3K saves, 2.7K comments (TikTok page data). Viewed the cover frame only (from title and caption; watch before relying on it)",
+      "tags": [
+        "numbers",
+        "founder-face",
+        "small-business"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "sauce-wing-co-november-expenses",
+      "name": "Sauce Wing Co owner 'nobody sees the expenses'",
+      "maker": "Sauce Wing Co (Jibran, owner)",
+      "url": "https://www.tiktok.com/@lifewjibran/video/7714395530071117070",
+      "platform": "TikTok",
+      "format": "video",
+      "year": 2026,
+      "posted": "2026-12-01",
+      "types": [
+        "local-business"
+      ],
+      "move": "Restaurant owner films a selfie in front of the shop and walks through last month's real costs, setting up a follow-for-the-profit-reveal series",
+      "phrasing": "Spoken hook 'You see a packed restaurant. But you DON'T see what it costs to run it' as white subtitles, one word in caps; caption 'Want to see how much we make? Follow along'",
+      "evidence": "checked 2026-12-05; public post page data: posted 2026-12-01, 88.7K plays, 2.9K likes, 270 comments; location tag Sauce Wing Co (TikTok page data). Viewed the cover frame only (from title and caption; watch before relying on it)",
+      "tags": [
+        "numbers",
+        "founder-face",
+        "restaurant"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "sir-we-have-an-orc-problem-steam",
+      "name": "Sir, We Have an Orc Problem Steam capsule",
+      "maker": "Mumpitz Games (two-person team)",
+      "url": "https://store.steampowered.com/app/4594150/",
+      "platform": "Steam",
+      "format": "store",
+      "year": 2026,
+      "posted": "2026-07-28",
+      "types": [
+        "game"
+      ],
+      "move": "Capsule title is a line of panicked radio dialogue, said by a soldier in the foreground while a wall of orcs fills the frame, so the art and the name tell one joke",
+      "phrasing": "Title as quoted dialogue 'Sir, we have an <problem>', hand-lettered two-line logo in the left third, no tagline; short description opens '<genre> where you face an overwhelming number of <enemy>'",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4594150/14f59bcffd1b2ab5d745f5dd15f51b33d26f361c/capsule_616x353.jpg?t=1796380755",
+      "evidence": "checked 2026-12-05; Steam page live, released 2026-07-28, $9.99, Very Positive, 85% of 3,222 English reviews positive (Steam page). How To Market A Game (2026-08-18) notes the capsule, like Halo: Campaign Evolved launching the same day, shows a soldier in combat armor; 900 wishlists on page day one and about 18,000 from Next Fest (developer, via HTMAG). (watched)",
+      "tags": [
+        "store-screens",
+        "title-as-joke",
+        "steam-capsule"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "meccha-chameleon-steam",
+      "name": "MECCHA CHAMELEON Steam capsule",
+      "maker": "lemorion_1224 (solo developer)",
+      "url": "https://store.steampowered.com/app/4704690/",
+      "platform": "Steam",
+      "format": "store",
+      "year": 2026,
+      "posted": "2026-06-09",
+      "types": [
+        "game"
+      ],
+      "move": "Capsule shows the whole mechanic in one still: a blank white figure half painted to match the brick wall behind it, so the hide-and-seek premise reads before the title",
+      "phrasing": "Two-word title in rainbow paint texture over the scene, no tagline; short description opens with an imperative, 'Paint yourself to blend in!', then names the genre as 'new-sensation hide-and-seek'",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4704690/8c199d9c704956104caa7de32cccef828b3cf3d0/capsule_616x353.jpg?t=1789464996",
+      "evidence": "checked 2026-12-05; Steam page live, released 2026-06-09, $5.99, Very Positive, 91% of 51,926 English reviews and 97% of 22,581 recent reviews positive (Steam page). PCGamesN and TweakTown coverage found in search calls it one of the biggest launches of 2026; their sales figures not verified here. (watched)",
+      "tags": [
+        "store-screens",
+        "mechanic-in-one-frame",
+        "steam-capsule"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "bills-must-be-paid-steam",
+      "name": "Bills Must Be Paid Steam capsule",
+      "maker": "Rike Games",
+      "url": "https://store.steampowered.com/app/4421010/",
+      "platform": "Steam",
+      "format": "store",
+      "year": 2026,
+      "posted": "2026-07-29",
+      "types": [
+        "game"
+      ],
+      "move": "Freezes the core verb mid-action: a hammer cracking a googly-eyed piggy bank with coins flying, with PAID as a red rubber stamp and a past-due notice in the corner",
+      "phrasing": "Title is the premise as a demand, last word set as a stamp; short description is three comma beats, 'You're broke, smash piggy banks, bills must be paid', then 'get debt free!'",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4421010/655a6bd60a5a73013a060592598d56f23a35e7bc/capsule_616x353.jpg?t=1794767688",
+      "evidence": "checked 2026-12-05; Steam page live, released 2026-07-29, $5.59, Overwhelmingly Positive, 96% of 7,586 English reviews positive (Steam page). Named as a same-week small-team best seller by How To Market A Game (2026-08-18). (watched)",
+      "tags": [
+        "store-screens",
+        "action-freeze-frame",
+        "steam-capsule"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "how-many-dudes-steam",
+      "name": "How Many Dudes? Steam capsule",
+      "maker": "Butterscotch Shenanigans",
+      "url": "https://store.steampowered.com/app/3934270/",
+      "platform": "Steam",
+      "format": "store",
+      "year": 2026,
+      "posted": "2026-07-30",
+      "types": [
+        "game"
+      ],
+      "move": "Title is a question with an oversized question mark, answered by the art: a pile of identical dudes swarming a gorilla on a red lightning background",
+      "phrasing": "Question title 'How many <units>?' in heavy black-outlined caps; short description stacks absurd questions, 'How many dudes does it take to beat up a gorilla?', then coins a genre word, 'dudebuilder'",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3934270/bc1c26d78a8187807b7b06c40c4eefea274a3977/capsule_616x353.jpg?t=1794843079",
+      "evidence": "checked 2026-12-05; Steam page live, released 2026-07-30, $14.99, Very Positive, 92% of 2,939 English reviews and 97% of 1,039 recent reviews positive (Steam page). Named as a same-week best seller by How To Market A Game (2026-08-18). (watched)",
+      "tags": [
+        "store-screens",
+        "question-title",
+        "steam-capsule"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "raylie-app-store-screens",
+      "name": "Raylie App Store screenshots",
+      "maker": "ooo.engineering Inc.",
+      "url": "https://apps.apple.com/us/app/raylie-flight-view-guide/id6793443320",
+      "platform": "App Store",
+      "format": "store",
+      "year": 2026,
+      "posted": "2026-09-20",
+      "types": [
+        "mobile-app"
+      ],
+      "move": "Each screenshot opens on a real window-seat photo (sunset, globe, aurora) behind the phone, so the set sells the feeling of the view before the feature",
+      "phrasing": "Screen 1 asks the user's question, 'Which window gets the sunset?'; bold white 2-5 word headlines top-left, one-line grey subline, 4 screens, award badge under screen 1",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/18/16/b5/1816b57d-38f4-6b4b-9657-d5685787285e/TerraStore_local_iPhone_17_Pro_Max-01-sights.png/400x868bb.jpg",
+      "evidence": "checked 2026-12-05; iTunes lookup: released 2026-09-20, v1.0.28 on 2026-12-03, 4 iPhone screenshots, 6 US ratings (4.5). iPhone App of the Year finalist (Apple Newsroom, 2026-11-18). Screen 1 carries a \"Featured on App Store Oct 2026\" badge, so the set is 2026. (watched)",
+      "tags": [
+        "store-screens",
+        "photo-led",
+        "question-headline"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "setlog-app-store-screens",
+      "name": "setlog App Store screenshots",
+      "maker": "New Chat Inc.",
+      "url": "https://apps.apple.com/us/app/setlog-friends-camera/id6587576438",
+      "platform": "App Store",
+      "format": "store",
+      "year": 2026,
+      "types": [
+        "mobile-app"
+      ],
+      "move": "Real candid friend photos in tilted phone frames on a cream scrapbook page with doodles and washi-tape labels; screen 1 is refreshed to lead with award laurels",
+      "phrasing": "All-caps marker labels of 2-3 words, 'VLOG WITH FRIENDS', 'CAPTURE SIDEWAYS', 'REACT AND REPLY'; in-photo text is lowercase chat ('omg', 'helloooo'); no sentences anywhere",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/77/cf/44/77cf4460-b3cb-ff67-c6ce-55b6c8a32775/AppStore_-_EN_1.png/400x868bb.jpg",
+      "evidence": "checked 2026-12-05; iTunes lookup: released 2025-12-24, v2.8.8 on 2026-12-04, 5 screenshots, 623 US ratings (4.68). Cultural Impact finalist (Apple Newsroom, 2026-11-18). Screen 1 shows a \"2026 App of the Year Finalist\" laurel; Wayback snapshot of 2026-05-08 had different uploads, so the set was refreshed after November 2026. (watched)",
+      "tags": [
+        "store-screens",
+        "ugc",
+        "scrapbook"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "not-boring-camera-app-store-screens",
+      "name": "(Not Boring) Camera App Store screenshots",
+      "maker": "Not Boring Software",
+      "url": "https://apps.apple.com/us/app/not-boring-camera/id6737783441",
+      "platform": "App Store",
+      "format": "store",
+      "year": 2026,
+      "types": [
+        "mobile-app"
+      ],
+      "move": "Screen 1 is a glossy 3D toy camera render with a proof stack at the bottom; later screens fill the frame with photos shot in the app, each tagged with a badge-style feature name",
+      "phrasing": "Screen 1 headline 'The camera you'll love.' then two-word feature names ('Film-like Photos', 'Pro Control') with one plain sentence under each; proof line 'Apple Design Award' and '15,000+ Reviews'",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/31/04/7d/31047d76-4bd1-ee95-5323-baf23998d454/camera-iphone-1.jpg/400x868bb.jpg",
+      "evidence": "checked 2026-12-05; iTunes lookup: v1.64 on 2026-11-17, 8 screenshots, 6,213 US ratings (4.56). iPhone App of the Year finalist (Apple Newsroom, 2026-11-18). All 8 iPhone screenshot uploads differ from the Wayback snapshot of 2025-12-10, so the set was re-uploaded in 2026. (watched)",
+      "tags": [
+        "store-screens",
+        "product-render",
+        "social-proof"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "bevel-app-store-screens",
+      "name": "Bevel App Store screenshots",
+      "maker": "Starlight Tech LLC (Bevel)",
+      "url": "https://apps.apple.com/us/app/bevel-ai-health-coach/id6456176249",
+      "platform": "App Store",
+      "format": "store",
+      "year": 2026,
+      "types": [
+        "mobile-app",
+        "ai-app"
+      ],
+      "move": "Hand-held phone and watch over an open sky photo, then a screen of floating real wearables (watches, rings, bands) with partner names, answering \"will it work with mine\" up front",
+      "phrasing": "Pattern '<verb> <feature>' with the feature word in brand color, 'Measure daily Strain', 'Create Training Plans'; screen 2 'Works with all your wearables' plus Editor's Choice laurel",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1f/81/53/1f815392-8c6a-5e62-3538-f915b8420d5c/11.jpg/400x868bb.jpg",
+      "evidence": "checked 2026-12-05; iTunes lookup: v3.3.2 on 2026-11-26, 10 screenshots, 18,545 US ratings (4.85). Apple Watch App of the Year finalist (Apple Newsroom, 2026-11-18). File names differ from the Wayback snapshot of 2026-04-27 and screen 4 shows a 2026-05-17 date, so the set is a 2026 refresh. (watched)",
+      "tags": [
+        "store-screens",
+        "compatibility-first",
+        "photo-led"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "notability-google-play-screens",
+      "name": "Notability Google Play screenshots",
+      "maker": "Ginger Labs",
+      "url": "https://play.google.com/store/apps/details?id=com.gingerlabs.notability",
+      "platform": "Google Play",
+      "format": "store",
+      "year": 2026,
+      "types": [
+        "mobile-app",
+        "ai-app"
+      ],
+      "move": "Swaps screenshot 1 for the award within days: a top-down desk photo of a hand writing on a tablet, Best of 2026 medal over it; the rest stay plain UI on flat color",
+      "phrasing": "Screen 1 'Best App and Best Productivity Partner of 2026'; then 4-6 word sentence-case headlines with a period, 'Notes that help you think.', 'Make flashcards in a flash.'",
+      "image": "https://play-lh.googleusercontent.com/GzJKkYrEeJqxYkNu4HcGlcTeM08E0npFRquTuqt_dxNLXP4-lp6fSV2FxfgJ6F5IQPX3LFmNBf6tincSuKHH=w600-h1200",
+      "evidence": "checked 2026-12-05; Play page: updated 2026-11-30, 1M+ downloads. Google named it Best App of 2026 (Google blog, 2026-11-17); the badge on screen 1 dates the refresh to after that. (watched)",
+      "tags": [
+        "store-screens",
+        "award-first",
+        "product-shot"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "wispr-flow-google-play-screens",
+      "name": "Wispr Flow Google Play screenshots",
+      "maker": "Wispr AI Inc.",
+      "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp",
+      "platform": "Google Play",
+      "format": "store",
+      "year": 2026,
+      "types": [
+        "mobile-app",
+        "ai-app"
+      ],
+      "move": "First two screenshots are one wide panorama: a motion-blurred street photo of a person on their phone runs behind a large phone mockup, read as one cinematic frame",
+      "phrasing": "Serif headlines with one italic word, 'Turn your voice into polished text.', 'Ready-to-send text in every app'; 4-6 words, award line small at bottom left",
+      "image": "https://play-lh.googleusercontent.com/UnttQcwqUizuEwFyZ5bcY9u3Q8gZc9aaSB6x-Ygz4jMyMWmPan_1FUl4p0SQGoRair-frO0emi_baVzjk73qA7s=w600-h1200",
+      "evidence": "checked 2026-12-05; Play page: updated 2026-11-19, 1M+ downloads, 4.6 from 20,638 ratings, 24 screenshots. Best Innovative App, Google Play Best of 2026 (Google blog, 2026-11-17); the badge dates the set. (watched)",
+      "tags": [
+        "store-screens",
+        "panorama",
+        "photo-led"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "merge-mcp-billboard",
+      "name": "Merge 'My Claude's Promiscuous' billboard",
+      "maker": "Merge (merge.dev)",
+      "url": "https://sfstandard.com/2026/09/15/promiscuous-claude-stuns-new-ai-billboard/",
+      "platform": "website",
+      "format": "ad",
+      "year": 2026,
+      "posted": "2026-09-15",
+      "types": [
+        "devtool",
+        "ai-app"
+      ],
+      "move": "Hides the product acronym in a cheeky line: the first letters of three words spell MCP, over a lounging robot wired to app icons; built for passers-by to photograph",
+      "phrasing": "Three-word headline down the left edge with giant initials M, C, P; logo plus 'AI connectivity for enterprise' at top, URL bottom right, no call to action",
+      "image": "https://assets2.sfstandard.com/image/994911177489/image_tbm7nmmkrh1uhac83k8qgndq7g/-C100.00%25x78.75%25%2C0.00%25%2C3.04%25-S1200x630-FPNG",
+      "evidence": "checked 2026-12-05; SF Standard (2026-09-15): Lombard St, San Francisco; went viral after an X user photo that reached 275,000 views; Merge says the spread was organic. The original X post was not found, so the url is the article showing the creative. NPR (2026-03-18) covers the wider cryptic AI billboard wave. (watched)",
+      "tags": [
+        "ooh",
+        "acronym-pun",
+        "made-to-be-photographed"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "notion-ai-app-lineup-billboard",
+      "name": "Notion AI app icon lineup billboard",
+      "maker": "Notion",
+      "url": "https://x.com/gautham_city_/status/2114764957485068631",
+      "platform": "X",
+      "format": "ad",
+      "year": 2026,
+      "posted": "2026-10-26",
+      "types": [
+        "saas",
+        "ai-app"
+      ],
+      "move": "No words: a dock of five AI app icons over a moon, with Notion sitting among rivals; the ambiguity (who is this for?) is what people photograph and argue about",
+      "phrasing": "Zero copy and no lockup on the board; the post that spread is a one-line lowercase caption, 'i can't even tell who the billboard is for', plus a phone photo",
+      "image": "https://pbs.twimg.com/media/HVkngx-WQAEo1HR.jpg",
+      "evidence": "checked 2026-12-05; X embed data: posted 2026-10-26, 6,753 likes, 304 replies, one photo of an Outfront board. Creative Bloq (2026-10-27) identifies it as a Notion ad and links this post; its own photo is credited to @olisnoddy. Not confirmed by Notion itself here. (watched)",
+      "tags": [
+        "ooh",
+        "logo-lineup",
+        "ambiguity"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "notion-ai-dread-billboard",
+      "name": "Notion 'AI dread?' hotline billboards",
+      "maker": "Notion (Akshay Kothari, co-founder)",
+      "url": "https://sfstandard.com/2026/07/24/ai-dread-billboards/",
+      "platform": "website",
+      "format": "ad",
+      "year": 2026,
+      "posted": "2026-07-24",
+      "types": [
+        "saas",
+        "ai-app"
+      ],
+      "move": "Unbranded two-word question plus a vanity phone number; the hotline plays office sounds, and the brand reveal comes later through press, which becomes the second wave",
+      "phrasing": "Serif 'AI dread?' over a phone icon and '1-231-HIT-US-UP'; no logo, no URL; companion flyer asks three short questions, 'Too much AI? Can't stop doomscrolling?'",
+      "image": "https://assets2.sfstandard.com/image/994911177489/image_f240ac9flp6ql6c9b2m7li3u0p/-C100.00%25x78.71%25%2C0.00%25%2C0.00%25-S1200x630-FPNG",
+      "evidence": "checked 2026-12-05; SF Standard (2026-07-24): boards at 8th and Bryant and in New York, thousands of calls, about 200 voicemails; Notion co-founder Akshay Kothari confirmed it and said it is \"not trying to sell you Notion\". No social numbers given. (watched)",
+      "tags": [
+        "ooh",
+        "mystery-reveal",
+        "hotline"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "figma-thoughts-linkedin-document",
+      "name": "Figma 'Thoughts: Part I' LinkedIn document",
+      "maker": "Figma",
+      "url": "https://www.linkedin.com/posts/figma_thoughts-part-i-activity-7496660583795290113-3yC2",
+      "platform": "LinkedIn",
+      "format": "carousel",
+      "year": 2026,
+      "posted": "2026-08-21",
+      "types": [
+        "saas"
+      ],
+      "move": "A 6-page meme document: each page is a reaction photo with a fake Figma post bubble on top, a designer in-joke per page, no product pitch",
+      "phrasing": "Caption one line, 'Mind if we drop some silly little thoughts'; doc title '<Thing>: Part I' promising a series; each page one 10-20 word quote card in sentence case, no CTA",
+      "image": "https://media.licdn.com/dms/image/v2/D561FAQHjOv-pEGJaaw/feedshare-document-cover-images_480/B56aAlyW2DHMBA-/0/1787340355315?e=2147483647&v=beta&t=Wn0W5k4FnVe4x7ib6qZo1o3Mbk-LlqpnZbJI3ZJkOLo",
+      "evidence": "checked 2026-12-05; public post page: 2026-08-21, document of 6 pages, about 301 reactions and 5 comments shown logged out. Featured in a Socialinsider LinkedIn carousel article (2026-08-31). First 3 pages viewed. (watched)",
+      "tags": [
+        "meme",
+        "document-post",
+        "series"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "notion-ai-report-linkedin-document",
+      "name": "Notion AI Transformation Report LinkedIn document",
+      "maker": "Notion",
+      "url": "https://www.linkedin.com/posts/notionhq_the-ai-transformation-report-activity-7490858108110389248-mKE-",
+      "platform": "LinkedIn",
+      "format": "carousel",
+      "year": 2026,
+      "posted": "2026-08-05",
+      "types": [
+        "saas",
+        "ai-app"
+      ],
+      "move": "Uploads the whole 33-page research report as a native document, so the feed shows an editorial magazine cover and readers page through without leaving LinkedIn",
+      "phrasing": "Caption leads with method, 'We surveyed <n> professionals across <n> markets', then 'Here are our findings.' and a link; cover headline 'The Great Renovation' in large serif",
+      "image": "https://media.licdn.com/dms/image/v2/D561FAQG25hGDm5OYVg/feedshare-document-cover-images_480/B56Z_TfUERJkBE-/0/1785959638890?e=2147483647&v=beta&t=mOGPLX3PJt8OQhp6nOdOzloVTiGBvfzli88p8Lc0bVU",
+      "evidence": "checked 2026-12-05; public post page: 2026-08-05, document \"The AI Transformation Report\", 33 pages, about 146 reactions and 6 comments shown logged out. Featured in a Socialinsider LinkedIn carousel article (2026-08-31). First 3 pages viewed. (watched)",
+      "tags": [
+        "data-post",
+        "document-post",
+        "report"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "atlassian-new-grads-linkedin-document",
+      "name": "Atlassian 'How our new grads use AI' LinkedIn document",
+      "maker": "Atlassian",
+      "url": "https://www.linkedin.com/posts/atlassian_new-grads-ai-activity-7496688125356691458-2CfO",
+      "platform": "LinkedIn",
+      "format": "carousel",
+      "year": 2026,
+      "posted": "2026-08-21",
+      "types": [
+        "saas"
+      ],
+      "move": "Cover names the group and shows four employee faces; each later page is one new grad quoting a concrete result in a chat-bubble UI on a pixel gradient",
+      "phrasing": "Caption hook as question and answer, 'The real secret to AI productivity? Persistence.', then three stat lines '<n>x more likely to...'; pages are one first-person sentence with a number",
+      "image": "https://media.licdn.com/dms/image/v2/D5610AQH3uqPL_y39Mw/ads-document-cover-images_480/B56aAmWGMDGgAw-/0/1787349723956?e=2147483647&v=beta&t=TQIZQYF79OmudfqOALricdmuS-dosnng-ZtdO7ASEyU",
+      "evidence": "checked 2026-12-05; public post page: 2026-08-21, 6-page document, about 104 reactions and 10 comments shown logged out; cover is served from an ads-document path, so it may have been boosted. Featured in a Socialinsider LinkedIn carousel article (2026-08-31). (watched)",
+      "tags": [
+        "employee-voice",
+        "document-post",
+        "numbers"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "canva-trends-spotted-carousel",
+      "name": "Canva 'Trends Spotted (May)' Instagram carousel",
+      "maker": "Canva",
+      "url": "https://www.instagram.com/p/DX4xRDSD3fz/",
+      "platform": "Instagram",
+      "format": "carousel",
+      "year": 2026,
+      "posted": "2026-05-03",
+      "types": [
+        "saas"
+      ],
+      "move": "Slide one is a magazine contents page: five numbered trend names with a small template thumbnail each, so the swipe promise is visible before swiping",
+      "phrasing": "Huge condensed 'TRENDS SPOTTED' with '(<Month>)' in parentheses, numbered list 01-05 of 2-3 word trend names, footer 'SWIPE TO LEARN MORE'; caption not readable logged out",
+      "image": "https://www.instagram.com/p/DX4xRDSD3fz/media/?size=l",
+      "evidence": "checked 2026-12-05; post exists (public media endpoint serves slide one; date decoded from post code 2026-05-03). Listed by Sprout Social in its carousel examples (updated 2026-05-15). Caption, likes and other slides not visible without login. Slide one viewed. (watched)",
+      "tags": [
+        "listicle",
+        "carousel-story",
+        "contents-slide"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "frank-body-routine-carousel",
+      "name": "Frank Body skin barrier routine Instagram carousel",
+      "maker": "Frank Body",
+      "url": "https://www.instagram.com/p/DYRQpK4k9Is/",
+      "platform": "Instagram",
+      "format": "carousel",
+      "year": 2026,
+      "posted": "2026-05-13",
+      "types": [
+        "ecommerce",
+        "consumer-brand"
+      ],
+      "move": "Slide one is a four-panel grid of hands applying each product in order on a blue background, so the whole routine reads before the step-by-step slides",
+      "phrasing": "Slide-one label in quotes as the customer's own words, '\"I need to <goal>\" routine.', white pill over the grid, under 10 words; caption not readable logged out",
+      "image": "https://www.instagram.com/p/DYRQpK4k9Is/media/?size=l",
+      "evidence": "checked 2026-12-05; post exists (public media endpoint serves slide one; date decoded from post code 2026-05-13). Sprout Social (2026-05-15) cites it as a shower-to-post-shower step-by-step routine carousel. Caption and counts not visible without login. Slide one viewed. (watched)",
+      "tags": [
+        "tutorial",
+        "routine",
+        "product-shot"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "colourpop-digicam-carousel",
+      "name": "ColourPop brush reveal Instagram carousel",
+      "maker": "ColourPop Cosmetics",
+      "url": "https://www.instagram.com/p/DXuTa95G81N/",
+      "platform": "Instagram",
+      "format": "carousel",
+      "year": 2026,
+      "posted": "2026-04-29",
+      "types": [
+        "ecommerce",
+        "consumer-brand"
+      ],
+      "move": "Shows the new brush on the screen of a silver 2000s point-and-shoot held against pink: product shot framed inside a nostalgic object, benefits written around it",
+      "phrasing": "Small serif benefit lines of 3-5 words placed around the object, 'Ultra-fine synthetic bristles', 'Blends without patchiness'; no headline; caption not readable logged out",
+      "image": "https://www.instagram.com/p/DXuTa95G81N/media/?size=l",
+      "evidence": "checked 2026-12-05; post exists (public media endpoint serves slide one; date decoded from post code 2026-04-29). Sprout Social (2026-05-15) cites ColourPop carousels as collection reveals, one product per slide. Caption and counts not visible without login. Slide one viewed. (watched)",
+      "tags": [
+        "product-shot",
+        "y2k-prop",
+        "collection-reveal"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "stronger-gymapp-two-slide-slideshow",
+      "name": "Stronger gym app two-slide TikTok slideshow",
+      "maker": "Stronger (workout app, founder Jack)",
+      "url": "https://www.tiktok.com/@stronger_gymapp/photo/7584849994226683158",
+      "platform": "TikTok",
+      "format": "carousel",
+      "year": 2025,
+      "posted": "2025-12-17",
+      "types": [
+        "mobile-app"
+      ],
+      "move": "Two-slide photo post: slide one a before photo with a text hook, slide two the after; the app only appears in the handle and hashtags, posted almost daily from the same template",
+      "phrasing": "Slide-one hook pattern 'before and after <time> of <effort>' in lowercase; caption 3-6 lowercase words, 'got a bit busy with it', then #GymTok #strongerapp #workoutapp, no CTA",
+      "evidence": "checked 2026-12-05; TikTok page data: 2025-12-17, 2 images, 36.1M plays, 381.4K likes, 13,652 saves. Virlo (updated 2026-11-19) names it the top post among 117 viral slideshows. Same template in Nov-Dec 2026 drew 444 to 40,700 plays per post, so it decays. (from title and caption; watch before relying on it)",
+      "tags": [
+        "before-after",
+        "slideshow",
+        "template-repeat"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "pine-computer-launch-thesis",
+      "name": "Pine Computer launch tweet: AI is already smart enough",
+      "maker": "Pine (Stanley Wei, founder)",
+      "url": "https://x.com/StanleyWei4748/status/2108588887790784897",
+      "platform": "X",
+      "format": "post",
+      "year": 2026,
+      "posted": "2026-10-09",
+      "types": [
+        "ai-app"
+      ],
+      "move": "States a contrarian thesis about the whole field before naming the product, so the launch reads as an argument with a 103-second film attached",
+      "phrasing": "Opener '<Field> is already smart enough.' alone; one problem line; flip '<Field> doesn't need <A>. It needs <B>.'; close 'Today we're releasing <Name>' plus link. 4 blank-line blocks, no numbers, no ask",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2108588469874487296/img/zWUTDGWBuuRO8WMf.jpg",
+      "evidence": "checked 2026-12-05; X oEmbed confirms post by Stanley Wei; X embed data: posted 2026-10-09, 7,988 likes, 572 replies, 103 s video. Doomers AI launch page reports 24.3M views and says the agency ran the launch, so reach was not purely organic. (from title and caption; watch before relying on it)",
+      "tags": [
+        "launch-video",
+        "contrarian-hook",
+        "ai-launch"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "conductor-is-back-reversal",
+      "name": "Conductor is back: founder reverses shutdown",
+      "maker": "Conductor (Charlie Holtz, founder)",
+      "url": "https://x.com/charlieholtz/status/2120973052024598620",
+      "platform": "X",
+      "format": "post",
+      "year": 2026,
+      "posted": "2026-11-12",
+      "types": [
+        "devtool",
+        "ai-app"
+      ],
+      "move": "Reverses its own shutdown announcement in public and owns the mistake with a joke, turning a retraction into a relaunch",
+      "phrasing": "Caps header 'Announcement: <PRODUCT> IS BACK'; three one-line blocks; joke 'Reports of our death have been greatly exaggerated (by us)'; dated promise 'updates will resume next week'; no numbers, no link CTA",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2120971068974493696/img/4qSZCzXf5ggsZjbL.jpg",
+      "evidence": "checked 2026-12-05; X oEmbed confirms post by Charlie Holtz; X embed data: posted 2026-11-12, 1,517 likes, 300 replies, short video attached. Shared to Hacker News as 'Announcement: Conductor Is Back' (37 points, HN Algolia). (from title and caption; watch before relying on it)",
+      "tags": [
+        "comeback",
+        "self-deprecating",
+        "founder-post"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "kimi-k3-pauses-subscriptions",
+      "name": "Kimi K3 pauses new subscriptions after demand spike",
+      "maker": "Moonshot AI (Kimi)",
+      "url": "https://x.com/Kimi_Moonshot/status/2078855608565207130",
+      "platform": "X",
+      "format": "post",
+      "year": 2026,
+      "posted": "2026-07-19",
+      "types": [
+        "ai-app"
+      ],
+      "move": "Turns a capacity limit into social proof: pauses new subscriptions and says demand outran the GPUs, protecting existing subscribers",
+      "phrasing": "Opener '<Product> has received far more love than we expected' plus a resource joke ('our GPUs are feeling it'); number second ('Over the past 48 hours'); then reason, what pauses, who is protected; no CTA",
+      "evidence": "checked 2026-12-05; X oEmbed confirms post by Kimi.ai; X embed data: posted 2026-07-19, 37,944 likes, 1,517 replies (long-form note). Shared to Hacker News, 284 points (HN Algolia). (from title and caption; watch before relying on it)",
+      "tags": [
+        "scarcity",
+        "capacity-pause",
+        "ai-launch"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "openai-gpt-5-6-sol-launch-teaser",
+      "name": "OpenAI: GPT-5.6 Sol launches publicly this Thursday",
+      "maker": "OpenAI",
+      "url": "https://x.com/OpenAI/status/2074704958419792299",
+      "platform": "X",
+      "format": "post",
+      "year": 2026,
+      "posted": "2026-07-08",
+      "types": [
+        "ai-app"
+      ],
+      "move": "Names the launch weekday a few days ahead and widens preview access in the same post, so the teaser carries something usable now",
+      "phrasing": "Two lines: '<Product>, along with <B> and <C>, will launch publicly this <weekday>.' then 'We're expanding <access> globally now.' plus link and image; weekday not date, no adjectives, no ask",
+      "image": "https://pbs.twimg.com/media/HMrU7U7bwAEO8yf.jpg",
+      "evidence": "checked 2026-12-05; X oEmbed confirms post by OpenAI; X embed data: posted 2026-07-08, 46,751 likes, 2,409 replies. Shared to Hacker News, 235 points (HN Algolia). (from title and caption; watch before relying on it)",
+      "tags": [
+        "teaser",
+        "date-anchor",
+        "ai-launch"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "openrouter-google-passes-anthropic-data-post",
+      "name": "OpenRouter: users spent more on Google than Anthropic",
+      "maker": "OpenRouter",
+      "url": "https://x.com/OpenRouter/status/2127441848339988867",
+      "platform": "X",
+      "format": "post",
+      "year": 2026,
+      "posted": "2026-11-30",
+      "types": [
+        "devtool",
+        "ai-app"
+      ],
+      "move": "Turns its own platform spend data into news (a first-time-this-year flip between two model makers) and attaches a try-it link for the winner",
+      "phrasing": "Data lead 'Yesterday, <users> spent more on <A> than <B>' plus 'for the first time in <year>'; line 2 ranks the winner; soft CTA 'If you'd like to try <model>, you can get started here' plus chart; 3 short paragraphs",
+      "image": "https://pbs.twimg.com/media/HYYxFAeaoAAqqzK.png",
+      "evidence": "checked 2026-12-05; X oEmbed confirms post by OpenRouter; X embed data: posted 2026-11-30, 6,168 likes, 323 replies, chart image. Shared to Hacker News, 47 points (HN Algolia). (from title and caption; watch before relying on it)",
+      "tags": [
+        "data-post",
+        "milestone",
+        "cta-link"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "simpsoka-embroidery-progress-update",
+      "name": "Subscription-free embroidery software progress clip",
+      "maker": "Kath Korevec (simpsoka)",
+      "url": "https://x.com/simpsoka/status/2115254318161182876",
+      "platform": "X",
+      "format": "post",
+      "year": 2026,
+      "posted": "2026-10-28",
+      "types": [
+        "open-source",
+        "creator"
+      ],
+      "move": "Posts short progress clips for followers of a side project; two weeks later a Show HN links back to this post and hits 743 points",
+      "phrasing": "Opener 'For those following along, here's an update to my <project>.'; verdict 'It works surprisingly well!'; teaser '<Next thing> next.' Three sentences, 136 characters, 8 s vertical clip plus photo, no CTA",
+      "image": "https://pbs.twimg.com/media/HVrkjgOa4AAn7aa.jpg",
+      "evidence": "checked 2026-12-05; X oEmbed confirms post by Kath Korevec; X embed data: posted 2026-10-28, 1,518 likes, 8 s video plus photo. The Show HN post 50470488 (743 points) links to this tweet. (from title and caption; watch before relying on it)",
+      "tags": [
+        "build-in-public",
+        "progress-update",
+        "cross-post"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "levelsio-x-revenue-ledger-aug-2026",
+      "name": "levelsio: new record X revenue ledger",
+      "maker": "Pieter Levels (levelsio)",
+      "url": "https://x.com/levelsio/status/2088427441169584258",
+      "platform": "X",
+      "format": "post",
+      "year": 2026,
+      "posted": "2026-08-15",
+      "types": [
+        "creator",
+        "saas"
+      ],
+      "move": "Publishes an itemized income ledger with a summed total, so the record claim is backed by line items, not one screenshot",
+      "phrasing": "Line 1 '<emoji> New record!'; line 2 'My <source> revenue is ~$<n> this month'; one ledger line per source '$<n> <source>'; '=$<total>' sum line; then a comparison sentence. Numbers lead every line",
+      "image": "https://pbs.twimg.com/media/HPuVnyFW8AALsQe.png",
+      "evidence": "checked 2026-12-05; X oEmbed confirms post by @levelsio; X embed data: posted 2026-08-15, 1,569 likes, 120 replies, 3 images. His later 'Passed $10M/y' post (2026-09-23) drew 8,217 likes. (from title and caption; watch before relying on it)",
+      "tags": [
+        "numbers",
+        "build-in-public",
+        "ledger"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "deepseek-v4-1-flash-launch-thread",
+      "name": "DeepSeek-V4.1-Flash launch thread",
+      "maker": "DeepSeek",
+      "url": "https://x.com/deepseek_ai/status/2097930608790167907",
+      "platform": "X",
+      "format": "post",
+      "year": 2026,
+      "posted": "2026-09-10",
+      "types": [
+        "ai-app",
+        "open-source"
+      ],
+      "move": "Launches a model as a numbered thread: tweet one carries the name, a three-adjective promise, two what-it-is bullets and a chart",
+      "phrasing": "Tweet 1 'Introducing <Model>: smarter, faster, more efficient.'; two bullet lines (what it is; what it's built for); '1/6' counter tells readers more follows; no CTA in tweet 1",
+      "image": "https://pbs.twimg.com/media/HR1UyHiaAAAtpqw.jpg",
+      "evidence": "checked 2026-12-05; X oEmbed confirms post by DeepSeek; X embed data: posted 2026-09-10, 28,724 likes, 1,104 replies, marked 1/6. Shared to Hacker News, 1,016 points (HN Algolia). Only tweet 1 read. (from title and caption; watch before relying on it)",
+      "tags": [
+        "thread",
+        "ai-launch",
+        "numbered-thread"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "qwen-3-8-open-weights-promise-kept",
+      "name": "Qwen3.8 open weights: we promised",
+      "maker": "Alibaba Qwen",
+      "url": "https://x.com/Alibaba_Qwen/status/2088280182356611304",
+      "platform": "X",
+      "format": "post",
+      "year": 2026,
+      "posted": "2026-08-14",
+      "types": [
+        "ai-app",
+        "open-source"
+      ],
+      "move": "Frames a release as keeping an earlier public promise, then lists specs as dash bullets that each carry one number",
+      "phrasing": "Callback opener 'We promised <thing>. Now, time to meet them!'; '<Model>:' label; dash bullets lead with the spec then the benefit ('With just 27B parameters, it outperforms...'); context numbers 262K and 1M; link plus chart",
+      "image": "https://pbs.twimg.com/media/HPsKxzsbQAAJa4d.jpg",
+      "evidence": "checked 2026-12-05; X oEmbed confirms post by Qwen; X embed data: posted 2026-08-14, 15,853 likes, 848 replies. Shared to Hacker News, 299 points (HN Algolia). (from title and caption; watch before relying on it)",
+      "tags": [
+        "promise-kept",
+        "ai-launch",
+        "open-weights"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "itchio-deleted-terabytes-ai-slop",
+      "name": "itch.io: just deleted a couple terabytes of AI slop",
+      "maker": "itch.io",
+      "url": "https://bsky.app/profile/itch.io/post/3mzev6ghw5s2x",
+      "platform": "Bluesky",
+      "format": "post",
+      "year": 2026,
+      "posted": "2026-11-03",
+      "types": [
+        "website",
+        "game"
+      ],
+      "move": "Announces a moderation sweep as an offhand one-liner that sides with its users against AI spam, and lets the policy detail follow in later posts",
+      "phrasing": "Eight words, casual past tense 'Just deleted a couple terabytes of <bad thing>' with lowercase 'ai slop'; one relieved emoji, no link, no CTA; policy and filter details come in separate follow-up posts the same day",
+      "evidence": "checked 2026-12-05; Bluesky public API (getPostThread): posted 2026-11-03, 29,372 likes, 4,897 reposts, 546 replies, 493 quotes; same-day follow-up on AI disclosure filters drew 6,632 likes. (from title and caption; watch before relying on it)",
+      "tags": [
+        "one-liner",
+        "brand-voice",
+        "stance"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "panic-big-walk-one-million",
+      "name": "Panic: one million of you bought Big Walk",
+      "maker": "Panic",
+      "url": "https://bsky.app/profile/panic.com/post/3msqlbv3qt22f",
+      "platform": "Bluesky",
+      "format": "post",
+      "year": 2026,
+      "posted": "2026-08-10",
+      "types": [
+        "game"
+      ],
+      "move": "Reports a sales milestone as thanks to players, naming the things fans made, with no store link or sales ask",
+      "phrasing": "Numbers lead 'In just <n> days, over <n> of you have bought <Game>' then a genre-and-hook clause; second paragraph lists fan acts ('your fanart, your streams'); close 'Thank you for playing.'; no link, no sales ask",
+      "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:aovrfhpsljqrvm4vd3yxpe4r/bafkreib24uq3bq6vs3wnshrjkuxpmwaryb3oiu6pflugyuexajwolbje4u",
+      "evidence": "checked 2026-12-05; Bluesky public API (getPostThread): posted 2026-08-10, 2,294 likes, 331 reposts, 29 replies, one image. Countdown posts before launch ('Big Walk. 2 Days.') drew 255 likes. (from title and caption; watch before relying on it)",
+      "tags": [
+        "milestone",
+        "thank-you",
+        "numbers"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "devolver-look-outside-platform-list",
+      "name": "Devolver: Look Outside on every platform, October 30",
+      "maker": "Devolver Digital",
+      "url": "https://bsky.app/profile/devolverdigital.com/post/3mykkgan24r2k",
+      "platform": "Bluesky",
+      "format": "post",
+      "year": 2026,
+      "posted": "2026-10-23",
+      "types": [
+        "game"
+      ],
+      "move": "Announces a multi-platform release date by repeating the game name once per platform, so the list itself carries the hype",
+      "phrasing": "Anaphora: '<Game> on <Platform>.' repeated on 4 lines, one platform each; blank line; 'All on <Month Day>.'; two emoji; no adjectives, no price, no link",
+      "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:ikcgqus5qu2o3gcjosb4fklu/bafkreidcimza4seuzi3aollytaddcpxymen2tedqtddsqkpwi7tqmqitx4",
+      "evidence": "checked 2026-12-05; Bluesky public API (getPostThread): posted 2026-10-23, 2,086 likes, 637 reposts, 56 replies, 103 quotes, one image. Top-liked post on the Devolver account since June 2026. (from title and caption; watch before relying on it)",
+      "tags": [
+        "release-date",
+        "anaphora",
+        "platform-list"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "show-hn-bowling-center-esp32",
+      "name": "Show HN: replaced a $120k bowling system with $1,600 in ESP32s",
+      "maker": "section33 (SRE and bowling center owner)",
+      "url": "https://news.ycombinator.com/item?id=48968606",
+      "platform": "Hacker News",
+      "format": "launch",
+      "year": 2026,
+      "posted": "2026-07-19",
+      "types": [
+        "local-business",
+        "devtool"
+      ],
+      "move": "Puts the cost gap in the title (six-figure vendor system against a few thousand in parts) and opens the body with an odd personal fact",
+      "phrasing": "Title 'I replaced a $<big> <system> with $<small> in <parts>', both numbers in the title; body opens 'the only SRE on Earth with his own bowling center'; first person, story, then vendor prices, then the build",
+      "evidence": "checked 2026-12-05; HN Algolia item API: posted 2026-07-19, 2,935 points, 359 comments; top Show HN since June 2026 by points. (from title and caption; watch before relying on it)",
+      "tags": [
+        "numbers",
+        "show-hn",
+        "before-after"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "show-hn-embroidery-subscription-app",
+      "name": "Show HN: my $300 embroidery machine needed a subscription",
+      "maker": "Kath Korevec (simpsoka)",
+      "url": "https://news.ycombinator.com/item?id=50470488",
+      "platform": "Hacker News",
+      "format": "launch",
+      "year": 2026,
+      "posted": "2026-11-12",
+      "types": [
+        "open-source"
+      ],
+      "move": "Frames a hobby hack as revenge on a subscription paywall, names the device price, and uses the GitHub repo as the product page",
+      "phrasing": "Title 'My $<price> <device> needed a subscription, so I built my own app': pain clause, comma, fix clause; body is only a link to the earlier X progress post; no pitch, no CTA",
+      "evidence": "checked 2026-12-05; HN Algolia item API: posted 2026-11-12, 743 points, 260 comments; links github.com/simpsoka/zigzag and the 2026-10-28 X post. (from title and caption; watch before relying on it)",
+      "tags": [
+        "pain-first",
+        "show-hn",
+        "subscription-free"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "show-hn-subvocal-yc-launch",
+      "name": "Show HN: Subvocal, talk to your computer without making noise",
+      "maker": "The Subvocal Company (Aarush Yadav and Arnav, YC F26)",
+      "url": "https://news.ycombinator.com/item?id=50340088",
+      "platform": "Hacker News",
+      "format": "launch",
+      "year": 2026,
+      "posted": "2026-11-02",
+      "types": [
+        "ai-app"
+      ],
+      "move": "YC launch post that leads with names and batch, then tells the origin as a crude hackathon prototype that did not win but convinced them",
+      "phrasing": "Title '<Name> - <verb> without <cost>'; opens 'Hi HN, we're <A> and <B> from <Co> (YC <batch>).'; one-sentence what; demo video link; origin story; sensory first-success line; then why-it-works detail",
+      "evidence": "checked 2026-12-05; HN Algolia item API: posted 2026-11-02, 849 points, 393 comments; body links a YouTube demo and the company site. (from title and caption; watch before relying on it)",
+      "tags": [
+        "origin-story",
+        "show-hn",
+        "yc-launch"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "producthunt-dograh-open-source-vapi-alternative",
+      "name": "Dograh: the open source VAPI alternative",
+      "maker": "Dograh (Pritesh Kumar, maker)",
+      "url": "https://www.producthunt.com/products/dograh/launches/dograh-3",
+      "platform": "Product Hunt",
+      "format": "launch",
+      "year": 2026,
+      "posted": "2026-08-12",
+      "types": [
+        "open-source",
+        "ai-app",
+        "devtool"
+      ],
+      "move": "Positions against the category leader by name in the tagline, so the open source alternative is understood in five words",
+      "phrasing": "Tagline 'The open source <Incumbent> alternative'; maker comment opens '<Name> is an open source platform for <job>.'; proof as license, one-command install, no per-minute fee; ends asking for GitHub stars or feedback",
+      "evidence": "checked 2026-12-05; Product Hunt launch and product pages (read via WebFetch): 581 points, #1 of the day and #1 of the week (August 12, 2026), #3 of the month; 1.8K followers. og:image not readable. (from title and caption; watch before relying on it)",
+      "tags": [
+        "comparison",
+        "alternative-to",
+        "product-hunt"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "producthunt-beacon-sh-agent-memory",
+      "name": "beacon.sh: open-source self-improving memory for AI coding agents",
+      "maker": "Asymptote Labs (Justin D'Souza, maker)",
+      "url": "https://www.producthunt.com/products/asymptotelabs/launches/beacon-sh",
+      "platform": "Product Hunt",
+      "format": "launch",
+      "year": 2026,
+      "posted": "2026-11-02",
+      "types": [
+        "devtool",
+        "open-source",
+        "ai-app"
+      ],
+      "move": "Packs license, mechanism and audience into one noun-phrase tagline; maker comment sells value that compounds with use",
+      "phrasing": "Tagline '<License> <mechanism> <noun> for <audience>', 7 words, no verb; maker line 'makes your coding agents smarter the more you use them'; names 20+ supported tools; CTA 'free to start' plus GitHub link",
+      "evidence": "checked 2026-12-05; Product Hunt launch and product pages (read via WebFetch): 621 points, about 163 comments (unlabelled count), #1 of the day, week (November 2, 2026) and month (November 2026); 1.3K followers. og:image not readable. (from title and caption; watch before relying on it)",
+      "tags": [
+        "category-line",
+        "open-source",
+        "product-hunt"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "producthunt-dev-null-built-live",
+      "name": "/dev/null: a social network for devs, built live in two days",
+      "maker": "/dev/null (Nuno Maduro, Brent Roose, Matthieu Napoli, Pauline Vos)",
+      "url": "https://www.producthunt.com/products/dev-null/launches/dev-null",
+      "platform": "Product Hunt",
+      "format": "launch",
+      "year": 2026,
+      "posted": "2026-10-20",
+      "types": [
+        "website",
+        "open-source"
+      ],
+      "move": "Launches a project built live on stream in two days, so the Product Hunt page is the sequel to a public build people already watched",
+      "phrasing": "Lowercase 5-word tagline 'a social network for devs'; maker comment opens 'Wild 48 hours. Still processing it, to be honest.'; short candid blocks, no bullets; ends on a belief line, not an ask",
+      "evidence": "checked 2026-12-05; Product Hunt product and launches pages (read via WebFetch): 549 points, #1 of the day and #1 of the week (October 20, 2026), #3 of the month; overview says it was built in public from a JetBrains office on 2026-10-15. og:image not readable. (from title and caption; watch before relying on it)",
+      "tags": [
+        "build-in-public",
+        "lowercase",
+        "product-hunt"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "kickstarter-double-fine-amnesia-fortnight-2026",
+      "name": "Amnesia Fortnight 2026, Indie Reboot",
+      "maker": "Double Fine and 2 Player Productions",
+      "url": "https://www.kickstarter.com/projects/doublefine/amnesia-fortnight-2026-indie-reboot",
+      "platform": "Kickstarter",
+      "format": "launch",
+      "year": 2026,
+      "posted": "2026-08-31",
+      "types": [
+        "game"
+      ],
+      "move": "Backers vote on 26 pitches, extra voting power is sold as a tier, and a joke $100M stretch goal promises a cult sequel",
+      "phrasing": "Blurb '<Studio> Game Jam, Documentary, and Kickstarter Campaign'; tiers escalate 'I <heart> <Studio>' to 'I Really <heart>' to 'I'm Rich and I <heart>'; vote tier 'Thumb on the Scale'; stretch goal ends 'Yes, really.'",
+      "image": "https://i.kickstarter.com/assets/054/975/957/e0149dbe1467959b000d94c9a99b7bbe_original.png?anim=false&fit=cover&gravity=auto&height=873&origin=ugc&q=92&v=1788356960&width=1552&sig=pALin5ir%2FdHvtKyqxE2BAZZxNxJwUxH6iOen0FuXQcM%3D",
+      "evidence": "checked 2026-12-05; live page returns 403, read the Wayback snapshot of 2026-10-26: successful, $680,596 pledged of $400,000 goal, 8,377 backers, Aug 31 to Sep 30 2026, Project We Love; og:image from that snapshot loads live. $100M Brutal Legend 2 goal per Shacknews. (from title and caption; watch before relying on it)",
+      "tags": [
+        "tier-names",
+        "fan-vote",
+        "stretch-goal"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "kickstarter-dropout-game-changer-home-edition",
+      "name": "Game Changer: Home Edition",
+      "maker": "Dropout (Sam Reich)",
+      "url": "https://www.kickstarter.com/projects/dropout/game-changer-home-edition",
+      "platform": "Kickstarter",
+      "format": "launch",
+      "year": 2026,
+      "posted": "2026-05-05",
+      "types": [
+        "game",
+        "creator"
+      ],
+      "move": "Turns the show's core premise into the product blurb, so fans recognise the game from one line; the $40,000 goal fell in under 12 hours",
+      "phrasing": "Blurb '<Adjective> <genre> where the rules change every round.' then 'Coming soon to your home.' Two sentences, 15 words; tiers named as plain objects ('Cheater's Bell', 'Expansion: Shenanigans'); host-perk tiers at the top",
+      "image": "https://i.kickstarter.com/assets/053/996/838/fac4dd32c5e18ba7e944f48d8e9bbd96_original.png?anim=false&fit=cover&gravity=auto&height=873&origin=ugc&q=92&v=1780636183&width=1552&sig=mEG6zomcBcoNT7IDuIm0YkOEECCW3Z1nM8CretvX%2BhI%3D",
+      "evidence": "checked 2026-12-05; live page returns 403, read the Wayback snapshot of 2026-11-09: successful, $7,046,074 pledged of $40,000 goal, 49,196 backers, May 5 to Jun 6 2026; og:image from that snapshot loads live. Goal met in under 12 hours per Tubefilter. Earlier 2026. (from title and caption; watch before relying on it)",
+      "tags": [
+        "premise-tagline",
+        "fandom",
+        "tier-names"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "substack-you-told-us-heres-the-dial",
+      "name": "Substack: You told us you wanted more control. Here's the dial.",
+      "maker": "Substack (On Substack)",
+      "url": "https://on.substack.com/p/you-told-us-you-wanted-more-control",
+      "platform": "Substack",
+      "format": "post",
+      "year": 2026,
+      "posted": "2026-10-14",
+      "types": [
+        "website",
+        "creator"
+      ],
+      "move": "Frames a feature launch as the answer to reader requests, then backs the product philosophy with platform numbers and concrete feed examples",
+      "phrasing": "Headline 'You told us you wanted <X>. Here's the <metaphor>.'; first line 'Today, we're launching <feature>: a set of dials that put you in charge'; proof numbers mid-post; reader questions 'Feel like snoozing politics for a week?'",
+      "image": "https://substackcdn.com/image/fetch/$s_!4LM4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbd5dfcb1-aa68-4352-acd8-9dae73702657_2048x1196.png",
+      "evidence": "checked 2026-12-05; Substack post API: posted 2026-10-14, 1,297 likes, 185 restacks, 490 words; cites nearly 800,000 paid and 80 million free subscriptions driven by the app in six months. (from title and caption; watch before relying on it)",
+      "tags": [
+        "newsletter",
+        "user-voice",
+        "feature-launch"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "lenny-product-pass-35-tools",
+      "name": "Lenny's Newsletter: 35 premium tools free for a year",
+      "maker": "Lenny's Newsletter (Lenny Rachitsky)",
+      "url": "https://www.lennysnewsletter.com/p/35-premium-tools-free-for-a-yearnow",
+      "platform": "Substack",
+      "format": "post",
+      "year": 2026,
+      "posted": "2026-11-17",
+      "types": [
+        "creator",
+        "saas"
+      ],
+      "move": "Adds partners to a subscriber perk bundle and prices each tool in dollars, so the subscription looks small against the stacked value",
+      "phrasing": "Title '<n> premium tools free for a year, now with <5 brands>'; subtitle 'Over $<n> in value'; each partner '<Brand> ($<n> value): <one-line benefit>.'; price against value ($200 vs $37,062); CTA 'Unlock the Product Pass'",
+      "image": "https://substackcdn.com/image/fetch/$s_!_4Bo!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9e03312c-6e52-4564-9749-ae529a239aff_1456x970.png",
+      "evidence": "checked 2026-12-05; Substack post API: posted 2026-11-17, 235 likes, 21 comments, 1,758 words, audience everyone; states 35 products worth $41,428 for Insider and 22 worth $37,062 for Annual. (from title and caption; watch before relying on it)",
+      "tags": [
+        "newsletter",
+        "value-stack",
+        "numbers"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "rge-close-trial-do-one-thing",
+      "name": "Close trial onboarding: do one thing",
+      "maker": "Close",
+      "url": "https://reallygoodemails.com/emails/close-trial-onboarding-do-one-thing",
+      "platform": "email",
+      "format": "email",
+      "year": 2026,
+      "types": [
+        "saas"
+      ],
+      "move": "Trial onboarding that asks for exactly one action (import leads) and tells the reader to skip the settings",
+      "phrasing": "Subject 'Don't overthink your <Product> trial. Do one thing.'; preview 'Give it a list. That's the whole job today.'; first line 'You've got 14 days to see if <Product> is for you.'; CTA 'Add my first leads'; P.S. on setup time",
+      "image": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/close-trial-onboarding-do-one-thing.png",
+      "evidence": "checked 2026-12-05; Really Good Emails page and archived HTML read: published 2026-11-06 (submitted 2026-11-04), sent via Customer.io; categories Onboarding, Free Trial, SaaS. Send date not stated. (from title and caption; watch before relying on it)",
+      "tags": [
+        "onboarding",
+        "single-cta",
+        "one-thing"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "rge-chatgpt-work-launch",
+      "name": "Introducing ChatGPT Work",
+      "maker": "OpenAI (ChatGPT)",
+      "url": "https://reallygoodemails.com/emails/chatgpt-work-onboarding-launch",
+      "platform": "email",
+      "format": "email",
+      "year": 2026,
+      "types": [
+        "ai-app"
+      ],
+      "move": "Launches a new mode by contrasting it with the product the reader already uses, then gives two steps and sample prompts",
+      "phrasing": "Subject 'Introducing <Product>'; preview contrasts '<Old> helps you explore ideas... <New> can take action across your apps'; first line 'Need to get something done? Ask <Product> to help.'; CTA 'Try <Product>'; Step 1/Step 2",
+      "image": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/chatgpt-work-onboarding-launch.png",
+      "evidence": "checked 2026-12-05; Really Good Emails page and archived HTML read: published 2026-08-18, sent via SendGrid; categories Product Launch, Artificial Intelligence, Onboarding. Send date not stated. (from title and caption; watch before relying on it)",
+      "tags": [
+        "launch-email",
+        "comparison",
+        "ai-launch"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "rge-calendly-new-ai-products",
+      "name": "Meet the new Calendly",
+      "maker": "Calendly",
+      "url": "https://reallygoodemails.com/emails/calendly-new-ai-products-launch",
+      "platform": "email",
+      "format": "email",
+      "year": 2026,
+      "types": [
+        "saas",
+        "ai-app"
+      ],
+      "move": "Rebrand plus two AI products in one email: each product gets a name, a five-word promise and its own see-how button",
+      "phrasing": "Subject 'Meet the new <Brand>'; no separate preview text, so the H1 shows; first line '<Name>, we're introducing two new AI products'; pairs 'Meet <A>' plus 'Never take meeting notes again.'; CTAs 'See how <A> works'",
+      "image": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/calendly-new-ai-products-launch.png",
+      "evidence": "checked 2026-12-05; Really Good Emails page and archived HTML read: published 2026-11-17, sent via Braze; categories Product Launch, Artificial Intelligence, SaaS. Send date not stated. (from title and caption; watch before relying on it)",
+      "tags": [
+        "launch-email",
+        "meet-the",
+        "ai-launch"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "rge-lovable-apps-people-can-find",
+      "name": "Lovable: build apps that people can actually find",
+      "maker": "Lovable",
+      "url": "https://reallygoodemails.com/emails/lovable-ai-seo-product-update",
+      "platform": "email",
+      "format": "email",
+      "year": 2026,
+      "types": [
+        "ai-app",
+        "saas"
+      ],
+      "move": "Announces AI and SEO features as a fix for the reader's outcome (getting found), with three bold benefit heads and a price note on each",
+      "phrasing": "Subject 'Build apps that people can actually find'; preview 'Your app just got a lot easier to find.'; first line 'Building is just the beginning.'; three bold heads ('Discoverable by default.'), each states cost; CTA 'Start Building'",
+      "image": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/lovable-ai-seo-product-update.png",
+      "evidence": "checked 2026-12-05; Really Good Emails page and archived HTML read: published 2026-11-04, sent via Customer.io; categories Artificial Intelligence, Announcement, Product Update. Send date not stated. (from title and caption; watch before relying on it)",
+      "tags": [
+        "launch-email",
+        "benefit-headers",
+        "ai-launch"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "rge-wordpress-manage-site-from-chat",
+      "name": "WordPress.com: free until December, manage your site from a chat",
+      "maker": "WordPress.com (Automattic)",
+      "url": "https://reallygoodemails.com/emails/wordpress-com-ai-agent-integration",
+      "platform": "email",
+      "format": "email",
+      "year": 2026,
+      "types": [
+        "website",
+        "ai-app"
+      ],
+      "move": "Sells an AI agent integration by listing the chores it removes and giving four copy-paste prompts to try",
+      "phrasing": "Subject 'Free until <Month>: manage your <thing> from a chat'; preview slot holds a tracking code; first lines are chore fragments ('Changing a name on every page.'); twin CTAs 'Connect to <A>' and 'Connect to <B>'; 'try asking:' prompts",
+      "image": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/wordpress-com-ai-agent-integration.png",
+      "evidence": "checked 2026-12-05; Really Good Emails page and archived HTML read: published 2026-11-12 (submitted 2026-11-11); categories Artificial Intelligence, Free Trial, SaaS. Send date not stated. (from title and caption; watch before relying on it)",
+      "tags": [
+        "launch-email",
+        "prompt-examples",
+        "free-until"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "rge-bolt-welcome-1-of-4",
+      "name": "Bolt welcome: 1/4 Let's build",
+      "maker": "Bolt (StackBlitz)",
+      "url": "https://reallygoodemails.com/emails/bolt-welcome-onboarding",
+      "platform": "email",
+      "format": "email",
+      "year": 2026,
+      "types": [
+        "ai-app",
+        "devtool"
+      ],
+      "move": "Welcome email numbered 1/4 in the subject so the reader expects a short series, with one build button",
+      "phrasing": "Subject '1/4 Welcome to <Brand>. Let's build' numbers the series; preview 'Turn your idea into a working first version.'; first line 'Glad you're here.'; promise 'one description away from a working version'; single CTA 'Start Building'",
+      "image": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/bolt-welcome-onboarding.png",
+      "evidence": "checked 2026-12-05; Really Good Emails page and archived HTML read: published 2026-11-04, sent via Customer.io; categories Artificial Intelligence, Onboarding, Welcome. Send date not stated. (from title and caption; watch before relying on it)",
+      "tags": [
+        "welcome",
+        "numbered-series",
+        "single-cta"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "rge-savee-first-day-four-things",
+      "name": "Savee welcome: four things worth knowing",
+      "maker": "Savee (Andre)",
+      "url": "https://reallygoodemails.com/emails/savee-first-day-onboarding",
+      "platform": "email",
+      "format": "email",
+      "year": 2026,
+      "types": [
+        "website"
+      ],
+      "move": "Day-one welcome with four numbered tips, each a verb heading and two short lines, signed by a named person who invites replies",
+      "phrasing": "Subject 'Welcome to <Brand>'; preview and first line 'Four things worth knowing on your first day.'; 4 numbered verb heads, 2 short lines each; CTA 'Start browsing'; reply invite ends 'A real person reads it.'",
+      "image": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/savee-first-day-onboarding.png",
+      "evidence": "checked 2026-12-05; Really Good Emails page and archived HTML read: published 2026-11-25 (submitted 2026-11-24), sent via Amazon SES; categories Onboarding, Welcome, SaaS. Send date not stated. (from title and caption; watch before relying on it)",
+      "tags": [
+        "welcome",
+        "numbered-steps",
+        "founder-signoff"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "rge-riverside-free-account-closing",
+      "name": "Riverside: your free account closes on 13 December 2026",
+      "maker": "Riverside",
+      "url": "https://reallygoodemails.com/emails/riverside-free-account-closing-upgrade",
+      "platform": "email",
+      "format": "email",
+      "year": 2026,
+      "types": [
+        "saas"
+      ],
+      "move": "Free-plan sunset with a hard date in the subject and a short list of what paying unlocks",
+      "phrasing": "Subject 'Your free <Brand> account closes on <full date>'; preview 'Here's some of what you get when you upgrade.'; first line repeats the date and 'locked until you upgrade'; 4 'Label: benefit' bullets; CTA 'See plans'",
+      "image": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/riverside-free-account-closing-upgrade.png",
+      "evidence": "checked 2026-12-05; Really Good Emails page and archived HTML read: published 2026-11-13, sent via Customer.io, designed in Beefree; categories Free Trial, Upgrade, Reminder. Send date not stated. (from title and caption; watch before relying on it)",
+      "tags": [
+        "winback",
+        "deadline",
+        "sunset"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "rge-timeshifter-remember-no-jet-lag",
+      "name": "Timeshifter winback: remember arriving without jet lag?",
+      "maker": "Timeshifter",
+      "url": "https://reallygoodemails.com/emails/timeshifter-trial-winback-discount",
+      "platform": "email",
+      "format": "email",
+      "year": 2026,
+      "types": [
+        "mobile-app"
+      ],
+      "move": "Winback to a past trial user that recalls the result they already felt, then a dated 20% discount",
+      "phrasing": "Subject is a memory question 'Remember arriving without <pain>?'; preview is the offer '20% off 12 months of <plan>'; first line 'You've already tried <Product> once, on us'; CTA 'Subscribe and save 20%'; deadline under button",
+      "image": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/timeshifter-trial-winback-discount.png",
+      "evidence": "checked 2026-12-05; Really Good Emails page and archived HTML read: published 2026-09-22; Winback category; offer ends September 30, 2026; claims 1.7 million travelers. Send date not stated. (from title and caption; watch before relying on it)",
+      "tags": [
+        "winback",
+        "discount",
+        "memory-hook"
+      ],
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "rge-duolingo-ignored-30-days",
+      "name": "Duolingo winback: ignored for 30 days",
+      "maker": "Duolingo",
+      "url": "https://reallygoodemails.com/emails/duolingo-language-course-reminder",
+      "platform": "email",
+      "format": "email",
+      "year": 2026,
+      "types": [
+        "mobile-app"
+      ],
+      "move": "Winback that leads with the count of days and lessons as two blunt fragments, delivered in the mascot's voice",
+      "phrasing": "Subject 'Ignored for 30 days? That's cold.' (number, then joke); preview 'Duo is... not adjusting well'; first live line '30 days. 0 lessons.' as two number fragments; mascot guilt line; all-caps CTA 'GET BACK ON TRACK'",
+      "image": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/duolingo-language-course-reminder.png",
+      "evidence": "checked 2026-12-05; Really Good Emails page and archived HTML read: published 2026-08-11; Winback category; HTML title 'You asked me to remind you to practice Arabic'. Send date not stated. (from title and caption; watch before relying on it)",
+      "tags": [
+        "winback",
+        "numbers",
+        "mascot"
+      ],
+      "checked": "2026-12-05"
     }
   ]
 }

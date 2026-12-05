@@ -94,6 +94,10 @@ accent: #9a3f1c             override any of accent, paper, surface, ink, muted
   2024 to November 2025): median open 43.46%, click 2.09%; software 1.15%
   click, games 2.11%. Compare against your own list first.
 
+**So Claude:** reports clicks, replies and the asked-for action for every
+send, compares them with this list's own last five sends, and never calls an
+email a success on its open rate.
+
 ## Sequences
 
 Each email has one job and one button. Timing below is practice, not
@@ -131,6 +135,25 @@ its viral clips got a 28 percent click-through, against 1 percent or less on
 social
 ([How To Market A Game](https://howtomarketagame.com/2023/06/12/marketing-your-steam-game-before-you-have-a-steam-page-the-tiny-glade-story/)).
 Every video plan with a launch in it ends in an email capture.
+
+**So Claude:** writes the first live-text sentence as if it were the only
+line read, builds the welcome and onboarding automations before any one-off
+broadcast, and studies real emails from the corpus (`ums refs --format email
+--pick`) for the one move each makes before drafting.
+
+## Getting better from every send
+
+Before drafting, read `ums lessons` for this list: subject styles, lengths
+and send times it has already tested. After each send, once clicks have
+settled (two to three days is practice, not measured), record one lesson:
+the reference email the idea came from, what was sent, clicks and replies
+against the list's usual, the likely reason (marked as a guess when it is),
+and the rule for the next email. A subject-line pattern that lost twice is
+not used again for this list.
+
+**So Claude:** treats a borrowed email idea as a test, not a template. It
+keeps what this list answered and drops what it ignored, and says which
+lesson each draft follows.
 
 ## Deliverability
 

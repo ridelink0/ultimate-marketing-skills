@@ -76,6 +76,25 @@ otherwise, then writes a teardown for Claude to fill in: the first three
 seconds, cuts, captions, sound, proof, call to action, and the one move worth
 taking. It does the same to its own renders before you see them.
 
+References are pictures too. `ums refs --pick --look` takes three credited
+references that disagree, newest first, fetches each one's picture (a YouTube
+thumbnail, an email or store screenshot, a page's preview image) for private
+study, and tiles them into the same 3x3 sheet with an index of who made each
+one. A public video with no file is watched in the browser: nine screenshots,
+then `ums look <folder>` makes the sheet.
+
+## How it gets better
+
+Every reference teaches two things: the move worth taking, and how it talks,
+meaning the hook wording pattern, the on-screen text and the caption shape. Claude
+writes in the founder's voice and in the phrasing the current references for
+that format use, and never in a reference's own words. Then the numbers
+decide: after each week, every result becomes a lesson in `.ums/lessons.md`
+(`ums lessons add`, in five parts: the reference, what we tried, what
+happened, why, and the rule for next time), and every plan starts by reading
+them back (`ums lessons`). A rule measured on your account outranks any
+reference.
+
 ## From your phone: Claude Duet and Remote Control
 
 Run `claude remote-control` in the project folder once. Then Claude Duet, the
@@ -226,9 +245,10 @@ so a link cannot enter a reference without entering the credits.
 The reference corpus (`skills/ultimate-marketing-skills/data/corpus.json`)
 stores, for each real example, its name, maker, link, platform, year, the
 project types it fits, what was checked and when, and the one move worth
-taking from it. `ums refs` queries it by format, type and words, so Claude
-looks at something real before it writes. It copies nothing: no video, image,
-audio or copy. An entry is removed on request from its owner; open an issue
+taking from it and how it talks. `ums refs` queries it by format, type and
+words, newest first, so Claude looks at something real before it writes. It
+stores no video, image, audio or copy, only links; pictures fetched by
+`--look` stay on your machine for study. An entry is removed on request from its owner; open an issue
 naming the link. The plugin's MIT licence covers the plugin's own files only.
 
 ## Built on the work of

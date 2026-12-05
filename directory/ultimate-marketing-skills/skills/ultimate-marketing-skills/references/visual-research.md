@@ -32,6 +32,11 @@ For each of 10 to 20 examples, save the screenshot to `.ums/research/` as
 - The hook in words.
 - How long it has been running (long-running ads are the ones that pay).
 - The format: UGC, demo, slideshow, talking head, gameplay.
+- The one move worth taking, in your own words, and what not to copy.
+
+**So Claude:** writes the move, not a description. "Shows the finished meal
+before the recipe" can be used; "nice food video" cannot. It saves the move
+with the credit so the idea can be traced back later.
 
 Then make a contact sheet of the stills for a single look:
 `ums video sheet` works on any video; for still screenshots, Ultimate
@@ -46,6 +51,9 @@ every image kept.
 - Controlled evidence on faces, text on thumbnails, colour, and UGC versus
   polished was not found in primary sources. Test it on your own account
   instead of trusting a blog.
+
+**So Claude:** treats every visual rule it cannot source as a test to run, and
+records the answer with `ums lessons add` once the account has shown it.
 
 ## Photos and carousels
 
@@ -74,11 +82,25 @@ PowerReviews' data
 ([PowerReviews](https://www.powerreviews.com/how-ugc-impacts-conversion-2023/));
 use them only with the customer's permission.
 
+**So Claude:** proposes a 4:5 carousel when the idea is a list, a set of
+steps or a before and after, puts the payoff on slide one, and keeps a video
+for anything that moves.
+
 ## Turning research into a brief
 
 `board.md` ends with three hooks to test, each pointing to the examples that
 suggested it, and one thing every competitor does that you will not do.
 That brief feeds the storyboard (`video.md`) and the calendar.
+
+Before writing it, read `ums lessons`: a hook style this account already
+tested and lost with is not one of the three, however often competitors use
+it. After the posts run, each hook gets a lesson (the example it came from,
+what was posted, the number, the rule), and the next board starts from the
+winners.
+
+**So Claude:** looks at three examples that disagree (`ums refs --pick`)
+rather than ten that agree, and never calls a hook proven because many
+competitors use it. Proven means it won on this account.
 
 ## Store art
 

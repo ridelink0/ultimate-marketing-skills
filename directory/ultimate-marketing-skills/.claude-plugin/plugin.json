@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
   "name": "ultimate-marketing-skills",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Ultimate Marketing Skills, directory edition. Social-first marketing for apps, games, websites, SaaS and local businesses: an advisor that picks the tactic ladder for the project type, hours and budget, platform limits with their sources, short-form video storyboards and shot lists, ad-library research, copy that does not read as AI-written, and four autonomy modes with an approval rule for every post. Markdown and JSON only: no hooks, no scripts. The full edition, with the ffmpeg video engine, the queue and API publishing, is on GitHub.",
   "author": {
     "name": "Gev",

@@ -32,14 +32,24 @@ Make the files, then say what you made and where in two sentences.
    `order`, keep the tactics that fit the hours and budget, and give each its
    evidence label (measured, reported, practice). Never present reported or
    practice advice as measured.
-3. Research the category on the official ad libraries
+3. Read `.ums/lessons.md` if it exists: what this account already measured
+   wins. Then pick three references from `data/corpus.json` for the project
+   type and format that disagree (different makers, different moves), newest
+   first. Open each one's `image` or `url` in the browser and look before
+   writing anything about it; note its `move` and its `phrasing` (how it
+   talks). Research the category on the official ad libraries
    (`references/visual-research.md`).
 4. Plan two weeks in `.ums/calendar.md`: one idea per post, platform, format, hook.
-5. Write each post and check it against `data/platforms.json` (length unit,
-   hashtags, links) and `data/copy-tells.json`.
+5. Write each post in the founder's voice and in the phrasing pattern of the
+   references (`references/copy.md`), never a reference's own words, and
+   check it against `data/platforms.json` (length unit, hashtags, links) and
+   `data/copy-tells.json`.
 6. For video, write the storyboard and shot list (`references/video.md`).
 7. Show the person the batch. Publish nothing yourself; for assisted
    publishing follow `references/chrome.md` and stop before the final button.
+8. A week later, write each result into `.ums/lessons.md`: the reference,
+   what was tried, the number against the account's usual, why, and the rule
+   for next time (`references/measure.md`).
 
 ## References
 
@@ -51,7 +61,7 @@ Make the files, then say what you made and where in two sentences.
 | `references/platforms.md` | how each feed distributes |
 | `references/video.md` | how video wins now, watching references, storyboards, sound |
 | `references/visual-research.md` | ad libraries and boards |
-| `references/copy.md` | voice and the copy tells |
+| `references/copy.md` | voice, phrasing from references, the copy tells |
 | `references/chrome.md` | assisted publishing in a browser |
 | `references/compliance.md` | disclosure, reviews, music, email |
 | `references/search.md` | search and AI answers |

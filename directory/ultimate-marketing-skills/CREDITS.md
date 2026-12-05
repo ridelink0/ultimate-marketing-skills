@@ -76,13 +76,13 @@ cites a link that is not credited here.
 - [Descript](https://api.descript.com/v2/mcp) - official - text-based editing of talking-head and demo videos; publishing through the UMS queue
 - [TwelveLabs Jockey](https://mcp.twelvelabs.io/jockey/mcp) - official - searching and summarising a library of long videos
 
-## Sources (693)
+## Sources (727)
 
 Evidence labels: verified (read on the platform's or regulator's own page),
 measured (a dataset with a stated sample), reported (a team's own claim),
 practice (advice without data).
 
-### Video (162)
+### Video (169)
 
 - [Add a related video to your Shorts](https://support.google.com/youtube/answer/14075157) - YouTube Help, verified, checked 2026-12-04
 - [AI Shorts increase retention and watch time](https://virvid.ai/blog/ai-shorts-increase-retention-watch-time) - Virvid, practice, checked 2026-12-04
@@ -118,14 +118,17 @@ practice (advice without data).
 - [Hommy-master/capcut-mate](https://github.com/Hommy-master/capcut-mate) - Hommy-master, verified, checked 2026-12-04
 - [How captions and transcripts increase engagement](https://www.3playmedia.com/blog/how-captions-transcripts-increase-engagement-with-videos/) - 3Play Media, measured, checked 2026-12-04
 - [How Duolingo went viral on TikTok](https://www.techradar.com/features/how-duolingo-went-viral-on-tiktok-to-millions-of-users) - TechRadar, practice, checked 2026-12-04
+- [How Horses Of Hoofprint Bay rode a niche to 50k sales](https://newsletter.gamediscover.co/p/how-horses-of-hoofprint-bay-rode) - GameDiscoverCo (Simon Carless), reported, checked 2026-12-05
 - [How long are TikTok videos](https://www.androidauthority.com/howlong-are-tiktok-videos-3163309) - Android Authority, practice, checked 2026-12-04
 - [How long should Instagram Reels be](https://buffer.com/resources/instagram-reels-length) - Buffer, measured, checked 2026-12-04
 - [How often should you post on TikTok](https://buffer.com/resources/how-often-should-you-post-on-tiktok/) - Buffer, measured, checked 2026-12-04
 - [HUANGCHIHHUNGLeo/claude-real-video](https://github.com/HUANGCHIHHUNGLeo/claude-real-video) - HUANGCHIHHUNGLeo, verified, checked 2026-12-04
 - [Increase audience retention on YouTube](https://vidiq.com/blog/post/increase-audience-retention-youtube/) - vidIQ, practice, checked 2026-12-04
+- [Instagram App Marketing: How Trial Reels Turned 3.7M Views Into 3x MRR](https://postiz.com/blog/instagram-app-marketing-trial-reels) - Postiz, practice, checked 2026-12-05
 - [Instagram extends Reels duration from 90 seconds to 3 minutes](https://www.deccanherald.com/technology/instagram-extends-reels-duration-from-90-seconds-to-3-minutes-3363553) - Deccan Herald, practice, checked 2026-12-04
 - [Instagram officially expands Reels length to 3 minutes](https://www.socialmediatoday.com/news/instagram-officially-expands-reels-length-to-3-minutes/737766/) - Social Media Today, practice, checked 2026-12-04
 - [Instagram Reels length](https://socialinsider.io/blog/instagram-reels-length/) - Socialinsider, measured, checked 2026-12-04
+- [Instagram Trial Reels Study: What We Learned after a Trial Reel Hit 1 Million Views](https://www.kapwing.com/resources/instagram-trial-reels-study-what-we-learned-after-a-trial-reel-hit-1-million-views/) - Kapwing, measured, checked 2026-12-05
 - [Introducing the new Creator Rewards Program](https://newsroom.tiktok.com/introducing-the-new-creator-rewards-program?lang=en) - TikTok Newsroom, verified, checked 2026-12-04
 - [jdepoix/youtube-transcript-api](https://github.com/jdepoix/youtube-transcript-api) - jdepoix, verified, checked 2026-12-04
 - [jordanrendric/claude-video-vision](https://github.com/jordanrendric/claude-video-vision) - jordanrendric, verified, checked 2026-12-04
@@ -161,6 +164,7 @@ practice (advice without data).
 - [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) - OpenMontage Inc, verified, checked 2026-12-04
 - [opus-pro/opusclip-mcp](https://github.com/opus-pro/opusclip-mcp) - OpusClip, verified, checked 2026-12-04
 - [OpusClip API overview](https://help.opus.pro/api-reference/overview) - OpusClip, verified, checked 2026-12-04
+- [Ramp Tony Stock NYSE clipping campaign](https://contentrewards.com/c/campaigns/dcf13e71-d568-44a8-b5a8-687ae70afab4) - Content Rewards, verified, checked 2026-12-05
 - [redotvideo/revideo](https://github.com/redotvideo/revideo) - Revideo, verified, checked 2026-11-25
 - [Related videos traffic guide](https://blog.youtube/creator-and-artist-stories/youtube-related-videos-traffic-guide/) - YouTube Blog, verified, checked 2026-12-04
 - [Remotion License FAQ](https://www.remotion.dev/docs/license/faq) - Remotion, practice, checked 2026-12-04
@@ -173,6 +177,7 @@ practice (advice without data).
 - [renezander030/capcut-cli](https://github.com/renezander030/capcut-cli) - renezander030, verified, checked 2026-12-04
 - [ridelink0/video-watch](https://github.com/ridelink0/video-watch) - Ridelink, verified, checked 2026-12-04
 - [Screencast](https://playwright.dev/docs/api/class-screencast) - Playwright, verified, checked 2026-11-25
+- [Shoezone launches on TikTok Shop as retailer targets social-first growth](https://www.retailgazette.co.uk/blog/2026/05/shoezone-tiktok-shop-retailer-social-first-growth/) - Retail Gazette, reported, checked 2026-12-05
 - [Short-form retention benchmarks 2026](https://kineclip.com/blog/short-form-retention-benchmarks-2026/) - Kineclip, practice, checked 2026-12-04
 - [Short-form video statistics](https://www.socialinsider.io/blog/short-form-video-statistics/) - Socialinsider, measured, checked 2026-11-25
 - [Shotstack MCP server](https://shotstack.io/docs/guide/agents/mcp-server/) - Shotstack, verified, checked 2026-12-04
@@ -189,6 +194,7 @@ practice (advice without data).
 - [TikTok study 2026](https://metricool.com/tiktok-study/?dsktp=1) - Metricool, measured, checked 2026-12-04
 - [TikTok tests 60-minute uploads](https://techcrunch.com/2024/05/16/tiktok-upload-60-minute-videos) - TechCrunch, practice, checked 2026-12-04
 - [TikTok video length](https://metricool.com/tiktok-video-length/) - Metricool, practice, checked 2026-12-04
+- [Trial reels playbook (X article)](https://x.com/eglitisX/status/2125937729200685569) - Eglitis (@eglitisX) on X, practice, checked 2026-12-05
 - [twelvelabs-io/twelve-labs-claude-code-plugin](https://github.com/twelvelabs-io/twelve-labs-claude-code-plugin) - TwelveLabs, verified, checked 2026-12-04
 - [Understand three-minute YouTube Shorts](https://support.google.com/youtube/answer/15424877?hl=en) - YouTube Help, verified, checked 2026-12-04
 - [Upload YouTube Shorts](https://support.google.com/youtube/answer/12779649) - YouTube Help, verified, checked 2026-12-04
@@ -208,6 +214,7 @@ practice (advice without data).
 - [Vizard API supports the v2 AI clipping model](https://vizard.ai/blog/api-update-vizard-now-supports-the-v2-ai-clipping-model) - Vizard, practice, checked 2026-12-04
 - [Wellness brands dominate YouTube Shorts engagement](https://www.emarketer.com/content/emarketer-exclusive-data-shows-wellness-brands-dominate-youtube-shorts-engagement) - eMarketer, measured, checked 2026-12-04
 - [What makes viewers watch](https://clutch.co/resources/what-makes-viewers-watch) - Clutch, measured, checked 2026-12-04
+- [What's shaping the holiday season on TikTok Shop](https://newsroom.tiktok.com/whats-shaping-the-holiday-season-on-tiktok-shop?lang=en) - TikTok Newsroom, reported, checked 2026-12-05
 - [X is rolling out a dedicated vertical video feed](https://www.techcrunch.com/2025/01/20/x-is-rolling-out-a-dedicated-vertical-video-feed-for-us-users/) - TechCrunch, practice, checked 2026-12-04
 - [X startet Video-Tab neben Grok](https://onlinemarketing.de/social-media-marketing/x-startet-video-tab-neben-grok) - onlinemarketing.de, practice, checked 2026-12-04
 - [X's vertical video push](https://www.webpronews.com/xs-vertical-video-push-elon-musks-platform-goes-all-in-on-a-tiktok-style-future/) - WebProNews, practice, checked 2026-12-04
@@ -292,7 +299,7 @@ practice (advice without data).
 - [YouTube demystifies the Shorts algorithm](https://techcrunch.com/2023/08/25/youtube-demystifies-the-shorts-algorithm-views-and-answers-other-creator-questions/) - TechCrunch, practice, checked 2026-12-04
 - [YouTube Shorts algorithm](https://buffer.com/resources/youtube-shorts-algorithm/) - Buffer, practice, checked 2026-12-04
 
-### Photos and images (48)
+### Photos and images (56)
 
 - [20-item limit for carousels on Threads](https://metricool.com/20-limit-carousels-on-threads/) - Metricool, practice, checked 2026-12-04
 - [Add preview assets to showcase your app](https://support.google.com/googleplay/android-developer/answer/9866151?hl=en) - Google Play Console Help, verified, checked 2026-12-04
@@ -301,11 +308,15 @@ practice (advice without data).
 - [Bluesky now supports better quality photos](https://techcrunch.com/2026/04/23/bluesky-now-supports-better-quality-photos/) - TechCrunch, practice, checked 2026-12-04
 - [canva-sdks/canva-skills](https://github.com/canva-sdks/canva-skills) - Canva, verified, checked 2026-12-04
 - [Carousels dominate LinkedIn](https://marketing4ecommerce.net/en/carousels-dominate-linkedin/) - Marketing4eCommerce, measured, checked 2026-12-04
+- [Document Ads Specifications](https://business.linkedin.com/advertise/ads/sponsored-content/document-ads/specs) - LinkedIn Marketing Solutions, verified, checked 2026-12-05
 - [figma/mcp-server-guide](https://github.com/figma/mcp-server-guide) - Figma, verified, checked 2026-11-25
 - [How to post photos and carousels on TikTok with photo mode](https://kapwing.com/resources/how-to-post-photos-and-carousels-on-tiktok-with-photo-mode) - Kapwing, practice, checked 2026-12-04
 - [How UGC impacts conversion (2023)](https://www.powerreviews.com/how-ugc-impacts-conversion-2023/) - PowerReviews, measured, checked 2026-12-04
+- [Instagram Adds Multiple Captions to Carousels](https://metricool.com/instagram-carousel-multiple-captions/) - Metricool, reported, checked 2026-12-05
 - [Instagram algorithm: feed, Reels, Stories, Explore](https://mubert.com/blog/instagram-algorithm-feed-reels-stories-explore) - Mubert, practice, checked 2026-12-04
+- [Instagram allows users to rearrange carousel posts](https://www.socialmediatoday.com/news/instagram-allows-users-to-rearrange-carousel-posts/815490/) - Social Media Today, reported, checked 2026-12-05
 - [Instagram benchmarks](https://www.socialinsider.io/instagram-benchmarks) - Socialinsider, measured, checked 2026-12-04
+- [Instagram carousel guide and brand examples](https://sproutsocial.com/insights/instagram-carousel/) - Sprout Social, practice, checked 2026-12-05
 - [Instagram carousel size](https://superprofile.bio/guides/instagram-carousel-size) - SuperProfile, practice, checked 2026-12-04
 - [Instagram engagement report](https://www.socialinsider.io/social-media-benchmarks/instagram-engagement-report) - Socialinsider, measured, checked 2026-12-04
 - [Instagram grid](https://buffer.com/resources/instagram-grid/) - Buffer, practice, checked 2026-12-04
@@ -318,10 +329,12 @@ practice (advice without data).
 - [LinkedIn benchmarks 2026 (PDF)](https://www.socialinsider.io/data-geeks/linkedin_benchmarks_2026.pdf) - Socialinsider, measured, checked 2026-12-04
 - [LinkedIn carousel](https://www.socialinsider.io/blog/linkedin-carousel/) - Socialinsider, measured, checked 2026-12-04
 - [LinkedIn trends study 2025](https://metricool.com/linkedin-trends-study-2025/) - Metricool, measured, checked 2026-12-04
+- [Metricool's 2026 Instagram Study Reveals Reels and Carousels Are Reshaping Platform Strategy](https://www.socialmediatoday.com/press-release/20260615-metricools-2026-instagram-study-reveals-reels-and-carousels-are-reshaping-1/) - Social Media Today (Metricool press release), measured, checked 2026-12-05
 - [Mosseri on carousels](https://www.indiehackers.com/post/iIyQN5L1KCT31ZpAQK1q) - Indie Hackers, practice, checked 2026-12-04
 - [New Steam image sizes](https://forum.choiceofgames.com/t/for-hosted-games-authors-new-steam-image-sizes/157787) - Choice of Games forum, practice, checked 2026-12-04
 - [Optimization of iOS screenshots brings 61% conversion boost](https://www.casestudies.com/company/splitmetrics/case-study/optimization-of-ios-screenshots-brings-61-conversion-boost) - SplitMetrics (casestudies.com), reported, checked 2026-12-04
 - [ParthJadhav/app-store-screenshots](https://github.com/ParthJadhav/app-store-screenshots) - Parth Jadhav, verified, checked 2026-12-04
+- [Pinterest Ads: Creative Best Practices](https://business.pinterest.com/creative-best-practices/) - Pinterest Business, verified, checked 2026-12-05
 - [Pinterest image](https://neilpatel.com/blog/pinterest-image/) - Neil Patel, practice, checked 2026-12-04
 - [Pinterest image size](https://www.tailwindapp.com/blog/pinterest-image-size) - Tailwind, practice, checked 2026-12-04
 - [Pinterest sizes](https://picsart.com/sizes/pinterest/) - Picsart, practice, checked 2026-12-04
@@ -334,8 +347,10 @@ practice (advice without data).
 - [TikTok carousel](https://buffer.com/resources/tiktok-carousel/) - Buffer, practice, checked 2026-12-04
 - [TikTok carousel sizes](https://postfa.st/sizes/tiktok/carousel) - PostFast, practice, checked 2026-12-04
 - [TikTok photo mode](https://adaptlypost.com/blog/tiktok-photo-mode) - AdaptlyPost, practice, checked 2026-12-04
+- [TikTok slideshow marketing: the 5 formats and 2 slide counts winning in 117 viral slideshows](https://virlo.ai/resources/tiktok-slideshow-marketing) - Virlo, measured, checked 2026-12-05
 - [UGC conversion rate boost](https://idukki.io/blog/ugc-conversion-rate-boost) - Idukki, measured, checked 2026-12-04
 - [Ultimate guide to screenshots A/B testing](https://www.apptweak.com/en/aso-blog/ultimate-guide-to-screenshots-a-slash-b-testing?format=md) - AppTweak, practice, checked 2026-12-04
+- [Upload and share documents on LinkedIn](https://www.linkedin.com/help/linkedin/answer/a518909/) - LinkedIn Help, verified, checked 2026-12-05
 - [Visual UGC interactor and impression conversion](https://www.powerreviews.com/visual-ugc-interactor-impression-conversion/) - PowerReviews, measured, checked 2026-12-04
 - [What's working on Instagram right now: carousels and sends](https://uppbeat.io/blog/creator-news/whats-working-on-instagram-right-now-carousels-and-sends-says-adam-mosseri) - Uppbeat, practice, checked 2026-12-04
 - [X feed image sizes](https://postfa.st/sizes/x/feed/2025) - PostFast, practice, checked 2026-12-04
@@ -423,9 +438,10 @@ practice (advice without data).
 - [The 7 principles of persuasion](https://www.influenceatwork.com/7-principles-of-persuasion/) - Robert Cialdini (Influence at Work), practice, checked 2026-12-04
 - [This Is Marketing](https://seths.blog/tim/) - Seth Godin, practice, checked 2026-12-04
 
-### Launches and communities (48)
+### Launches and communities (63)
 
 - [After the HN launch](https://posthog.com/blog/after-the-hn-launch) - PostHog, reported, checked 2026-11-25
+- [AI Startups 2026: Top Launches Ranked by Reach](https://doomers.ai/guides/ai-startups-2026) - Doomers AI, reported, checked 2026-12-05
 - [arXiv 2511.04453: Hacker News launches of AI repos](https://arxiv.org/html/2511.04453v1) - arXiv, measured, checked 2026-11-25
 - [Best practices for your store listing](https://support.google.com/googleplay/android-developer/answer/13393723) - Google Play Console Help, verified, checked 2026-12-04
 - [Building in public: the 10-year distribution strategy](https://www.softwareseni.com/building-in-public-the-10-year-distribution-strategy-behind-solo-founder-revenue/) - SoftwareSeni, practice, checked 2026-11-25
@@ -436,9 +452,11 @@ practice (advice without data).
 - [Cal AI: Zach Yadegari interview](https://getlatka.com/interviews/cal-ai-zach-yadegari-2025) - Latka, reported, checked 2026-12-04
 - [Creating your product page](https://developer.apple.com/app-store/product-page/) - Apple Developer, verified, checked 2026-12-04
 - [Do Things That Don't Scale](https://paulgraham.com/ds.html) - Paul Graham, practice, checked 2026-12-04
+- [Double Fine adds Brutal Legend 2 to its Amnesia Fortnight Kickstarter as a $100M stretch goal](https://www.shacknews.com/article/150569/double-fine-amnesia-fortnite-brutal-legend-2-stretch-goal) - Shacknews, reported, checked 2026-12-05
 - [Exploding Kittens (Kickstarter, Wayback snapshot 2026-11-08)](https://web.archive.org/web/20261108142317/https://www.kickstarter.com/projects/elanlee/exploding-kittens) - Kickstarter via Internet Archive, verified, checked 2026-12-04
 - [First Round Review](https://review.firstround.com/) - First Round, practice, checked 2026-12-04
 - [From 400 to 20,000 wishlists with 1 video](https://www.gamedeveloper.com/game-platforms/from-400-to-20-000-wishlists-with-1-video-how-tiktok-can-make-your-game-go-viral) - Game Developer, reported, checked 2026-12-04
+- [Google Play unveils the best apps, games, and books of 2026](https://blog.google/products-and-platforms/platforms/google-play/best-of-play-awards-2026/) - Google (The Keyword), verified, checked 2026-12-05
 - [Growth loops](https://www.reforge.com/blog/growth-loops) - Reforge, practice, checked 2026-11-25
 - [Hacker News Guidelines](https://news.ycombinator.com/newsguidelines.html) - Y Combinator (Hacker News), verified, checked 2026-11-25
 - [He made $2.2M from building simple apps](https://superwall.com/blog/he-made-usd2-2m-from-building-simple-apps-heres-how-no-code) - Superwall, reported, checked 2026-11-25
@@ -448,33 +466,45 @@ practice (advice without data).
 - [How Product of the Day, Week and Month are chosen](https://www.producthunt.com/p/producthunt/how-product-of-the-day-week-month-are-chosen) - Product Hunt, verified, checked 2026-11-25
 - [How the biggest consumer apps got their first 1,000 users](https://www.lennysnewsletter.com/p/how-the-biggest-consumer-apps-got) - Lenny's Newsletter, practice, checked 2026-12-04
 - [How The Nitro Bar became a TikTok sensation](https://planoly.com/blog/how-the-nitro-bar-became-a-tiktok-sensation) - Planoly, reported, checked 2026-11-25
+- [How this launch video got 2.2M views & 3000 users for a browser extension](https://x.com/subahwadhwani/status/2112198236941455661) - Subah Wadhwani on X (article), practice, checked 2026-12-05
 - [How to create a community for your game](https://docs.discord.com/developers/game-development/how-to-create-a-community-for-your-game) - Discord Developer Docs, verified, checked 2026-11-25
 - [How to Launch (Again and Again) listing](https://rosetta.to/u/ycombinator/kat-ma-alac-how-to-launch-again-and-again) - rosetta.to, practice, checked 2026-12-04
 - [How To Market A Game](https://howtomarketagame.com/) - Chris Zukowski, practice, checked 2026-12-04
 - [How was the October 2024 Steam Next Fest](https://howtomarketagame.com/2024/11/04/how-was-the-october-2024-steam-next-fest/) - How To Market A Game, practice, checked 2026-11-25
+- [How We Got 1.1M Launch Views for $17K](https://x.com/zachmoskow/status/2124235285676302431) - Zach Moskow on X (article), practice, checked 2026-12-05
 - [If you build it (for TikTok) they will come](https://appfigures.com/resources/insights/20250711/1-if-you-build-it-(for-tiktok)-they-will-come) - Appfigures, practice, checked 2026-12-04
+- [It's time for a Game Changer: Dropout raises $1.5 million (and counting) to develop board game](https://www.tubefilter.com/2026/05/05/dropout-game-changer-board-crowdfunding-kickstarter-campaign/) - Tubefilter, reported, checked 2026-12-05
 - [Jake Castillo, Cal AI, Sub Club podcast](https://www.revenuecat.com/blog/growth/jake-castillo-cal-ai-sub-club-podcast-2026) - RevenueCat, reported, checked 2026-12-04
 - [Lenny's Newsletter](https://www.lennysnewsletter.com/) - Lenny Rachitsky, practice, checked 2026-12-04
 - [Making content from discoverable servers easier to discover](https://discord.com/blog/making-content-from-discoverable-servers-easier-to-discover) - Discord, verified, checked 2026-11-25
 - [Marketing your Steam game before you have a Steam page: the Tiny Glade story](https://howtomarketagame.com/2023/06/12/marketing-your-steam-game-before-you-have-a-steam-page-the-tiny-glade-story/) - How To Market A Game, reported, checked 2026-12-04
+- [Meet the 2026 App Store Award finalists](https://apple.com/newsroom/2026/11/meet-the-2026-app-store-award-finalists) - Apple Newsroom, verified, checked 2026-12-05
 - [Nobody plays demos and that is OK](https://howtomarketagame.com/2026/06/30/nobody-plays-demos-and-that-is-ok/) - How To Market A Game, measured, checked 2026-11-25
 - [Our simple app made $100K in 90 days](https://www.starterstory.com/stories/our-simple-app-made-100k-in-90-days) - Starter Story, reported, checked 2026-11-25
 - [Pebble: E-Paper Watch (Kickstarter, Wayback snapshot 2026-11-26)](https://web.archive.org/web/20261126005321/https://www.kickstarter.com/projects/getpebble/pebble-e-paper-watch-for-iphone-and-android) - Kickstarter via Internet Archive, verified, checked 2026-12-04
+- [Pine Computer launch](https://doomers.ai/launches/pine-computer) - Doomers AI, reported, checked 2026-12-05
 - [Sales and Marketing](https://partner.steamgames.com/doc/marketing) - Steamworks, verified, checked 2026-12-04
 - [Show HN](https://news.ycombinator.com/showhn.html) - Y Combinator (Hacker News), verified, checked 2026-11-25
 - [Small businesses are getting creative on social media](https://marketingbrew.com/stories/2024/10/08/small-businesses-are-getting-creative-on-social-media-and-driving-foot-traffic-as-a-result) - Marketing Brew, reported, checked 2026-11-25
+- [Solo dev's first ever Steam game sells 100,000 copies in just five days](https://www.notebookcheck.net/It-means-the-world-to-me-Solo-dev-s-first-ever-Steam-game-sells-100-000-copies-in-just-five-days-with-Overwhelmingly-Positive-reviews.1292414.0.html) - Notebookcheck, reported, checked 2026-12-05
 - [Spam](https://support.reddithelp.com/hc/en-us/articles/360043504051-Spam) - Reddit Help, verified, checked 2026-11-25
+- [Startups Work to Impress on X as VCs Look for Buzz, and Wonder What's Real](https://www.newcomer.co/p/startups-work-to-impress-on-x-as) - Newcomer, reported, checked 2026-12-05
 - [Steam Next Fest](https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest) - Steamworks, verified, checked 2026-12-04
+- [The top 50 demos from Steam Next Fest October 2026](https://steamdeckhq.com/news/the-top-50-demos-from-steam-next-fest-october-2026/) - Steam Deck HQ, reported, checked 2026-12-05
+- [The week of the golden age](https://howtomarketagame.com/2026/08/18/the-week-of-the-golden-age) - How To Market A Game (Chris Zukowski), practice, checked 2026-12-05
 - [This game used TikTok to get 120m views, 60k Steam wishlists](https://www.gamedeveloper.com/game-platforms/this-game-used-tiktok-to-get-120m-views-60k-steam-wishlists-) - Game Developer, reported, checked 2026-12-04
 - [This game used TikTok to get 120m views, 60k Steam wishlists](https://newsletter.gamediscover.co/p/this-game-used-tiktok-to-get-120m) - GameDiscoverCo, reported, checked 2026-12-04
 - [Three inspiring marketing success stories](https://howtomarketagame.com/2023/09/11/three-inspiring-marketing-success-stories/) - How To Market A Game, reported, checked 2026-12-04
 - [Tiny Glade, an indie game by 2 devs](https://opgamemarketing.substack.com/p/tiny-glade-an-indie-game-by-2-devs) - OP Game Marketing, reported, checked 2026-12-04
 - [Tiny Terraces creator shares earnings](https://www.gamepressure.com/newsroom/how-much-can-you-earn-as-an-indie-dev-tiny-terraces-creator-share/zb889b) - Gamepressure, reported, checked 2026-11-25
+- [Unfair Launch founder interview (Nick Mihailou)](https://getlatka.com/companies/unfair-launch/interviews/unfair-launch-nick-mihailou-2026) - Latka, reported, checked 2026-12-05
 - [Visibility on Steam](https://partner.steamgames.com/doc/marketing/visibility) - Steamworks, verified, checked 2026-12-04
+- [We studied 100 AI launch videos (941 million views)](https://x.com/MitcheIl/status/2125246562662048154) - Mitchell (@MitcheIl) on X, practice, checked 2026-12-05
+- [Who 'won' October 2026's Steam Next Fest?](https://newsletter.gamediscover.co/p/who-won-october-2026s-steam-next) - GameDiscoverCo (Simon Carless), measured, checked 2026-12-05
 - [Wishlist to buyer conversions](https://alineaanalytics.substack.com/p/wishlist-to-buyer-conversions-for) - Alinea Analytics, measured, checked 2026-11-25
 - [YC Startup Library](https://www.ycombinator.com/library) - Y Combinator, practice, checked 2026-12-04
 
-### Ads and creative research (112)
+### Ads and creative research (116)
 
 - [About Spark Ads](https://ads.tiktok.com/help/article/spark-ads) - TikTok Ads Help, verified, checked 2026-12-04
 - [About the ABCDs](https://support.google.com/google-ads/answer/14783551) - Google Ads Help, verified, checked 2026-12-04
@@ -502,6 +532,7 @@ practice (advice without data).
 - [Commercial Content API: getting started](https://developers.tiktok.com/docs/en/commercial-content-api-getting-started) - TikTok for Developers, verified, checked 2026-12-04
 - [Commercial Content Library](https://support.tiktok.com/en/account-and-privacy/personalized-ads-and-data/commercial-content-library) - TikTok Support, verified, checked 2026-11-25
 - [Creative effectiveness](https://ads.tiktok.com/business/en-US/blog/creative-effectiveness) - TikTok for Business, measured, checked 2026-12-04
+- [Cryptic tech billboards in San Francisco have a cultural impact](https://www.npr.org/2026/03/18/nx-s1-5746115/billboards-san-francisco-tech-ai-advertising-marketing) - NPR, reported, checked 2026-12-05
 - [Custom reports returning 403](https://developer.apple.com/forums/thread/820073) - Apple Developer Forums, practice, checked 2026-12-04
 - [danielpopamd/linkedin-ads-mcp listing](https://mcpservers.org/servers/danielpopamd/linkedin-ads-mcp) - mcpservers.org, practice, checked 2026-12-04
 - [Developer token](https://developers.google.com/google-ads/api/docs/api-policy/developer-token) - Google Ads API, verified, checked 2026-12-04
@@ -556,6 +587,7 @@ practice (advice without data).
 - [Pinterest API pricing](https://www.blotato.com/blog/pinterest-api-pricing) - Blotato, practice, checked 2026-12-04
 - [pipeboard-co/meta-ads-mcp](https://github.com/pipeboard-co/meta-ads-mcp) - Pipeboard, verified, checked 2026-12-04
 - [Prohibiting ads about social issues, elections or politics in the EU](https://developers.facebook.com/blog/post/2025/10/06/prohibiting-ads-about-social-issues-elections-or-politics-from-running-in-the-eu-due-to-regulation/) - Meta for Developers blog, verified, checked 2026-12-04
+- [Promiscuous Claude stuns in new AI billboard](https://sfstandard.com/2026/09/15/promiscuous-claude-stuns-new-ai-billboard/) - The San Francisco Standard, reported, checked 2026-12-05
 - [Public Profile API: get started](https://developers.snap.com/marketing-api/Public-Profile-API/GetStarted) - Snap for Developers, verified, checked 2026-12-04
 - [Querying the public Google Ads Transparency Center table](https://discuss.google.dev/t/querying-public-google-ads-transparency-center-table-doesnt-show-all-the-needed-data/177804) - Google Developer forums, practice, checked 2026-12-04
 - [realkimbarrett/advertising-skills](https://github.com/realkimbarrett/advertising-skills) - Kim Barrett, verified, checked 2026-12-04
@@ -572,6 +604,7 @@ practice (advice without data).
 - [swift-apple-search-ads-api](https://github.com/mihai8804858/swift-apple-search-ads-api) - mihai8804858, practice, checked 2026-12-04
 - [The Long and the Short of It](https://ipa.co.uk/knowledge/publications-reports/the-long-and-the-short-of-it-balancing-short-and-long-term-marketing-strategies/) - IPA (Les Binet, Peter Field), practice, checked 2026-12-04
 - [The TikTok ad library API: an honest guide](https://dev.to/odeeb/the-tiktok-ad-library-api-a-developers-honest-guide-to-the-dsa-commercial-content-library-5446) - DEV Community, practice, checked 2026-12-04
+- [This AI billboard might be too ballsy for its own good](https://www.creativebloq.com/news/this-ai-billboard-might-be-too-ballsy-for-its-own-good) - Creative Bloq, practice, checked 2026-12-05
 - [TikTok ad specs](https://emplifi.io/resources/blog/tiktok-ad-specs) - Emplifi, practice, checked 2026-12-04
 - [TikTok agentic hub: AI agents, skills, MCP](https://ads.tiktok.com/business/en-US/blog/tiktok-agentic-hub-ai-agents-skills-mcp) - TikTok for Business, reported, checked 2026-12-04
 - [TikTok app permissions and approvals](https://fiverr.com/abubaker5900/get-tiktok-app-permissions-and-approvals) - Fiverr seller listing, practice, checked 2026-12-04
@@ -585,6 +618,7 @@ practice (advice without data).
 - [Video advertising guide](https://ads.tiktok.com/business/en-AU/guides/video-advertising-guide) - TikTok for Business, verified, checked 2026-12-04
 - [Vidmob x TikTok hook analysis (PDF)](https://www.vidmob.com/wp-content/uploads/2024/02/Vidmob-x-Tik-Tok-Hook-Analysis-.pdf) - Vidmob, measured, checked 2026-11-25
 - [What makes short-form video ads work (Meta and Toluna)](https://tolunacorporate.com/what-makes-short-form-video-ads-work-meta-toluna-study/) - Toluna, measured, checked 2026-11-25
+- [Who's behind those AI dread billboards? A tech company](https://sfstandard.com/2026/07/24/ai-dread-billboards/) - The San Francisco Standard, reported, checked 2026-12-05
 - [X expands vertical video feed ads to all advertisers](https://www.socialmediatoday.com/news/x-expands-vertical-video-feed-ads-to-all-advertisers/706331/) - Social Media Today, practice, checked 2026-12-04
 - [YouTube marketing success playbook](https://business.google.com/us/think/search-and-video/youtube-marketing-success-playbook/) - Think with Google, verified, checked 2026-12-04
 - [YouTube video ad creative](https://business.google.com/us/think/future-of-marketing/youtube-video-ad-creative/) - Think with Google, measured, checked 2026-12-04
@@ -784,112 +818,207 @@ practice (advice without data).
 - [wshobson/agents](https://github.com/wshobson/agents) - wshobson, verified, checked 2026-12-04
 - [zubair-trabzada/ai-marketing-claude](https://github.com/zubair-trabzada/ai-marketing-claude) - zubair-trabzada, verified, checked 2026-12-04
 
-## Reference corpus (90)
+## Reference corpus (182)
 
-### Videos (33)
+### Videos (68)
 
+- [Airbnb "Replying to @allison" digicam Tokyo follow-up](https://www.tiktok.com/@airbnb/video/7714045973000899853) - Airbnb, TikTok, 2026 - Answers a viewer comment from the previous day's Tokyo digicam video with a short reply video, turning one comment into a second post in the same thread
+- [All Sides Pressure Washing 'Homeowner Refused To Pay'](https://www.tiktok.com/@allsidespressurewashing/video/7706956006831475981) - All Sides Pressure Washing, TikTok, 2026 - Wraps an ordinary house-wash before-and-after in a conflict story (customer refused to pay and threatened to sue) so people stay for the ending and the reveal
 - [Arc 1.0 | Everything or nothing](https://www.youtube.com/watch?v=n5Vwrj1gEWs) - The Browser Company, YouTube, 2023 - A 34-second manifesto cut for a 1.0 release: one line of belief, no feature list
 - [Balatro - Launch Trailer](https://www.youtube.com/watch?v=2n9pkiuSZLU) - LocalThunk / Playstack, YouTube, 2024 - A familiar base (poker) with one twist named in a single line: 'the poker roguelike', then numbers stacking up on screen
+- [Batography 'There's no need to wishlist our cosy indie game'](https://www.tiktok.com/@batographygame/video/7711610022530354453) - Batography team (batographygame), TikTok, 2026 - Reverse-psychology wishlist ask: the mascot bat pleads on camera while the text tells you not to wishlist, then the caption lists exactly what you would be missing
 - [Cal AI scan tip](https://www.tiktok.com/@calai.app/video/7482853151062854958) - Cal AI (Zach Yadegari, Henry Langmack), TikTok, 2025 - Frames the product demo as a usage tip ('make sure it can see every ingredient'), so the scan happens on screen while teaching
+- [Canva "Drag & Drop" with Trixie Mattel and Kim Chi](https://www.tiktok.com/@canva/video/7670952298088008967) - Canva, TikTok, 2026 - Casts two drag queens as a recurring makeover crew who fix a real brand's design in Canva, teased with a "Dropping <date>" post first, and ends by asking viewers which brand to fix next
+- [ChatGPT "Sent feet pics. Got shoes."](https://www.tiktok.com/@chatgpt/video/7710317905216326925) - OpenAI (ChatGPT), TikTok, 2026 - Leads with the finished outcome (new shoes that fit) and a deliberately odd setup line, then shows the photo-to-recommendation use case that got there
 - [Choo-Choo Charles 'Wishlist on Steam'](https://www.tiktok.com/@twostargames/video/7069145940829015338) - Gavin Eisenbeisz (Two Star Games), TikTok, 2022 - Leads with the absurd premise (a spider train) in the first second; the caption is only the wishlist ask
 - [Choo-Choo Charles custom train color](https://www.tiktok.com/@twostargames/video/7099638100858768686) - Gavin Eisenbeisz (Two Star Games), TikTok, 2022 - One small feature per clip, then a plain 'Wishlist it on Steam' ask; solo dev, no trailer edit
+- [Cluely office skit "POV: trying to socialize with Ling Long"](https://www.tiktok.com/@cluely/video/7691753289259437325) - Cluely (Roy Lee), TikTok, 2026 - Runs the brand account as a numbered office sitcom (Ep 33 to Ep 41) with the startup team as recurring characters; the product barely appears and the episode number pulls viewers to the next one
 - [Day in the life of a bakery owner](https://www.tiktok.com/@brookibakehouse/video/7193622478374096129) - Brooki Bakehouse (Brooke Bellamy), TikTok, 2023 - Owner-led day-in-the-life of a sell-out shift; the queue and empty trays are the social proof
 - [Dia Browser | Never Explain Yourself Again](https://www.youtube.com/watch?v=YVOw0TAO9ok) - The Browser Company, YouTube, 2025 - Names the user's pain as the promise ('never explain yourself again') instead of naming the AI feature
+- [Dream Hollow 'my game before and after using AI'](https://www.tiktok.com/@cupdragon.games/video/7709710197035502879) - Cup Dragon Games, TikTok, 2026 - Uses the late-2026 'before and after AI' format to show hand-drawn art first, turning anti-AI sentiment into a pledge to follow the Kickstarter and wishlist
 - [Duolingo 'help an owl out' challenge](https://www.tiktok.com/@duolingo/video/7558535043686092045) - Duolingo, TikTok, 2025 - Makes the post a challenge the viewer has to answer in the comments, so the comment section becomes the content
 - [Duolingo dancing owl (fan animation)](https://www.tiktok.com/@duolingo/video/7704019694994345230) - Duolingo, TikTok, 2026 - Posts a fan-made animation of the mascot and credits the artist in the caption; the community makes the content
 - [Duolingo owl Webkinz green-screen](https://www.tiktok.com/@duolingo/video/7249027651841772846) - Duolingo, TikTok, 2023 - Puts the mascot on a green screen over a nostalgic reference the audience grew up with; the in-joke does the hook
 - [Duolingo Super Bowl owl TikTok](https://www.tiktok.com/@duolingo/video/7469606377392999723) - Duolingo, TikTok, 2025 - Rides the biggest cultural moment of the week within a day or two, with the mascot as the joke and no product pitch at all
+- [Ellen Chen "day in my life as a software engineer @ an AI startup"](https://www.tiktok.com/@ellycodes_/video/7696688854723529997) - Ellen Chen (@ellycodes_, engineer at Instinct), TikTok, 2026 - Employee day-in-the-life vlog at an AI startup; the same account later posts in-app jokes about the product (texting the agent over plane wifi), so the employer gets a human face
 - [Equilinox - Two Years of Game Dev: Part 1](https://www.youtube.com/watch?v=HK1ajrItIh0) - ThinMatrix (Karl), YouTube, 2017 - A long-arc retrospective that packs two years of weekly devlogs into one story for newcomers
 - [Explaining PEAK!](https://www.youtube.com/watch?v=6BCdx7I1gz8) - Landfall and Aggro Crab, YouTube Shorts, 2025 - The devs explain the game themselves in under 50 seconds, three days before launch
+- [Figma "Testing 3D transforms for important things this week #GTA6"](https://www.tiktok.com/@figma/video/7708864946464967967) - Figma, TikTok, 2026 - Demos a new feature (3D transforms) on the biggest cultural release of the week three days before GTA 6 launched, so the demo doubles as a fan post
+- [Find The Needle Funny Reviews #4](https://www.youtube.com/shorts/rdfrWg--Zbs) - Find The Needle Dev, YouTube Shorts, 2026 - After a Next Fest top-3 finish and launch, reads five real Steam reviews aloud over gameplay as a numbered series, letting players' jokes sell the game
 - [Game Dev Secrets: How to handle Rewards?](https://www.youtube.com/watch?v=tgczIVACFXI) - Inbound Shovel (InboundShovel Games), YouTube Shorts, 2025 - Teaches one game-design lesson in about a minute, using the dev's own game (Isadora's Edge) as every example
+- [Gemini "Skip post-wedding burnout" Tasks Short](https://www.youtube.com/shorts/K4g8jzMnOnw) - Google Gemini, YouTube Shorts, 2026 - Sells an agent feature through one specific life moment (planning a honeymoon after the wedding) instead of a feature list
+- [HOOD '80$ game vs 7.99$ game'](https://www.tiktok.com/@windosh99game/video/7710018716456520973) - HOOD solo developer (windosh99game), TikTok, 2026 - Sets a cheap indie crime sim against an 80-dollar AAA game, then stacks one feature claim per text card (runs on a potato PC, co-op, legal shops, heists)
+- [Horses of Hoofprint Bay 'IT IS HAPPENING' release date reveal](https://www.tiktok.com/@themanequest/video/7676460385121291542) - The Mane Quest (Alice Ruppert) for Thogli Studios, TikTok, 2026 - A creator-publisher with an existing horse-game audience reveals the release date in a short gameplay clip, then keeps posting founder-voice updates through launch week
+- [Inbound Shovel 'Game Dev Secrets: How to Playtest!'](https://www.youtube.com/shorts/TPEn3Ur__sQ) - Inbound Shovel (InboundShovel Games), YouTube Shorts, 2026 - Turns one real devlog moment (playtesting) into an episode of a fixed-title comedy series, so every short is a repeatable slot that ends at the Steam and Kickstarter links
 - [Indie Game Joe: Aveltuner pitch](https://www.tiktok.com/@indiegamejoe/video/7706306264678059286) - Indie Game Joe (curator), TikTok, 2026 - Opens with a 'What if you had to actually...' question that names the fantasy, then three mechanics as proof
 - [Indie Game Joe: False Echo pitch](https://www.tiktok.com/@indiegamejoe/video/7641748433367207190) - Indie Game Joe (curator), TikTok, 2026 - Curator formula: 'This indie dev is making a [known game]-inspired [genre]', three bullet mechanics, then 'wishlist it now'
 - [Intro to Linear](https://www.youtube.com/watch?v=9Q5BoiIFBiY) - Linear, YouTube, 2025 - A calm, product-only walkthrough with no talking head; the speed of the UI is the pitch
 - [Introducing the new Notion AI](https://www.youtube.com/watch?v=S92KX8-Hmlc) - Notion, YouTube, 2024 - A 57-second launch film that shows the AI working inside the real product UI, not in a mock
 - [Introducing v0: Generative UI](https://www.youtube.com/watch?v=By9wCB9IZp0) - Vercel, YouTube, 2023 - Prompt in, working UI out, in 48 seconds; the result appears on screen before any explanation
+- [Kapwing "Just intern things" trial reel](https://www.instagram.com/reel/DLAzSk7S4gv/) - Kapwing (Jasmine Chen), Instagram, 2025 - A SaaS brand posts a relatable intern office-trend reel as a trial reel (shown to non-followers first), then publishes its own experiment comparing trial and regular reels
+- [Kurt's Pressure Washing x Bloom Nutrition creator post](https://www.tiktok.com/@kurtspressurewashing/video/7705494704053357854) - Kurt's Pressure Washing with Bloom Nutrition, TikTok, 2026 - A drinks brand recruits a tradesman creator: his usual satisfying concrete clean, tagged to the brand's creator programme and authorised for Spark ads, so the brand rides niche feeds
 - [Launch Trailer - Vampire Survivors](https://www.youtube.com/watch?v=aS7JqyHdQQA) - poncle, YouTube, 2022 - Shows the escalation: the screen fills from a few enemies to thousands, which is the whole appeal of the game
+- [Laundromat Girl 'October Profit'](https://www.tiktok.com/@laundromatgirl/video/7706274968899833101) - Laundromat Girl, TikTok, 2026 - A local laundromat owner posts her monthly profit as a recurring numbers episode, filmed inside the shop, with reviews from in-store customers as proof
+- [Leafborn Next Fest clip that names the game only in the caption](https://www.tiktok.com/@leafborngame/video/7700648382674537748) - Leafborn (LeafbornGame), TikTok, 2026 - Posts a strange physics clip of the leaf-body character during Next Fest with no title card, so viewers ask what it is, then answers in the caption with the name and the free demo
 - [Lethal Company - Trailer](https://www.youtube.com/watch?v=m5RB0Ej1mFg) - Zeekerss, YouTube, 2023 - A 52-second solo-dev trailer that sells the co-op tension and the job premise (scavenge scrap for the Company), not features
+- [Lovable "November at Lovable: here's what we shipped, from the people who built it"](https://www.linkedin.com/posts/lovable-dev_november-at-lovable-heres-what-we-shipped-activity-7534251922418171904-0Ko5) - Lovable, LinkedIn, 2026 - Monthly changelog told on video by the engineers who built each feature, each bullet a plain user benefit with a number where there is one
 - [Making of Thronefall: Final Devlog](https://www.youtube.com/watch?v=bnbBd-zoHPQ) - Jonas Tyroller, YouTube, 2024 - Closes the devlog series at 1.0 with the full making-of, turning launch week into a story for existing viewers
 - [Mortal Rite 'making a game is not easy'](https://www.tiktok.com/@playmortalrite/video/7134370193500851502) - Round Toast Studios, TikTok, 2022 - A dev-humor sketch about making the game, with real game footage as the punchline; developer face plus subtitles
 - [Mortal Rite 'update to our most popular video'](https://www.tiktok.com/@playmortalrite/video/7502138259238325550) - Round Toast Studios, TikTok, 2025 - Announces a new mode as a sequel to the account's most popular video, so returning viewers get the continuation
+- [MyTechCEO "Mandatory spy training for vulnerable engineers"](https://www.tiktok.com/@mytechceo/video/7708454422476623135) - MyTechCEO (tech-founder persona creator), TikTok, 2026 - Turns the week's tech news (spy stories in AI labs) into a 40-second startup office skit with a recurring CEO character, posted within days of the headline, with a creator collab tagged
+- [MyTechCEO x Ramp "Tokenmaxxing until they realize the actual cost"](https://www.youtube.com/shorts/ZEI83ZMcE_Y) - MyTechCEO for Ramp, YouTube Shorts, 2026 - A SaaS brand pays a skit creator to slot its product into his usual office-comedy format (AI token spend gets out of hand, finance tool is the punchline) instead of a scripted ad read
 - [New Raycast. Coming 2026](https://www.youtube.com/watch?v=Mi173xGb0ZA) - Raycast, YouTube, 2025 - A 39-second teaser that announces a date window, not features, to start the waitlist early
+- [Notion Singapore is hiring (employee video)](https://www.linkedin.com/posts/activity-7533123114789150720-vX7X) - Notion (Marcus Cheu), LinkedIn, 2026 - A regional employee, not the brand page, posts the hiring video with a then-and-now headcount story and opens his own inbox for questions
 - [Original Dropbox demo video (MVP)](https://www.youtube.com/watch?v=3lVtP0HRvyA) - Drew Houston, Dropbox, YouTube, 2007 - A plain screen recording of the product working, narrated by the founder, before the product was public
 - [Our Next Big Indie Game: What to Make? (Devlog 0)](https://www.youtube.com/watch?v=u4mYGYhyS-A) - Jonas Tyroller, YouTube, 2022 - Devlog zero lets the audience watch the team choose what to build, so viewers are invested before a Steam page exists
+- [Pine-Sol brain-rot anime clip, Spark-authorised](https://www.tiktok.com/@pinesol/video/7706571811437301023) - Pine-Sol (Clorox), TikTok, 2026 - Brain-rot brand account: a 3D anime character sings a relatable adulting line with a cleaner joke, and the post is authorised and served as a paid ad
+- [Ramp "Tony Stock Pro Trader Ep. 1: Press start"](https://www.youtube.com/watch?v=PjL3ZGUHUDs) - Ramp (Eric Glyman), YouTube, 2026 - Fintech runs a 4-episode comedy series with Tony Hawk and Bam Margera styled like the old Pro Skater games, ends at a live NYSE event, and pays clippers per 1K views to cut the event
+- [Riley Brown "Gemini for business is agentic" #GoogleCloudPartner](https://www.youtube.com/shorts/S7Ar2X7iVDE) - Riley Brown (creator, VibeCode co-founder) for Google Gemini, YouTube Shorts, 2026 - Paid creator demo framed as early access: the creator shows how his own 8-person team uses the product as a shared content factory, so the sponsor reads as his workflow, not a script
+- [Riley Brown "Introducing v2.video"](https://www.tiktok.com/@rileybrown.ai/video/7713688018053303583) - Riley Brown (v2.video), TikTok, 2026 - Creator-founder launches his own product on the same feed where he normally reviews other AI tools, with a one-line analogy to a famous dev product
+- [Ruiruisquishy packing a tray of green squishies](https://www.tiktok.com/@ruiruisquishy/video/7707288977685908766) - Ruiruisquishy, TikTok, 2026 - ASMR order packing: one colour of product in clear bags on a white tray, packed by hand with the sound up, so the product texture is the whole video
+- [Ryanair 'seat C7' Ronaldo chair joke](https://www.tiktok.com/@ryanair/video/7690989972043746582) - Ryanair, TikTok, 2026 - Six-second self-own: a plane shot with one line that turns a celebrity meme into a jab at its own cramped seats, posted with almost no caption
+- [Sabrina Ramonov "10 ChatGPT commands to study"](https://www.tiktok.com/@sabrina_ramonov/video/7694694514350361869) - Sabrina Ramonov (founder, Blotato), TikTok, 2026 - Founder of an AI tool posts a fast numbered list of AI commands to camera; the list is built to be saved, and the comment ask invites viewers to add their own tip
+- [Sauce Wing Co owner 'nobody sees the expenses'](https://www.tiktok.com/@lifewjibran/video/7714395530071117070) - Sauce Wing Co (Jibran, owner), TikTok, 2026 - Restaurant owner films a selfie in front of the shop and walks through last month's real costs, setting up a follow-for-the-profit-reveal series
 - [Say hello to Recipes](https://www.youtube.com/watch?v=ekSyfD7uoiU) - Granola, YouTube, 2025 - Launches one feature with a friendly 'say hello to' frame and a single 43-second use case
 - [Scrub Daddy reply-to-comment video](https://www.tiktok.com/@scrubdaddy/video/7538539956029902111) - Scrub Daddy, TikTok, 2025 - A reply-to-comment video: a viewer's request becomes the hook, and the brand answers it on camera
+- [Sledding Game 'Bug fixes, yay' patch clip](https://www.tiktok.com/@sledding_game/video/7688023412140231950) - Max (The Sledding Corporation, Sledding Game), TikTok, 2026 - Makes a boring patch into content: a funny physics moment with a single update banner, with the patch notes pushed to Steam instead of the video
+- [Spacefudge '5 years because no one else made it'](https://www.tiktok.com/@spacefudge/video/7650600433018342670) - Spacefudge (solo developer), TikTok, 2026 - The 'game I wish existed' story: a solo dev explains spending five years making the RPG nobody else would, told as a storytime devlog with pixel-art diagrams
+- [Spirit Crossing 'designing without microtransactions'](https://www.tiktok.com/@spryfoxgames/video/7710353749402733838) - Spry Fox, TikTok, 2026 - A mid-size studio states one design value in the first frame (everything earned by play, no microtransactions) and proves it with a silly cosmetic
 - [Stardew Valley Trailer](https://www.youtube.com/watch?v=ot7uXNQskhs) - ConcernedApe (Eric Barone), YouTube, 2016 - A gameplay-montage trailer that walks through a season of the life you will live, set to the game's own music
+- [Supabase "The brand new AI: Jev"](https://www.youtube.com/shorts/mwC5SjS1mJQ) - Supabase, YouTube Shorts, 2026 - Devtool channel explains the week's viral AI launch in a 59-second talking head three days after it drops, riding search demand for the name instead of talking about its own product
+- [Turbo Dismount 2 'MOBILE WHEN?!' pre-order answer](https://www.tiktok.com/@secret_exit_games/video/7714382909729246486) - Secret Exit, TikTok, 2026 - Answers the comment players keep posting ('mobile when?') as the hook itself, then opens mobile pre-orders with both store links in the caption
 - [What is Loom? Video messaging for work](https://www.youtube.com/watch?v=bgOu-fN0QT4) - Loom, YouTube, 2023 - Answers the category question in the title in about 2 minutes, for people who have never heard of the product
 - [Why is Arc Search a better mobile browser?](https://www.youtube.com/watch?v=FHA5YZEAYOc) - The Browser Company, YouTube, 2024 - Answers the objection in the title ('why is it better?') and shows one task done side by side in 60 seconds
 - [Will It Blend? - iPhone](https://www.youtube.com/watch?v=qg1ckCkm8YI) - Blendtec (Tom Dickson), YouTube, 2007 - A repeatable series question ('Will it blend?') applied to the hottest product of the week; the demo is the stunt
 
-### Posts and threads (10)
+### Posts and threads (24)
 
 - [$420K/month revenue record](https://x.com/levelsio/status/1837707857372106992) - Pieter Levels (levelsio), X, 2024 - A portfolio revenue breakdown, one line per product with its monthly figure, so every product gets a link
+- [Conductor is back: founder reverses shutdown](https://x.com/charlieholtz/status/2120973052024598620) - Conductor (Charlie Holtz, founder), X, 2026 - Reverses its own shutdown announcement in public and owns the mistake with a joke, turning a retraction into a relaunch
+- [DeepSeek-V4.1-Flash launch thread](https://x.com/deepseek_ai/status/2097930608790167907) - DeepSeek, X, 2026 - Launches a model as a numbered thread: tweet one carries the name, a three-adjective promise, two what-it-is bullets and a chart
+- [Devolver: Look Outside on every platform, October 30](https://bsky.app/profile/devolverdigital.com/post/3mykkgan24r2k) - Devolver Digital, Bluesky, 2026 - Announces a multi-platform release date by repeating the game name once per platform, so the list itself carries the hype
 - [fly.pieter.com $1M ARR in 17 days](https://x.com/levelsio/status/1899596115210891751) - Pieter Levels (levelsio), X, 2025 - A revenue milestone post with the exact MRR, a scarcity line ('only 3 ads left') and a usage stat, all in one tweet
+- [itch.io: just deleted a couple terabytes of AI slop](https://bsky.app/profile/itch.io/post/3mzev6ghw5s2x) - itch.io, Bluesky, 2026 - Announces a moderation sweep as an offhand one-liner that sides with its users against AI spam, and lets the policy detail follow in later posts
+- [Kimi K3 pauses new subscriptions after demand spike](https://x.com/Kimi_Moonshot/status/2078855608565207130) - Moonshot AI (Kimi), X, 2026 - Turns a capacity limit into social proof: pauses new subscriptions and says demand outran the GPUs, protecting existing subscribers
+- [Lenny's Newsletter: 35 premium tools free for a year](https://www.lennysnewsletter.com/p/35-premium-tools-free-for-a-yearnow) - Lenny's Newsletter (Lenny Rachitsky), Substack, 2026 - Adds partners to a subscriber perk bundle and prices each tool in dollars, so the subscription looks small against the stacked value
+- [levelsio: new record X revenue ledger](https://x.com/levelsio/status/2088427441169584258) - Pieter Levels (levelsio), X, 2026 - Publishes an itemized income ledger with a summed total, so the record claim is backed by line items, not one screenshot
 - [Ogilvy 'How to write' memo breakdown](https://x.com/dickiebush/status/1399879281652678664) - Dickie Bush, X, 2021 - Borrows authority: breaks down a famous primary source (Ogilvy's 10-bullet memo) one bullet per tweet
+- [OpenAI: GPT-5.6 Sol launches publicly this Thursday](https://x.com/OpenAI/status/2074704958419792299) - OpenAI, X, 2026 - Names the launch weekday a few days ahead and widens preview access in the same post, so the teaser carries something usable now
+- [OpenRouter: users spent more on Google than Anthropic](https://x.com/OpenRouter/status/2127441848339988867) - OpenRouter, X, 2026 - Turns its own platform spend data into news (a first-time-this-year flip between two model makers) and attaches a try-it link for the winner
+- [Panic: one million of you bought Big Walk](https://bsky.app/profile/panic.com/post/3msqlbv3qt22f) - Panic, Bluesky, 2026 - Reports a sales milestone as thanks to players, naming the things fans made, with no store link or sales ask
+- [Pine Computer launch tweet: AI is already smart enough](https://x.com/StanleyWei4748/status/2108588887790784897) - Pine (Stanley Wei, founder), X, 2026 - States a contrarian thesis about the whole field before naming the product, so the launch reads as an argument with a 103-second film attached
+- [Qwen3.8 open weights: we promised](https://x.com/Alibaba_Qwen/status/2088280182356611304) - Alibaba Qwen, X, 2026 - Frames a release as keeping an earlier public promise, then lists specs as dash bullets that each carry one number
 - [Ship 30 5 business frameworks thread](https://x.com/dickiebush/status/1777676743043625014) - Dickie Bush (Ship 30 for 30), X, 2024 - Opens with origin plus proof ('60 writers... over 10,000 people... 7 figures'), then promises a numbered list
 - [Ship 30 tech-stack thread](https://x.com/dickiebush/status/1443727830349754368) - Dickie Bush, X, 2021 - Launch-week thread that shares the behind-the-scenes tool stack, so the launch is useful to non-buyers
+- [Subscription-free embroidery software progress clip](https://x.com/simpsoka/status/2115254318161182876) - Kath Korevec (simpsoka), X, 2026 - Posts short progress clips for followers of a side project; two weeks later a Show HN links back to this post and hits 743 points
+- [Substack: You told us you wanted more control. Here's the dial.](https://on.substack.com/p/you-told-us-you-wanted-more-control) - Substack (On Substack), Substack, 2026 - Frames a feature launch as the answer to reader requests, then backs the product philosophy with platform numbers and concrete feed examples
 - [The New Internet](https://tailscale.com/blog/new-internet) - Tailscale (Avery Pennarun), website, 2024 - A founder vision essay that argues for a new way of doing things and names the company only late
 - [Tiny Glade 257,387 wishlists thread](https://twitter.com/anastasiaopara/status/1634569679384502272) - Anastasia Opara (Pounce Light), X, 2023 - Shares exact numbers and the fear behind them ('a game no one would know about'), then explains what worked
 - [Tiny Glade first WIP tweet](https://twitter.com/anastasiaopara/status/1454793167530778628) - Anastasia Opara (Pounce Light), X, 2021 - Posts a weekend experiment clip with the honest 'early WIP' label and tech hashtags, before the game has a name
 - [Tiny Glade WIP: arches and paths](https://twitter.com/anastasiaopara/status/1469651149422800896) - Anastasia Opara (Pounce Light), X, 2021 - A second WIP clip that shows visible progress since the last one, using #screenshotsaturday to ride a weekly ritual
 - [TrustMRR launch post](https://x.com/marclou/status/1983985733095325873) - Marc Lou, X, 2025 - Launches by naming a shared annoyance ('Bye bye fake MRR screenshots'), then gives a 3-step how-it-works
 
-### Emails (16)
+### Carousels and slideshows (7)
+
+- [Atlassian 'How our new grads use AI' LinkedIn document](https://www.linkedin.com/posts/atlassian_new-grads-ai-activity-7496688125356691458-2CfO) - Atlassian, LinkedIn, 2026 - Cover names the group and shows four employee faces; each later page is one new grad quoting a concrete result in a chat-bubble UI on a pixel gradient
+- [Canva 'Trends Spotted (May)' Instagram carousel](https://www.instagram.com/p/DX4xRDSD3fz/) - Canva, Instagram, 2026 - Slide one is a magazine contents page: five numbered trend names with a small template thumbnail each, so the swipe promise is visible before swiping
+- [ColourPop brush reveal Instagram carousel](https://www.instagram.com/p/DXuTa95G81N/) - ColourPop Cosmetics, Instagram, 2026 - Shows the new brush on the screen of a silver 2000s point-and-shoot held against pink: product shot framed inside a nostalgic object, benefits written around it
+- [Figma 'Thoughts: Part I' LinkedIn document](https://www.linkedin.com/posts/figma_thoughts-part-i-activity-7496660583795290113-3yC2) - Figma, LinkedIn, 2026 - A 6-page meme document: each page is a reaction photo with a fake Figma post bubble on top, a designer in-joke per page, no product pitch
+- [Frank Body skin barrier routine Instagram carousel](https://www.instagram.com/p/DYRQpK4k9Is/) - Frank Body, Instagram, 2026 - Slide one is a four-panel grid of hands applying each product in order on a blue background, so the whole routine reads before the step-by-step slides
+- [Notion AI Transformation Report LinkedIn document](https://www.linkedin.com/posts/notionhq_the-ai-transformation-report-activity-7490858108110389248-mKE-) - Notion, LinkedIn, 2026 - Uploads the whole 33-page research report as a native document, so the feed shows an editorial magazine cover and readers page through without leaving LinkedIn
+- [Stronger gym app two-slide TikTok slideshow](https://www.tiktok.com/@stronger_gymapp/photo/7584849994226683158) - Stronger (workout app, founder Jack), TikTok, 2025 - Two-slide photo post: slide one a before photo with a text hook, slide two the after; the app only appears in the handle and hashtags, posted almost daily from the same template
+
+### Emails (26)
 
 - [3-2-1 Thursday newsletter](https://jamesclear.com/3-2-1) - James Clear, email, 2026 - A fixed format in the name (3 ideas, 2 quotes, 1 question) that readers can skim in a minute, every week
 - [5-Bullet Friday](https://tim.blog/5-bullet-friday/) - Tim Ferriss, email, 2026 - Five short recommendations every Friday; the constraint is the promise
 - [Austin Kleon's weekly newsletter](https://austinkleon.com/newsletter/) - Austin Kleon, email, 2026 - A short weekly list of things the author found, so readers get the author's taste, not his pitch
+- [Bolt welcome: 1/4 Let's build](https://reallygoodemails.com/emails/bolt-welcome-onboarding) - Bolt (StackBlitz), email, 2026 - Welcome email numbered 1/4 in the subject so the reader expects a short series, with one build button
 - [Chess is here. Your move.](https://reallygoodemails.com/emails/chess-is-here-your-move) - Duolingo, email, 2025 - A launch subject line that puns on the new feature and doubles as the CTA ('Your move.')
+- [Close trial onboarding: do one thing](https://reallygoodemails.com/emails/close-trial-onboarding-do-one-thing) - Close, email, 2026 - Trial onboarding that asks for exactly one action (import leads) and tells the reader to skip the settings
 - [Connect your repos to Cursor](https://reallygoodemails.com/emails/cursor-connect-repos-onboarding) - Cursor (Anysphere), email, 2026 - The onboarding email asks for the single activation step ('connect your repos') as the subject itself
 - [Duolingo daily reminder email](https://reallygoodemails.com/emails/daily-reminder-email-design-from-duolingo) - Duolingo, email, 2014 - A one-job reminder with a progress bar to the next level, so the reader sees how close they are
+- [Duolingo winback: ignored for 30 days](https://reallygoodemails.com/emails/duolingo-language-course-reminder) - Duolingo, email, 2026 - Winback that leads with the count of days and lessons as two blunt fragments, delivered in the mascot's voice
 - [Framer Monthly](https://reallygoodemails.com/emails/framer-monthly-product-update) - Framer, email, 2026 - A predictable, named monthly digest instead of one-off feature blasts, so the cadence becomes the brand
 - [How Duolingo reignited user growth](https://www.lennysnewsletter.com/p/how-duolingo-reignited-user-growth) - Jorge Mazal for Lenny's Newsletter (Lenny Rachitsky), email, 2023 - A guest insider tells the full story with real numbers and the failures first, which made it one of the most-shared growth posts
+- [Introducing ChatGPT Work](https://reallygoodemails.com/emails/chatgpt-work-onboarding-launch) - OpenAI (ChatGPT), email, 2026 - Launches a new mode by contrasting it with the product the reader already uses, then gives two steps and sample prompts
+- [Lovable: build apps that people can actually find](https://reallygoodemails.com/emails/lovable-ai-seo-product-update) - Lovable, email, 2026 - Announces AI and SEO features as a fix for the reader's outcome (getting found), with three bold benefit heads and a price note on each
+- [Meet the new Calendly](https://reallygoodemails.com/emails/calendly-new-ai-products-launch) - Calendly, email, 2026 - Rebrand plus two AI products in one email: each product gets a name, a five-word promise and its own see-how button
 - [Mistral Large 4 is now open source on Ollama](https://reallygoodemails.com/emails/ollama-mistral-large-open-source) - Ollama, email, 2026 - Newsjacks a partner's release; the subject states the news and the user benefit (lower pricing) together
 - [Morning Brew daily issue](https://www.morningbrew.com/issues/latest) - Morning Brew, email, 2026 - Business news rewritten in a casual voice with puns in the section heads, built for a 5-minute morning read
 - [New! Find trails for leaf peeping](https://reallygoodemails.com/emails/alltrails-fall-foliage-leaf-peeping) - AllTrails, email, 2026 - Ties a feature to the season the reader is in right now (fall foliage)
+- [Riverside: your free account closes on 13 December 2026](https://reallygoodemails.com/emails/riverside-free-account-closing-upgrade) - Riverside, email, 2026 - Free-plan sunset with a hard date in the subject and a short list of what paying unlocks
+- [Savee welcome: four things worth knowing](https://reallygoodemails.com/emails/savee-first-day-onboarding) - Savee (Andre), email, 2026 - Day-one welcome with four numbered tips, each a verb heading and two short lines, signed by a named person who invites replies
 - [Ship your first Vercel deployment in minutes](https://reallygoodemails.com/emails/vercel-hobby-account-activation) - Vercel, email, 2026 - The activation subject promises the first win and how long it takes ('in minutes')
 - [Take control of your day in 30 seconds](https://reallygoodemails.com/emails/todoist-first-task-onboarding) - Todoist (Doist), email, 2026 - A first-name subject plus a tiny time cost ('in 30 seconds') to get the first task created
 - [This game used TikTok to get 120m views, 60k Steam wishlists](https://newsletter.gamediscover.co/p/this-game-used-tiktok-to-get-120m) - Simon Carless (GameDiscoverCo), email, 2022 - The headline is the result with both numbers; the body shows the developer's own chart of views against wishlists
+- [Timeshifter winback: remember arriving without jet lag?](https://reallygoodemails.com/emails/timeshifter-trial-winback-discount) - Timeshifter, email, 2026 - Winback to a past trial user that recalls the result they already felt, then a dated 20% discount
 - [Welcome to Duolingo! Our top tip](https://reallygoodemails.com/emails/welcome-to-duolingo-our-top-tip-to-get-you-started) - Duolingo, email, 2022 - The welcome email gives one top tip instead of a feature tour
 - [Welcome to Linear](https://reallygoodemails.com/emails/welcome-to-linear) - Linear, email, 2023 - A minimal welcome that points new users to the weekly changelog, so a habit of product updates starts on day one
+- [WordPress.com: free until December, manage your site from a chat](https://reallygoodemails.com/emails/wordpress-com-ai-agent-integration) - WordPress.com (Automattic), email, 2026 - Sells an AI agent integration by listing the chores it removes and giving four copy-paste prompts to try
 
-### Launches (11)
+### Launches (22)
 
+- [/dev/null: a social network for devs, built live in two days](https://www.producthunt.com/products/dev-null/launches/dev-null) - /dev/null (Nuno Maduro, Brent Roose, Matthieu Napoli, Pauline Vos), Product Hunt, 2026 - Launches a project built live on stream in two days, so the Product Hunt page is the sequel to a public build people already watched
+- [AgentCloak launch video](https://x.com/peteryared/status/2100960005289807961) - AgentCloak (Peter Yared), X, 2026 - Launch post names the workaround users already do by hand (fake names in prompts), says why it fails, then shows the extension fixing it in a 2-minute demo
+- [Amnesia Fortnight 2026, Indie Reboot](https://www.kickstarter.com/projects/doublefine/amnesia-fortnight-2026-indie-reboot) - Double Fine and 2 Player Productions, Kickstarter, 2026 - Backers vote on 26 pitches, extra voting power is sold as a tier, and a joke $100M stretch goal promises a cult sequel
+- [beacon.sh: open-source self-improving memory for AI coding agents](https://www.producthunt.com/products/asymptotelabs/launches/beacon-sh) - Asymptote Labs (Justin D'Souza, maker), Product Hunt, 2026 - Packs license, mechanism and audience into one noun-phrase tagline; maker comment sells value that compounds with use
 - [Bun: Fast JavaScript runtime, transpiler, and NPM client written in Zig](https://news.ycombinator.com/item?id=31993429) - Jarred Sumner (Bun / Oven), Hacker News, 2022 - Leads with benchmark speed on a landing page built for the launch (bun.sh/?launch)
+- [Concentrate AI launch video](https://x.com/zachmoskow/status/2120911237462524146) - Concentrate AI (Zach Moskow), X, 2026 - A niche B2B API launches with a one-minute film and a positioning line borrowed from a known tool (an OpenRouter for HIPAA), on a budget the founder later published
+- [Dograh: the open source VAPI alternative](https://www.producthunt.com/products/dograh/launches/dograh-3) - Dograh (Pritesh Kumar, maker), Product Hunt, 2026 - Positions against the category leader by name in the tagline, so the open source alternative is understood in five words
 - [Exploding Kittens](https://www.kickstarter.com/projects/elanlee/exploding-kittens) - Exploding Kittens (Elan Lee, Matthew Inman, Shane Small), website, 2015 - A tiny goal ($10K) that is beaten instantly, which turns the campaign into a story about how far over it can go
+- [Game Changer: Home Edition](https://www.kickstarter.com/projects/dropout/game-changer-home-edition) - Dropout (Sam Reich), Kickstarter, 2026 - Turns the show's core premise into the product blurb, so fans recognise the game from one line; the $40,000 goal fell in under 12 hours
+- [Jev launch video by Diogo Almeida](https://x.com/CompleteSkeptic/status/2099925682726002904) - TypeSafe AI (Diogo Almeida), X, 2026 - Founder posts a 3-minute launch film from a personal account that opens on his own credential and a big question, then gives hard multipliers as bullets before the video
 - [Launch HN: PostHog (YC W20) - open-source product analytics](https://news.ycombinator.com/item?id=22376732) - PostHog (James Hawkins, Tim Glaser), Hacker News, 2020 - A Launch HN text post: the founders tell why they built it and ask for feedback, with no link-out
 - [My YC app: Dropbox - Throw away your USB drive](https://news.ycombinator.com/item?id=8863) - Drew Houston (Dropbox), Hacker News, 2007 - Title names the old thing it replaces ('Throw away your USB drive'); the founder answers critics in the thread
 - [Pebble: E-Paper Watch for iPhone and Android](https://www.kickstarter.com/projects/getpebble/pebble-e-paper-watch-for-iphone-and-android) - Pebble Technology (Eric Migicovsky), website, 2012 - Pre-sells hardware with a founder demo video and early-bird reward tiers
+- [Show HN: my $300 embroidery machine needed a subscription](https://news.ycombinator.com/item?id=50470488) - Kath Korevec (simpsoka), Hacker News, 2026 - Frames a hobby hack as revenge on a subscription paywall, names the device price, and uses the GitHub repo as the product page
 - [Show HN: Ollama - Run LLMs on your Mac](https://news.ycombinator.com/item?id=36802582) - Ollama (Jeffrey Morgan), Hacker News, 2023 - A five-word promise naming the outcome and the machine you already own
 - [Show HN: Plausible - Self-Hosted Google Analytics alternative](https://news.ycombinator.com/item?id=24696145) - Plausible (Marko Saric, Uku Taht), Hacker News, 2020 - A Show HN title built on the incumbent's name plus the value the audience cares about (self-hosted)
+- [Show HN: replaced a $120k bowling system with $1,600 in ESP32s](https://news.ycombinator.com/item?id=48968606) - section33 (SRE and bowling center owner), Hacker News, 2026 - Puts the cost gap in the title (six-figure vendor system against a few thousand in parts) and opens the body with an odd personal fact
+- [Show HN: Subvocal, talk to your computer without making noise](https://news.ycombinator.com/item?id=50340088) - The Subvocal Company (Aarush Yadav and Arnav, YC F26), Hacker News, 2026 - YC launch post that leads with names and batch, then tells the origin as a crude hackathon prototype that did not win but convinced them
 - [Show HN: Val Town - A Cloud Scripting Site](https://news.ycombinator.com/item?id=34343122) - Val Town (Steve Krouse), Hacker News, 2023 - The founder posts it himself and stays in the comments, which turns the launch into a conversation
 - [Supabase (YC S20) - An open source Firebase alternative](https://news.ycombinator.com/item?id=23319901) - Supabase (Paul Copplestone, Ant Wilson), Hacker News, 2020 - Positions as 'open source [famous product] alternative', a one-line category everyone on HN understands
 - [Supabase Launch Week 16](https://supabase.com/launch-week) - Supabase, website, 2026 - Bundles releases into one dated week (one per day for 5 days) with a 'claim your card' ticket that people share
 - [The New Linear (Product Hunt)](https://www.producthunt.com/products/linear/launches/the-new-linear) - Linear, Product Hunt, 2024 - Relaunches a known product on Product Hunt as 'The New X', with a positioning tagline instead of a feature list
 
-### Store pages (14)
+### Store pages (24)
 
+- [(Not Boring) Camera App Store screenshots](https://apps.apple.com/us/app/not-boring-camera/id6737783441) - Not Boring Software, App Store, 2026 - Screen 1 is a glossy 3D toy camera render with a proof stack at the bottom; later screens fill the frame with photos shot in the app, each tagged with a badge-style feature name
 - [Balatro Steam page](https://store.steampowered.com/app/2379780/) - LocalThunk / Playstack, Steam, 2024 - The first words of the description are a 3-word category the buyer already understands: 'The poker roguelike.'
+- [Bevel App Store screenshots](https://apps.apple.com/us/app/bevel-ai-health-coach/id6456176249) - Starlight Tech LLC (Bevel), App Store, 2026 - Hand-held phone and watch over an open sky photo, then a screen of floating real wearables (watches, rings, bands) with partner names, answering "will it work with mine" up front
+- [Bills Must Be Paid Steam capsule](https://store.steampowered.com/app/4421010/) - Rike Games, Steam, 2026 - Freezes the core verb mid-action: a hammer cracking a googly-eyed piggy bank with coins flying, with PAID as a red rubber stamp and a past-due notice in the corner
 - [Cal AI App Store page](https://apps.apple.com/us/app/cal-ai-calorie-tracker/id6480417616) - Viral Development LLC (Cal AI), App Store, 2024 - The app name says the category ('Calorie Tracker') so search and creator videos land on a page that matches
 - [DREDGE Steam page](https://store.steampowered.com/app/1562430/) - Black Salt Games / Team17, Steam, 2023 - A cozy genre plus a twist in one line: 'a fishing adventure with a sinister undercurrent'
 - [Duolingo App Store page](https://apps.apple.com/us/app/duolingo-learn-languages/id570060128) - Duolingo, App Store, 2012 - Keeps the store page current with live-event promos, so the listing changes with the season
 - [Finch App Store page](https://apps.apple.com/us/app/finch-self-care-pet/id1528595748) - Finch Care PBC, App Store, 2021 - Names the emotional hook in the title ('Self-Care Pet'): a character to care for, not a habit tracker
 - [Flighty App Store page](https://apps.apple.com/us/app/flighty-live-flight-tracker/id1358823008) - Flighty (Ryan Jones), App Store, 2019 - The name carries the job ('Live Flight Tracker'), and the page leads with polish that earned Apple recognition
+- [How Many Dudes? Steam capsule](https://store.steampowered.com/app/3934270/) - Butterscotch Shenanigans, Steam, 2026 - Title is a question with an oversized question mark, answered by the art: a pile of identical dudes swarming a gorilla on a red lightning background
 - [Isadora's Edge Steam page (coming soon)](https://store.steampowered.com/app/3125320/) - InboundShovel Games, Steam, 2026 - A coming-soon page opened years early so every devlog and Short has a wishlist target
 - [Lethal Company Steam page](https://store.steampowered.com/app/1966720/) - Zeekerss, Steam, 2023 - A one-sentence description that states genre, verb and dark joke: 'scavenging... to sell scrap to the Company'
 - [Locket Widget App Store page](https://apps.apple.com/us/app/locket-widget/id1600525061) - Locket Labs (Matt Moss), App Store, 2021 - The name is the mechanic ('Widget'): photos from friends land on your home screen, explained in two words
+- [MECCHA CHAMELEON Steam capsule](https://store.steampowered.com/app/4704690/) - lemorion_1224 (solo developer), Steam, 2026 - Capsule shows the whole mechanic in one still: a blank white figure half painted to match the brick wall behind it, so the hide-and-seek premise reads before the title
+- [Notability Google Play screenshots](https://play.google.com/store/apps/details?id=com.gingerlabs.notability) - Ginger Labs, Google Play, 2026 - Swaps screenshot 1 for the award within days: a top-down desk photo of a hand writing on a tablet, Best of 2026 medal over it; the rest stay plain UI on flat color
 - [PEAK Steam page](https://store.steampowered.com/app/3527290/) - Team PEAK (Aggro Crab, Landfall), Steam, 2025 - Sells the failure ('the slightest mistake can spell your doom'), which is what co-op friends clip and share
+- [Raylie App Store screenshots](https://apps.apple.com/us/app/raylie-flight-view-guide/id6793443320) - ooo.engineering Inc., App Store, 2026 - Each screenshot opens on a real window-seat photo (sunset, globe, aurora) behind the phone, so the set sells the feeling of the view before the feature
+- [setlog App Store screenshots](https://apps.apple.com/us/app/setlog-friends-camera/id6587576438) - New Chat Inc., App Store, 2026 - Real candid friend photos in tilted phone frames on a cream scrapbook page with doodles and washi-tape labels; screen 1 is refreshed to lead with award laurels
+- [Sir, We Have an Orc Problem Steam capsule](https://store.steampowered.com/app/4594150/) - Mumpitz Games (two-person team), Steam, 2026 - Capsule title is a line of panicked radio dialogue, said by a soldier in the foreground while a wall of orcs fills the frame, so the art and the name tell one joke
 - [Thronefall Steam page](https://store.steampowered.com/app/2239150/) - Grizzly Games (Jonas Tyroller, Paul Schnepf) / Mythwright, Steam, 2024 - Leads with the word 'minimalist' to set scope and price expectations at once
 - [Tiny Glade Steam page](https://store.steampowered.com/app/2198150/) - Pounce Light (Anastasia Opara, Tomasz Stachowiak), Steam, 2024 - The short description is the fantasy in one sentence ('doodle whimsical castles'), and the capsule shows the toy, not a logo wall
 - [Vampire Survivors Steam page](https://store.steampowered.com/app/1794680/) - poncle, Steam, 2022 - An imperative first line that is the core loop ('Mow down thousands of night creatures and survive until dawn!')
 - [WEBFISHING Steam page](https://store.steampowered.com/app/3146520/) - lamedeveloper, Steam, 2024 - An honest, playful one-liner about what you actually do ('a multiplayer chatroom-focused fishing game')
+- [Wispr Flow Google Play screenshots](https://play.google.com/store/apps/details?id=com.wispr.flowapp) - Wispr AI Inc., Google Play, 2026 - First two screenshots are one wide panorama: a motion-blurred street photo of a person on their phone runs behind a large phone mockup, read as one cinematic frame
 
-### Ads (6)
+### Ads (11)
 
 - [Cal AI 'makes it too easy' Short](https://www.youtube.com/watch?v=pn463Ja7cqs) - Cal AI, YouTube Shorts, 2025 - A 9-second loop: point the phone at food and the numbers appear; the whole value fits before the viewer can scroll
 - [Hey Kids, Murder Your Thirst](https://www.youtube.com/watch?v=jYkKBXqqunE) - Liquid Death, YouTube, 2019 - Gives a commodity (canned water) an extreme, consistent brand voice so the ad is about attitude, not the product
+- [medicube US Store 'MEGA LIVE' live-shopping clip](https://www.tiktok.com/@medicube_official_shop/video/7713401315757395214) - medicube US Store, TikTok, 2026 - Cuts a screen recording of its own TikTok Shop LIVE, deal tiles and all, and boosts it as an ad so the feed sends viewers into the live room during Black Friday weekend
+- [Merge 'My Claude's Promiscuous' billboard](https://sfstandard.com/2026/09/15/promiscuous-claude-stuns-new-ai-billboard/) - Merge (merge.dev), website, 2026 - Hides the product acronym in a cheeky line: the first letters of three words spell MCP, over a lounging robot wired to app icons; built for passers-by to photograph
+- [Notion 'AI dread?' hotline billboards](https://sfstandard.com/2026/07/24/ai-dread-billboards/) - Notion (Akshay Kothari, co-founder), website, 2026 - Unbranded two-word question plus a vanity phone number; the hotline plays office sounds, and the brand reveal comes later through press, which becomes the second wave
+- [Notion AI app icon lineup billboard](https://x.com/gautham_city_/status/2114764957485068631) - Notion, X, 2026 - No words: a dock of five AI app icons over a moon, with Notion sitting among rivals; the ambiguity (who is this for?) is what people photograph and argue about
 - [Our Blades Are F***ing Great](https://www.youtube.com/watch?v=ZUG9qYTJMsI) - Dollar Shave Club (Michael Dubin), YouTube, 2012 - The founder delivers the price-and-value pitch himself, deadpan, in one walking take through the warehouse
 - [Raw egg test (Goldilocks)](https://www.youtube.com/watch?v=4BvwpjaGZCQ) - Purple, YouTube, 2016 - A physical proof test (raw eggs under a pane of glass) turns an invisible benefit into something you can see
+- [Shoezone 'What's your go-to pair of shoes?' street interview](https://www.tiktok.com/@shoezoneuk/video/7683469609789426966) - Shoezone, TikTok, 2026 - A value shoe retailer that joined TikTok Shop in May 2026 runs a mic-in-hand street interview on a fashion street asking passers-by about their shoes, then pays to push it
 - [So Yeah, We Tried Slack](https://www.youtube.com/watch?v=B6zVzWU95Sw) - Slack, YouTube, 2014 - A customer-team mockumentary: real-feeling coworkers describe before and after in their own words
 - [This Unicorn Changed the Way I Poop](https://www.youtube.com/watch?v=YbYWhdLO43Q) - Squatty Potty, YouTube, 2015 - Takes an embarrassing product and explains how it works through an absurd fairy-tale character, so people can share it
