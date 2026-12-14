@@ -1,5 +1,28 @@
 # Changelog
 
+## Unreleased
+
+Sound with ElevenLabs.
+
+- `ums audio sfx "<prompt>" --out <mp3>` makes one sound effect with the
+  ElevenLabs API (model `eleven_text_to_sound_v3`, key from
+  `ELEVENLABS_API_KEY`) and writes a provenance `.json` beside it.
+- `ums audio mix <video> --cues <cues.json> --out <mp4>` places sounds at cue
+  times (optional looped, faded bed), brings the mix to -14 LUFS, limits peaks
+  and re-encodes the picture as yuv420p.
+- `references/viral-shorts.md` and `ums video viral <file>`: the sourced viral-shorts
+  checklist (hook, shot length, loop, captions, sound, length, title patterns from
+  4,939 Shorts titles), and a check of the rules a file can show (black open,
+  longest shot, cuts per 10 s, loop match, loudness).
+- `references/story-shorts.md`: narrated story shorts that carry the product as
+  the turn (formula from the top Ricks Clips Shorts, ten story templates, the
+  code-rendered build, posting); three watched corpus entries
+  (`ricks-clips-perfect-railroads`, `ricks-clips-ancient-jar`,
+  `mrquad-claude-cartoon-shorts`).
+- `docs/elevenlabs.md`: plan choice (Free has no commercial licence, and sounds
+  made on Free stay non-commercial after upgrading), API key with a Sound
+  Effects-only permission and a credit quota, connector setup, troubleshooting.
+
 ## 1.2.0 - 2026-12-05
 
 References that teach, and a loop that learns.

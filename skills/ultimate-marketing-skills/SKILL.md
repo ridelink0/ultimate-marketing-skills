@@ -151,6 +151,8 @@ only when the person asks: `ums mode autopilot --from-chat "<their words>"`.
 | `references/autonomy.md` | modes, approvals, one-command workflows, scheduling |
 | `references/platforms.md` | how each feed distributes and what each wants |
 | `references/video.md` | how video wins now (sourced), watching as a 3x3 sheet, storyboards, sound, paid video |
+| `references/viral-shorts.md` | what makes a Short or TikTok travel: hooks, shot length, loops, captions, sound, length, titles; `ums video viral` |
+| `references/story-shorts.md` | narrated story shorts that carry the product as the turn: formula, templates, code-rendered build, no pitch |
 | `references/visual-research.md` | ad libraries, swipe files, thumbnails, store art |
 | `references/copy.md` | voice, phrasing from references, the copy tells, platform formats |
 | `references/chrome.md` | Claude in Chrome and the built-in browser for assisted publishing |

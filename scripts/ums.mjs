@@ -36,6 +36,14 @@ Video (ffmpeg)
   video frames <in> --at 0,1.5,3 --out <dir>    video safezone <platform> --out <png>
   video study <file> [--grid 3x3] [--hook] [--out dir]
                                                 the video as one 3x3 sheet (via video-watch) plus a teardown
+  video viral <file> [--scene 0.1]              the measurable rules of references/viral-shorts.md: black
+                                                open, shot lengths, cuts per 10 s, loop match, loudness
+
+Sound (ElevenLabs; setup in docs/elevenlabs.md)
+  audio sfx "<prompt>" --out <mp3> [--seconds 0.5-30] [--influence 0-1] [--loop] [--model m]
+                                                one sound effect from the ElevenLabs API (needs ELEVENLABS_API_KEY)
+  audio mix <video> --cues <cues.json> --out <mp4> [--target -14] [--keep-audio]
+                                                place sounds at cue times, reach the loudness target, yuv420p
 
 Email
   email check <draft.md>                        subject, preheader, unsubscribe, address, links, images, tells
@@ -134,6 +142,7 @@ async function main() {
   }
 
   if (cmd === 'video') return videoCmd();
+  if (cmd === 'audio') return audioCmd();
   if (cmd === 'email') return emailCmd();
 
   if (cmd === 'advise') {
@@ -378,6 +387,19 @@ async function runCmd() {
   process.exitCode = report.some((r) => r.outcome === 'failed') ? 1 : 0;
 }
 
+async function audioCmd() {
+  const a = await import('./audio.mjs');
+  if (sub === 'sfx') {
+    const r = await a.sfx({ prompt: rest.join(' '), out: args.out, seconds: args.seconds, influence: args.influence ?? 0.5, loop: Boolean(args.loop), model: args.model });
+    return print(r, `saved ${r.out} (${r.bytes} bytes, ${r.seconds}s, ${r.model}); provenance in ${r.out}.json`);
+  }
+  if (sub === 'mix') {
+    const r = a.mix({ video: rest[0], cueFile: args.cues, out: args.out, target: num(args.target, -14), keepAudio: Boolean(args['keep-audio']) });
+    return print(r, `mixed ${r.cues} cues${r.bed ? ' and a bed' : ''} into ${r.out}: ${r.lufs === null ? 'loudness not measured' : `${r.lufs.toFixed(1)} LUFS, true peak ${r.truePeak.toFixed(1)} dBTP`}. Next: ums video check "${r.out}" --platform shorts`);
+  }
+  fail('audio needs sfx or mix');
+}
+
 async function videoCmd() {
   const v = await import('./video.mjs');
   const target = rest[0];
@@ -427,7 +449,20 @@ sheet (the video in one picture, read this): ${r.sheets.join(', ')}${r.hookFrame
 hook frames: ${r.hookFrames.length} in ${r.dir}/hook` : ''}
 teardown to fill in: ${r.teardown}`);
   }
-  fail('video needs build, export, check, sheet, frames, safezone or study');
+  if (sub === 'viral') {
+    if (!target) fail('video viral needs <file>');
+    if (!existsSync(target)) fail(`not found: ${target}`);
+    const { viral, NOT_MEASURABLE } = await import('./viral.mjs');
+    const r = viral(target, { scene: num(args.scene, 0.1) });
+    const mark = { ok: 'ok   ', warn: 'warn ', error: 'ERROR', info: 'info ' };
+    const lines = [`${target}: ${r.errors} errors, ${r.warnings} warnings (rules from references/viral-shorts.md)`,
+      ...r.findings.map((x) => `  ${mark[x.level]} ${x.rule} [${x.kind}]: ${x.message}`),
+      '  not measurable from the file, check by reading:', ...NOT_MEASURABLE.map((n) => `    - ${n}`)];
+    print(r, lines.join('\n'));
+    process.exitCode = r.errors ? 1 : 0;
+    return;
+  }
+  fail('video needs build, export, check, sheet, frames, safezone, study or viral');
 }
 
 main().catch((err) => fail(err.message || String(err)));

@@ -818,9 +818,9 @@ practice (advice without data).
 - [wshobson/agents](https://github.com/wshobson/agents) - wshobson, verified, checked 2026-12-04
 - [zubair-trabzada/ai-marketing-claude](https://github.com/zubair-trabzada/ai-marketing-claude) - zubair-trabzada, verified, checked 2026-12-04
 
-## Reference corpus (182)
+## Reference corpus (185)
 
-### Videos (68)
+### Videos (71)
 
 - [Airbnb "Replying to @allison" digicam Tokyo follow-up](https://www.tiktok.com/@airbnb/video/7714045973000899853) - Airbnb, TikTok, 2026 - Answers a viewer comment from the previous day's Tokyo digicam video with a short reply video, turning one comment into a second post in the same thread
 - [All Sides Pressure Washing 'Homeowner Refused To Pay'](https://www.tiktok.com/@allsidespressurewashing/video/7706956006831475981) - All Sides Pressure Washing, TikTok, 2026 - Wraps an ordinary house-wash before-and-after in a conflict story (customer refused to pay and threatened to sue) so people stay for the ending and the reveal
@@ -832,6 +832,7 @@ practice (advice without data).
 - [ChatGPT "Sent feet pics. Got shoes."](https://www.tiktok.com/@chatgpt/video/7710317905216326925) - OpenAI (ChatGPT), TikTok, 2026 - Leads with the finished outcome (new shoes that fit) and a deliberately odd setup line, then shows the photo-to-recommendation use case that got there
 - [Choo-Choo Charles 'Wishlist on Steam'](https://www.tiktok.com/@twostargames/video/7069145940829015338) - Gavin Eisenbeisz (Two Star Games), TikTok, 2022 - Leads with the absurd premise (a spider train) in the first second; the caption is only the wishlist ask
 - [Choo-Choo Charles custom train color](https://www.tiktok.com/@twostargames/video/7099638100858768686) - Gavin Eisenbeisz (Two Star Games), TikTok, 2022 - One small feature per clip, then a plain 'Wishlist it on Steam' ask; solo dev, no trailer edit
+- [Claude Finally Cracked the Viral Rick's Clips Shorts (FREE Skill)](https://www.youtube.com/watch?v=3vUAv0Hx8js) - Mr Quad, YouTube, 2026 - Shows the method behind code-rendered story shorts: Claude writes the script and the code that renders every frame (3D set, flat rigged characters, a directed camera path), checks motion for jerks, caches approved scenes, cuts on the voice
 - [Cluely office skit "POV: trying to socialize with Ling Long"](https://www.tiktok.com/@cluely/video/7691753289259437325) - Cluely (Roy Lee), TikTok, 2026 - Runs the brand account as a numbered office sitcom (Ep 33 to Ep 41) with the startup team as recurring characters; the product barely appears and the episode number pulls viewers to the next one
 - [Day in the life of a bakery owner](https://www.tiktok.com/@brookibakehouse/video/7193622478374096129) - Brooki Bakehouse (Brooke Bellamy), TikTok, 2023 - Owner-led day-in-the-life of a sell-out shift; the queue and empty trays are the social proof
 - [Dia Browser | Never Explain Yourself Again](https://www.youtube.com/watch?v=YVOw0TAO9ok) - The Browser Company, YouTube, 2025 - Names the user's pain as the promise ('never explain yourself again') instead of naming the AI feature
@@ -886,9 +887,11 @@ practice (advice without data).
 - [Spirit Crossing 'designing without microtransactions'](https://www.tiktok.com/@spryfoxgames/video/7710353749402733838) - Spry Fox, TikTok, 2026 - A mid-size studio states one design value in the first frame (everything earned by play, no microtransactions) and proves it with a silly cosmetic
 - [Stardew Valley Trailer](https://www.youtube.com/watch?v=ot7uXNQskhs) - ConcernedApe (Eric Barone), YouTube, 2016 - A gameplay-montage trailer that walks through a season of the life you will live, set to the game's own music
 - [Supabase "The brand new AI: Jev"](https://www.youtube.com/shorts/mwC5SjS1mJQ) - Supabase, YouTube Shorts, 2026 - Devtool channel explains the week's viral AI launch in a 59-second talking head three days after it drops, riding search demand for the name instead of talking about its own product
+- [The Ancient Jar That Warned an Empire](https://www.youtube.com/shorts/VS1Z_Q-Klt8) - Ricks Clips, YouTube Shorts, 2026 - Warning ignored, disaster on schedule: an inventor is mocked and exiled, the warning comes true, and the reveal explains the mechanism in one plain line
 - [Turbo Dismount 2 'MOBILE WHEN?!' pre-order answer](https://www.tiktok.com/@secret_exit_games/video/7714382909729246486) - Secret Exit, TikTok, 2026 - Answers the comment players keep posting ('mobile when?') as the hook itself, then opens mobile pre-orders with both store links in the caption
 - [What is Loom? Video messaging for work](https://www.youtube.com/watch?v=bgOu-fN0QT4) - Loom, YouTube, 2023 - Answers the category question in the title in about 2 minutes, for people who have never heard of the product
 - [Why is Arc Search a better mobile browser?](https://www.youtube.com/watch?v=FHA5YZEAYOc) - The Browser Company, YouTube, 2024 - Answers the objection in the title ('why is it better?') and shows one task done side by side in 60 seconds
+- [Why Perfect Railroads Don't Work](https://www.youtube.com/shorts/7xS87iActkU) - Ricks Clips, YouTube Shorts, 2026 - A narrated story-fact short: the odd act in the first two seconds, a mocked expert proven right, cut on the impact; flat cartoon people on textured 3D sets with a camera that never stops moving
 - [Will It Blend? - iPhone](https://www.youtube.com/watch?v=qg1ckCkm8YI) - Blendtec (Tom Dickson), YouTube, 2007 - A repeatable series question ('Will it blend?') applied to the hottest product of the week; the demo is the stunt
 
 ### Posts and threads (24)

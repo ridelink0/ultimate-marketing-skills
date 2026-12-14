@@ -4075,6 +4075,74 @@
         "mascot"
       ],
       "checked": "2026-12-05"
+    },
+    {
+      "id": "ricks-clips-perfect-railroads",
+      "name": "Why Perfect Railroads Don't Work",
+      "maker": "Ricks Clips",
+      "url": "https://www.youtube.com/shorts/7xS87iActkU",
+      "platform": "YouTube Shorts",
+      "format": "video",
+      "year": 2026,
+      "types": [
+        "creator"
+      ],
+      "move": "A narrated story-fact short: the odd act in the first two seconds, a mocked expert proven right, cut on the impact; flat cartoon people on textured 3D sets with a camera that never stops moving",
+      "phrasing": "One narrator at about 3.5 words a second; the reveal turns on 'You see,'; word-synced white captions of 1 to 3 words with a black outline in the lower middle; 65 s; no call to action",
+      "evidence": "checked 2026-12-14; 34.1M views, posted 2026-11-01, 65 s (yt-dlp metadata). Watched as two 3x3 contact sheets plus auto-caption transcript. (watched)",
+      "tags": [
+        "story",
+        "narrated",
+        "faceless",
+        "ai-animation",
+        "shorts"
+      ],
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "ricks-clips-ancient-jar",
+      "name": "The Ancient Jar That Warned an Empire",
+      "maker": "Ricks Clips",
+      "url": "https://www.youtube.com/shorts/VS1Z_Q-Klt8",
+      "platform": "YouTube Shorts",
+      "format": "video",
+      "year": 2026,
+      "types": [
+        "creator"
+      ],
+      "move": "Warning ignored, disaster on schedule: an inventor is mocked and exiled, the warning comes true, and the reveal explains the mechanism in one plain line",
+      "phrasing": "Setup sentence names the act and the stake within 3 to 6 s; the turn lands near the middle; 'You see,' then one explanation; ends on the explanation",
+      "evidence": "checked 2026-12-14; 36.3M views, posted 2026-10-19, 65 s (yt-dlp metadata). Watched by contact sheets; transcript read. (watched)",
+      "tags": [
+        "story",
+        "narrated",
+        "faceless",
+        "ai-animation",
+        "shorts"
+      ],
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "mrquad-claude-cartoon-shorts",
+      "name": "Claude Finally Cracked the Viral Rick's Clips Shorts (FREE Skill)",
+      "maker": "Mr Quad",
+      "url": "https://www.youtube.com/watch?v=3vUAv0Hx8js",
+      "platform": "YouTube",
+      "format": "video",
+      "year": 2026,
+      "types": [
+        "creator"
+      ],
+      "move": "Shows the method behind code-rendered story shorts: Claude writes the script and the code that renders every frame (3D set, flat rigged characters, a directed camera path), checks motion for jerks, caches approved scenes, cuts on the voice",
+      "phrasing": "Tutorial talking over screen captures; states rules plainly ('camera always moving', 'no meme sound effects', 'nothing stays still'); free skill offered behind an email form",
+      "evidence": "checked 2026-12-14; 73.6K views, posted 2026-12-08, 10:03 (yt-dlp metadata). Transcript read in full, 27 frames on sheets plus 11 full frames. Revenue and view totals in it are his own claims. (watched)",
+      "tags": [
+        "story",
+        "claude",
+        "method",
+        "ai-animation"
+      ],
+      "checked": "2026-12-14"
     }
   ]
 }
