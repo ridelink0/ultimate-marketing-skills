@@ -42,6 +42,8 @@ Video (ffmpeg)
 Sound (ElevenLabs; setup in docs/elevenlabs.md)
   audio sfx "<prompt>" --out <mp3> [--seconds 0.5-30] [--influence 0-1] [--loop] [--model m]
                                                 one sound effect from the ElevenLabs API (needs ELEVENLABS_API_KEY)
+  audio music --mood <playful|curious|tense|warm> --seconds <s> --out <wav> [--turn <s>] [--bpm n] [--key A] [--seed n]
+                                                original background music synthesised from code (no samples, no model): free for commercial use
   audio mix <video> --cues <cues.json> --out <mp4> [--target -14] [--keep-audio]
                                                 place sounds at cue times, reach the loudness target, yuv420p
 
@@ -393,11 +395,16 @@ async function audioCmd() {
     const r = await a.sfx({ prompt: rest.join(' '), out: args.out, seconds: args.seconds, influence: args.influence ?? 0.5, loop: Boolean(args.loop), model: args.model });
     return print(r, `saved ${r.out} (${r.bytes} bytes, ${r.seconds}s, ${r.model}); provenance in ${r.out}.json`);
   }
+  if (sub === 'music') {
+    const m = await import('./music.mjs');
+    const r = m.music({ mood: args.mood || 'curious', seconds: num(args.seconds, 30), bpm: args.bpm ? num(args.bpm, 0) : undefined, seed: num(args.seed, 1), turn: args.turn != null ? num(args.turn, 0) : null, key: args.key || null, out: args.out });
+    return print(r, `saved ${r.out}: ${r.mood}, ${r.bpm} bpm, ${r.seconds}s, ${r.notes} notes${r.turn != null ? `, lift at ${r.turn}s` : ''}. Original, free to use commercially. Put it under a voice with a cue sheet bed {"file", "under": 12} and ums audio mix --keep-audio.`);
+  }
   if (sub === 'mix') {
     const r = a.mix({ video: rest[0], cueFile: args.cues, out: args.out, target: num(args.target, -14), keepAudio: Boolean(args['keep-audio']) });
     return print(r, `mixed ${r.cues} cues${r.bed ? ' and a bed' : ''} into ${r.out}: ${r.lufs === null ? 'loudness not measured' : `${r.lufs.toFixed(1)} LUFS, true peak ${r.truePeak.toFixed(1)} dBTP`}. Next: ums video check "${r.out}" --platform shorts`);
   }
-  fail('audio needs sfx or mix');
+  fail('audio needs sfx, music or mix');
 }
 
 async function videoCmd() {

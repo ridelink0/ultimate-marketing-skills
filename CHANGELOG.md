@@ -1,5 +1,25 @@
 # Changelog
 
+## Unreleased
+
+Background music, and stories that read as stories.
+
+- `ums audio music --mood <playful|curious|tense|warm> --seconds <s> --out <wav>`
+  writes original background music synthesised from code (no samples, no
+  model), so it is free to use commercially and cannot match a Content ID
+  library. `--turn <s>` gives one beat of breath before the story's turn and
+  lifts the lead an octave after it. A provenance `.json` sits beside it.
+- `ums audio mix`: a cue sheet bed with `"under": <LU>` and `--keep-audio` puts
+  the music that far under the video's own voice and ducks it while the voice
+  speaks (sidechain), then brings the whole mix to the target.
+- `references/story-shorts.md`: a "Writing the story" section (open on the
+  act with a name and a number, escalate three times, plain turn word, product
+  unexplained at the turn, deadpan last line, narration matches the shot).
+- Corpus: two reference tutorials with embedded story clips; 187 entries.
+- `references/story-shorts.md`: when the value is a number, name the product at
+  the turn and show one before-and-after card with the measured numbers and
+  their source; round down in speech; the product never undoes a limit already hit.
+
 ## 1.3.0 - 2026-12-14
 
 Sound with ElevenLabs.

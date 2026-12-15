@@ -56,9 +56,13 @@ export async function sfx({ prompt, out, seconds, influence, loop, model, key = 
 }
 
 // Read and check a cue sheet:
-// { "bed": { "file": "bed.mp3", "gain": -16, "fadeIn": 0.5, "fadeOut": 1 },
+// { "bed": { "file": "bed.mp3", "gain": -16, "fadeIn": 0.5, "fadeOut": 1, "under": 12, "duck": true },
 //   "cues": [ { "at": 2.07, "file": "impact.mp3", "gain": 0 } ] }
-// File paths are relative to the cue sheet.
+// File paths are relative to the cue sheet. "under" (with --keep-audio) sets the
+// music that many LU below the video's own voice instead of using "gain", and
+// "duck" (default true when "under" is set) lowers it further while the voice
+// speaks. Research: music 12 to 18 dB under narration, ducked (reports/Short
+// form stories that get watched.md, rule 38).
 export function readCues(file) {
   const doc = JSON.parse(readFileSync(file, 'utf8'));
   const base = dirname(resolve(file));
@@ -70,6 +74,11 @@ export function readCues(file) {
     return { at, file: abs(c.file), gain: Number(c.gain || 0) };
   });
   const bed = doc.bed && doc.bed.file ? { file: abs(doc.bed.file), gain: Number(doc.bed.gain ?? -16), fadeIn: Number(doc.bed.fadeIn ?? 0.5), fadeOut: Number(doc.bed.fadeOut ?? 1) } : null;
+  if (bed && doc.bed.under != null) {
+    bed.under = Number(doc.bed.under);
+    if (!(bed.under >= 0 && bed.under <= 40)) throw new Error('bed "under" must be 0 to 40 (LU below the voice)');
+    bed.duck = doc.bed.duck !== false;
+  }
   if (!cues.length && !bed) throw new Error('cue sheet has no cues and no bed');
   for (const f of [...cues.map((c) => c.file), ...(bed ? [bed.file] : [])]) if (!existsSync(f)) throw new Error(`sound file not found: ${f}`);
   return { cues, bed };
@@ -120,8 +129,12 @@ export function mix({ video, cueFile, out, target = -14, keepAudio = false }) {
     ff(mixArgs(sheet, info.duration, wav));
     const m = loudness(wav);
     if (!m) throw new Error('could not measure the mix loudness');
-    const gain = Math.round((target - m.lufs) * 100) / 100;
     const own = keepAudio && info.acodec;
+    if (sheet.bed && sheet.bed.under != null) {
+      if (!own) throw new Error('bed "under" sets the music relative to the voice, so it needs --keep-audio and a video with sound');
+      return mixUnderVoice({ video, out, target, dir, wav, cueLufs: m.lufs, bed: sheet.bed, cues: sheet.cues.length });
+    }
+    const gain = Math.round((target - m.lufs) * 100) / 100;
     const graph = own
       ? `[0:v]scale=out_range=tv,format=yuv420p[v];[1:a]volume=${gain}dB[s];[0:a]aresample=48000[o];[o][s]amix=inputs=2:normalize=0,alimiter=limit=0.84:level=false[a]`
       : `[0:v]scale=out_range=tv,format=yuv420p[v];[1:a]volume=${gain}dB,alimiter=limit=0.84:level=false[a]`;
@@ -132,4 +145,31 @@ export function mix({ video, cueFile, out, target = -14, keepAudio = false }) {
   } finally {
     rmSync(dir, { recursive: true, force: true });
   }
+}
+
+// The filter graph that puts the music `musicGain` dB up (or down) and ducks it
+// under the voice. Input 0 is the video (its audio is the voice), input 1 the
+// music mix. The duck is gentle (about 2 to 4 dB while the voice speaks): a
+// harder duck measured 19 LU under the voice with "under": 12, which is
+// inaudible on a phone. Pure, so it can be tested offline.
+export function underVoiceGraph(musicGain, duck = true) {
+  const m = `[1:a]aresample=48000,volume=${musicGain}dB`;
+  if (!duck) return `${m}[m];[0:a]aresample=48000[v];[v][m]amix=inputs=2:normalize=0[a]`;
+  return `${m}[m];[0:a]aresample=48000,asplit=2[v][sc];[m][sc]sidechaincompress=threshold=0.1:ratio=2:attack=30:release=300:level_sc=1[d];[v][d]amix=inputs=2:normalize=0[a]`;
+}
+
+function mixUnderVoice({ video, out, target, dir, wav, cueLufs, bed, cues }) {
+  const voice = loudness(video);
+  if (!voice || !Number.isFinite(voice.lufs)) throw new Error(`could not measure the voice loudness of ${video}`);
+  const musicGain = Math.round((voice.lufs - bed.under - cueLufs) * 100) / 100;
+  const mixed = join(dir, 'voice-and-music.wav');
+  ff(['-v', 'error', '-y', '-i', video, '-i', wav, '-filter_complex', underVoiceGraph(musicGain, bed.duck), '-map', '[a]', '-ar', '48000', mixed]);
+  const m = loudness(mixed);
+  if (!m) throw new Error('could not measure the voice and music mix');
+  const gain = Math.round((target - m.lufs) * 100) / 100;
+  mkdirSync(dirname(resolve(out)), { recursive: true });
+  ff(['-v', 'error', '-y', '-i', video, '-i', mixed, '-filter_complex', `[0:v]scale=out_range=tv,format=yuv420p[v];[1:a]volume=${gain}dB,alimiter=limit=0.84:level=false[a]`,
+    '-map', '[v]', '-map', '[a]', '-color_range', 'tv', '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '18', '-preset', 'medium', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-shortest', '-movflags', '+faststart', out]);
+  const after = loudness(out);
+  return { out, cues, bed: true, voiceLufs: voice.lufs, musicLufs: Math.round((cueLufs + musicGain) * 100) / 100, under: bed.under, duck: bed.duck, mixLufs: m.lufs, gain, lufs: after ? after.lufs : null, truePeak: after ? after.truePeak : null };
 }

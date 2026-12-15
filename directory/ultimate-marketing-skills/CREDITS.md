@@ -818,9 +818,9 @@ practice (advice without data).
 - [wshobson/agents](https://github.com/wshobson/agents) - wshobson, verified, checked 2026-12-04
 - [zubair-trabzada/ai-marketing-claude](https://github.com/zubair-trabzada/ai-marketing-claude) - zubair-trabzada, verified, checked 2026-12-04
 
-## Reference corpus (185)
+## Reference corpus (187)
 
-### Videos (71)
+### Videos (73)
 
 - [Airbnb "Replying to @allison" digicam Tokyo follow-up](https://www.tiktok.com/@airbnb/video/7714045973000899853) - Airbnb, TikTok, 2026 - Answers a viewer comment from the previous day's Tokyo digicam video with a short reply video, turning one comment into a second post in the same thread
 - [All Sides Pressure Washing 'Homeowner Refused To Pay'](https://www.tiktok.com/@allsidespressurewashing/video/7706956006831475981) - All Sides Pressure Washing, TikTok, 2026 - Wraps an ordinary house-wash before-and-after in a conflict story (customer refused to pay and threatened to sue) so people stay for the ending and the reveal
@@ -833,6 +833,7 @@ practice (advice without data).
 - [Choo-Choo Charles 'Wishlist on Steam'](https://www.tiktok.com/@twostargames/video/7069145940829015338) - Gavin Eisenbeisz (Two Star Games), TikTok, 2022 - Leads with the absurd premise (a spider train) in the first second; the caption is only the wishlist ask
 - [Choo-Choo Charles custom train color](https://www.tiktok.com/@twostargames/video/7099638100858768686) - Gavin Eisenbeisz (Two Star Games), TikTok, 2022 - One small feature per clip, then a plain 'Wishlist it on Steam' ask; solo dev, no trailer edit
 - [Claude Finally Cracked the Viral Rick's Clips Shorts (FREE Skill)](https://www.youtube.com/watch?v=3vUAv0Hx8js) - Mr Quad, YouTube, 2026 - Shows the method behind code-rendered story shorts: Claude writes the script and the code that renders every frame (3D set, flat rigged characters, a directed camera path), checks motion for jerks, caches approved scenes, cuts on the voice
+- [Claude Opus 5.5 Is INSANE at Creating Viral 2D Animated Videos](https://www.youtube.com/watch?v=PgA4C6J3PZ4) - RandomAI, YouTube, 2026 - Its 36 s story demo opens on the result, not the setup ("Eight lanes. Nobody has moved in 20 minutes."), puts the title card after the first payoff, climbs a visible gauge through three stats, and ends on a dry reversal
 - [Cluely office skit "POV: trying to socialize with Ling Long"](https://www.tiktok.com/@cluely/video/7691753289259437325) - Cluely (Roy Lee), TikTok, 2026 - Runs the brand account as a numbered office sitcom (Ep 33 to Ep 41) with the startup team as recurring characters; the product barely appears and the episode number pulls viewers to the next one
 - [Day in the life of a bakery owner](https://www.tiktok.com/@brookibakehouse/video/7193622478374096129) - Brooki Bakehouse (Brooke Bellamy), TikTok, 2023 - Owner-led day-in-the-life of a sell-out shift; the queue and empty trays are the social proof
 - [Dia Browser | Never Explain Yourself Again](https://www.youtube.com/watch?v=YVOw0TAO9ok) - The Browser Company, YouTube, 2025 - Names the user's pain as the promise ('never explain yourself again') instead of naming the AI feature
@@ -850,6 +851,7 @@ practice (advice without data).
 - [Gemini "Skip post-wedding burnout" Tasks Short](https://www.youtube.com/shorts/K4g8jzMnOnw) - Google Gemini, YouTube Shorts, 2026 - Sells an agent feature through one specific life moment (planning a honeymoon after the wedding) instead of a feature list
 - [HOOD '80$ game vs 7.99$ game'](https://www.tiktok.com/@windosh99game/video/7710018716456520973) - HOOD solo developer (windosh99game), TikTok, 2026 - Sets a cheap indie crime sim against an 80-dollar AAA game, then stacks one feature claim per text card (runs on a potato PC, co-op, legal shops, heists)
 - [Horses of Hoofprint Bay 'IT IS HAPPENING' release date reveal](https://www.tiktok.com/@themanequest/video/7676460385121291542) - The Mane Quest (Alice Ruppert) for Thogli Studios, TikTok, 2026 - A creator-publisher with an existing horse-game audience reveals the release date in a short gameplay clip, then keeps posting founder-voice updates through launch week
+- [How to Make Viral Stickman Animated Shorts Using FREE AI TOOLS](https://www.youtube.com/watch?v=-fgNFJCQZGk) - Mark Ai Guy, YouTube, 2026 - A tutorial that opens on a side-by-side of a famous story Short and its own copy, then ends on a finished 28 s story: one rule shown three times at rising scale, a plain turn word, a deadpan last line that undercuts the moral
 - [Inbound Shovel 'Game Dev Secrets: How to Playtest!'](https://www.youtube.com/shorts/TPEn3Ur__sQ) - Inbound Shovel (InboundShovel Games), YouTube Shorts, 2026 - Turns one real devlog moment (playtesting) into an episode of a fixed-title comedy series, so every short is a repeatable slot that ends at the Steam and Kickstarter links
 - [Indie Game Joe: Aveltuner pitch](https://www.tiktok.com/@indiegamejoe/video/7706306264678059286) - Indie Game Joe (curator), TikTok, 2026 - Opens with a 'What if you had to actually...' question that names the fantasy, then three mechanics as proof
 - [Indie Game Joe: False Echo pitch](https://www.tiktok.com/@indiegamejoe/video/7641748433367207190) - Indie Game Joe (curator), TikTok, 2026 - Curator formula: 'This indie dev is making a [known game]-inspired [genre]', three bullet mechanics, then 'wishlist it now'

@@ -4143,6 +4143,52 @@
         "ai-animation"
       ],
       "checked": "2026-12-14"
+    },
+    {
+      "id": "markaiguy-stickman-shorts",
+      "name": "How to Make Viral Stickman Animated Shorts Using FREE AI TOOLS",
+      "maker": "Mark Ai Guy",
+      "url": "https://www.youtube.com/watch?v=-fgNFJCQZGk",
+      "platform": "YouTube",
+      "format": "video",
+      "year": 2026,
+      "types": [
+        "creator"
+      ],
+      "move": "A tutorial that opens on a side-by-side of a famous story Short and its own copy, then ends on a finished 28 s story: one rule shown three times at rising scale, a plain turn word, a deadpan last line that undercuts the moral",
+      "phrasing": "Story clips: third person past, 3 to 12 word sentences, one-word beats (\"Smaller.\" \"Nothing.\" \"Too late.\"), a named character and one prop; the last line is dry understatement",
+      "evidence": "checked 2026-12-14; 1,633,038 views, posted 2026-11-09, 12:24 (yt-dlp metadata). Watched by contact sheets; captions read. Comment count is driven by a comment-to-get-the-prompt offer. (watched)",
+      "tags": [
+        "story",
+        "narrated",
+        "stickman",
+        "ai-animation",
+        "tutorial"
+      ],
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "randomai-opus-2d-animation",
+      "name": "Claude Opus 5.5 Is INSANE at Creating Viral 2D Animated Videos",
+      "maker": "RandomAI",
+      "url": "https://www.youtube.com/watch?v=PgA4C6J3PZ4",
+      "platform": "YouTube",
+      "format": "video",
+      "year": 2026,
+      "types": [
+        "creator"
+      ],
+      "move": "Its 36 s story demo opens on the result, not the setup (\"Eight lanes. Nobody has moved in 20 minutes.\"), puts the title card after the first payoff, climbs a visible gauge through three stats, and ends on a dry reversal",
+      "phrasing": "Second person present fragments with a number in almost every line; label chips pop on the spoken number; a persistent on-screen gauge carries the escalation",
+      "evidence": "checked 2026-12-14; 74,044 views, posted 2026-10-23, 9:21 (yt-dlp metadata). Watched by contact sheets; captions read. (watched)",
+      "tags": [
+        "story",
+        "narrated",
+        "2d-animation",
+        "ai-animation",
+        "tutorial"
+      ],
+      "checked": "2026-12-14"
     }
   ]
 }

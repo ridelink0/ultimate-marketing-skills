@@ -21,11 +21,28 @@ Evidence kind: reported and watched (view counts from yt-dlp metadata; shorts wa
 
 Story templates that recur (abstract, safe to reuse): mocked method is right; warning ignored, disaster on schedule; legal loophole; friendly perk is a trap; quiet effort, public reveal; the helper is the schemer; insider trick explained; the crowd chases, the tool seller wins; ingenuity rescues; irony epilogue.
 
+## Writing the story: watched, not swiped
+
+From a first batch that the founder rejected as reading like ads, and from the story clips inside two reference tutorials (`markaiguy-stickman-shorts`, `randomai-opus-2d-animation`). Evidence kind: observed in reference and practice; nothing here is a measured lift.
+
+- Open on the act or the result, with a name and a number: "Fen asked Claude to fix one typo, and it cost him an hour." Not a question to the viewer ("Do you read your usage banner?"): that is ad copy, and it reads as one.
+- One odd or mocked act, then escalate it three times, each step shorter than the last ("Five eleven. Red." "Five forty. Red. Red.").
+- Use one- and two-word sentences as beats.
+- Turn on a plain word ("Then", "Turns out"), or one "You see," followed by a single plain line. Never a lecture about the product.
+- The product appears in the world at the turn (a mascot on a screen, a sticker) and is not explained. The story must still make sense with it removed.
+- End on a deadpan line that undercuts the moral ("Reuben still says she got lucky." "The cat never woke up."). Never end on the lesson.
+- Every line says what its shot shows. If the narration says the screen went red, the screen is red in that shot.
+- Specific props and numbers (412 files, 3:12 AM, buoy seven) do the work that adjectives cannot.
+- 85 to 105 words, about 30 to 38 s.
+- Across a batch, vary the plot as well as the setting: not every story is "careless person runs out, careful person wins".
+
 ## Putting a product in without killing the story
 
 - The product is the turn, shown as an object in the world (a mascot on a screen, a sticker, a habit a character has), not explained.
 - The conflict is the audience's real pain (for a developer tool: the usage limit mid-task, the bill, the wait).
-- No numbers, prices or claims in the story. The end tag is the mascot and the domain for under 2 s.
+- When the product's value is a number (tokens, minutes, money), show it. Founder feedback on a batch where the product stayed implicit: viewers could not tell what it does. Name the product at the turn, then one plain comparison line a beginner understands ("Same task. Almost three times fewer tokens.") over an on-screen before-and-after card with the measured numbers and their source in small type.
+- Only measured numbers, exactly as published, with their conditions on the card or in the description. In speech, round toward the safe side (2.77x is "almost three times", never "three times" or "3x").
+- The product cannot undo what already happened in the story: if a character has already hit a limit, they turn the tool on after the reset, not to bring usage back.
 - Each short uses a different template and a different setting, so a feed of them does not look templated (YouTube's inauthentic-content policy targets mass-produced repeats).
 - Never copy a channel's characters, names, art style or titles. Take the structure, make your own world.
 
